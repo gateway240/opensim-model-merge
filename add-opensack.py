@@ -1,11 +1,18 @@
 import os
 from pathlib import Path
 from dataclasses import fields
+from typing import List, TypeVar, Optional
 
 from osim_schema import OpenSimDocument, Body, CustomJoint, PhysicalOffsetFrame, Objects
 from xsdata.formats.dataclass.parsers import XmlParser
 from xsdata.formats.dataclass.serializers import XmlSerializer
 from xsdata.formats.dataclass.serializers.config import SerializerConfig
+
+T = TypeVar("T")
+
+
+def find_by_name(items: List[T], name: str) -> Optional[T]:
+    return next((item for item in items if getattr(item, "name", None) == name), None)
 
 
 def extend_objects(dst: Objects, src: Objects):
@@ -40,25 +47,22 @@ opensim_model.model.body_set.objects.body.extend(opensack_body_set)
 
 # Rotate the pelvis
 joint_name = "ground_pelvis"
-custom_joints = opensim_model.model.joint_set.objects.custom_joint
-found_joint: CustomJoint = next(
-    (joint for joint in custom_joints if getattr(joint, "name", None) == joint_name),
-    None,
+frame_name = "pelvis_offset"
+
+found_joint: CustomJoint = find_by_name(
+    opensim_model.model.joint_set.objects.custom_joint, joint_name
 )
 
 if found_joint:
     print(f"Found joint: {found_joint.name}")
-    frame_name = "pelvis_offset"
-    frames = found_joint.frames.physical_offset_frame
-    found_frame: PhysicalOffsetFrame = next(
-        (frame for frame in frames if getattr(frame, "name", None) == frame_name), None
+    found_frame: PhysicalOffsetFrame = find_by_name(
+        found_joint.frames.physical_offset_frame, frame_name
     )
     if found_frame:
         print(f"Found frame: {found_frame.name}")
         found_frame.orientation = "0 1.5707962512969971 0"
 else:
-    print("Joint not found.")
-
+    print(f"Joint '{joint_name}' not found.")
 
 # Merge the joint set
 extend_objects(
