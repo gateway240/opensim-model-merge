@@ -11,10 +11,9 @@ output_dir = "output"
 base_model_name = "gait2392_thelen2003muscle"
 base_opensack_name = "opensack_with_markers"
 # base_model_name = "gait2392_millard2012muscle"
-ext_xml = "xml"
 ext_osim = "osim"
-opensack_model = os.path.join(models_dir, f"{base_opensack_name}.{ext_xml}")
-base_model = os.path.join(models_dir, f"{base_model_name}.{ext_xml}")
+opensack_model = os.path.join(models_dir, f"{base_opensack_name}.{ext_osim}")
+base_model = os.path.join(models_dir, f"{base_model_name}.{ext_osim}")
 # Parse XML
 
 parser = XmlParser()
