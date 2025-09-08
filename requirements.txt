@@ -1,0 +1,3 @@
+black
+xmlschema==4.1.0
+xsdata[cli,lxml,soap]==25.7
