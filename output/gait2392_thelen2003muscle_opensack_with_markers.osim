@@ -579,13 +579,13 @@
           <socket_parent_frame>ceiling_offset</socket_parent_frame>
           <socket_child_frame>chain_link_middle_offset</socket_child_frame>
           <coordinates>
-            <Coordinate name="rx">
+            <Coordinate name="clm_x">
               <default_value>0</default_value>
             </Coordinate>
-            <Coordinate name="ry">
+            <Coordinate name="clm_y">
               <default_value>0</default_value>
             </Coordinate>
-            <Coordinate name="rz">
+            <Coordinate name="clm_z">
               <default_value>0</default_value>
             </Coordinate>
           </coordinates>
@@ -635,13 +635,13 @@
           <socket_parent_frame>chain_link_middle_offset</socket_parent_frame>
           <socket_child_frame>punching_bag_offset</socket_child_frame>
           <coordinates>
-            <Coordinate name="rx">
+            <Coordinate name="sack_x">
               <default_value>0</default_value>
             </Coordinate>
-            <Coordinate name="ry">
+            <Coordinate name="sack_y">
               <default_value>0</default_value>
             </Coordinate>
-            <Coordinate name="rz">
+            <Coordinate name="sack_z">
               <default_value>0</default_value>
             </Coordinate>
           </coordinates>
