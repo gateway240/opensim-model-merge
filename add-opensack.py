@@ -2,10 +2,11 @@ import os
 from pathlib import Path
 from dataclasses import fields
 
-from osim_schema import OpenSimDocument, Body, Objects
+from osim_schema import OpenSimDocument, Body, CustomJoint, PhysicalOffsetFrame, Objects
 from xsdata.formats.dataclass.parsers import XmlParser
 from xsdata.formats.dataclass.serializers import XmlSerializer
 from xsdata.formats.dataclass.serializers.config import SerializerConfig
+
 
 def extend_objects(dst: Objects, src: Objects):
     for field_info in fields(Objects):
@@ -15,6 +16,7 @@ def extend_objects(dst: Objects, src: Objects):
         # Extend only if both are lists
         if isinstance(src_val, list) and isinstance(dst_val, list):
             dst_val.extend(src_val)
+
 
 models_dir = "models"
 output_dir = "output"
@@ -36,7 +38,32 @@ opensim_model.model.name = new_model_name
 opensack_body_set = opensack_model.model.body_set.objects.body
 opensim_model.model.body_set.objects.body.extend(opensack_body_set)
 
-extend_objects(opensim_model.model.joint_set.objects, opensack_model.model.joint_set.objects)
+# Rotate the pelvis
+joint_name = "ground_pelvis"
+custom_joints = opensim_model.model.joint_set.objects.custom_joint
+found_joint: CustomJoint = next(
+    (joint for joint in custom_joints if getattr(joint, "name", None) == joint_name),
+    None,
+)
+
+if found_joint:
+    print(f"Found joint: {found_joint.name}")
+    frame_name = "pelvis_offset"
+    frames = found_joint.frames.physical_offset_frame
+    found_frame: PhysicalOffsetFrame = next(
+        (frame for frame in frames if getattr(frame, "name", None) == frame_name), None
+    )
+    if found_frame:
+        print(f"Found frame: {found_frame.name}")
+        found_frame.orientation = "0 1.5707962512969971 0"
+else:
+    print("Joint not found.")
+
+
+# Merge the joint set
+extend_objects(
+    opensim_model.model.joint_set.objects, opensack_model.model.joint_set.objects
+)
 
 # Serialize back
 config = SerializerConfig(indent="  ")
@@ -45,7 +72,7 @@ new_xml = serializer.render(opensim_model)
 # print(new_xml)
 
 
-output_file = os.path.join(output_dir,f"{new_model_name}.{ext_osim}")
+output_file = os.path.join(output_dir, f"{new_model_name}.{ext_osim}")
 path = Path(output_file)
 with path.open("w") as fp:
     serializer.write(fp, opensim_model)
