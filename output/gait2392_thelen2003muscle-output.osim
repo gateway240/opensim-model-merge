@@ -11,6 +11,7 @@
           <socket_frame>..</socket_frame>
           <scale_factors>1 1 1</scale_factors>
           <Appearance>
+            <visible>false</visible>
             <opacity>1</opacity>
             <color>1 1 1</color>
           </Appearance>
@@ -30,6 +31,8 @@
     <BodySet name="bodyset">
       <objects>
         <Body name="pelvis">
+          <mass>11.777</mass>
+          <mass_center>-0.070699999999999999 0 0</mass_center>
           <FrameGeometry name="frame_geometry">
             <socket_frame>..</socket_frame>
             <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
@@ -67,11 +70,11 @@
             <objects/>
             <groups/>
           </WrapObjectSet>
-          <mass>11.777</mass>
-          <mass_center>-0.070699999999999999 0 0</mass_center>
           <inertia>0.1028 0.087099999999999997 0.0579 0 0 0</inertia>
         </Body>
         <Body name="femur_r">
+          <mass>9.3014</mass>
+          <mass_center>0 -0.17000000000000001 0</mass_center>
           <FrameGeometry name="frame_geometry">
             <socket_frame>..</socket_frame>
             <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
@@ -91,11 +94,11 @@
             <objects/>
             <groups/>
           </WrapObjectSet>
-          <mass>9.3014</mass>
-          <mass_center>0 -0.17000000000000001 0</mass_center>
           <inertia>0.13389999999999999 0.035099999999999999 0.14119999999999999 0 0 0</inertia>
         </Body>
         <Body name="tibia_r">
+          <mass>3.7075</mass>
+          <mass_center>0 -0.1867 0</mass_center>
           <FrameGeometry name="frame_geometry">
             <socket_frame>..</socket_frame>
             <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
@@ -124,11 +127,11 @@
             <objects/>
             <groups/>
           </WrapObjectSet>
-          <mass>3.7075</mass>
-          <mass_center>0 -0.1867 0</mass_center>
           <inertia>0.0504 0.0051000000000000004 0.0511 0 0 0</inertia>
         </Body>
         <Body name="talus_r">
+          <mass>0.1</mass>
+          <mass_center>0 0 0</mass_center>
           <FrameGeometry name="frame_geometry">
             <socket_frame>..</socket_frame>
             <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
@@ -148,11 +151,11 @@
             <objects/>
             <groups/>
           </WrapObjectSet>
-          <mass>0.1</mass>
-          <mass_center>0 0 0</mass_center>
           <inertia>0.001 0.001 0.001 0 0 0</inertia>
         </Body>
         <Body name="calcn_r">
+          <mass>1.25</mass>
+          <mass_center>0.10000000000000001 0.029999999999999999 0</mass_center>
           <FrameGeometry name="frame_geometry">
             <socket_frame>..</socket_frame>
             <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
@@ -172,11 +175,11 @@
             <objects/>
             <groups/>
           </WrapObjectSet>
-          <mass>1.25</mass>
-          <mass_center>0.10000000000000001 0.029999999999999999 0</mass_center>
           <inertia>0.0014 0.0038999999999999998 0.0041000000000000003 0 0 0</inertia>
         </Body>
         <Body name="toes_r">
+          <mass>0.2166</mass>
+          <mass_center>0.034599999999999999 0.0060000000000000001 -0.017500000000000002</mass_center>
           <FrameGeometry name="frame_geometry">
             <socket_frame>..</socket_frame>
             <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
@@ -196,11 +199,11 @@
             <objects/>
             <groups/>
           </WrapObjectSet>
-          <mass>0.2166</mass>
-          <mass_center>0.034599999999999999 0.0060000000000000001 -0.017500000000000002</mass_center>
           <inertia>0.0001 0.00020000000000000001 0.0001 0 0 0</inertia>
         </Body>
         <Body name="femur_l">
+          <mass>9.3014</mass>
+          <mass_center>0 -0.17000000000000001 0</mass_center>
           <FrameGeometry name="frame_geometry">
             <socket_frame>..</socket_frame>
             <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
@@ -220,11 +223,11 @@
             <objects/>
             <groups/>
           </WrapObjectSet>
-          <mass>9.3014</mass>
-          <mass_center>0 -0.17000000000000001 0</mass_center>
           <inertia>0.13389999999999999 0.035099999999999999 0.14119999999999999 0 0 0</inertia>
         </Body>
         <Body name="tibia_l">
+          <mass>3.7075</mass>
+          <mass_center>0 -0.1867 0</mass_center>
           <FrameGeometry name="frame_geometry">
             <socket_frame>..</socket_frame>
             <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
@@ -253,11 +256,11 @@
             <objects/>
             <groups/>
           </WrapObjectSet>
-          <mass>3.7075</mass>
-          <mass_center>0 -0.1867 0</mass_center>
           <inertia>0.0504 0.0051000000000000004 0.0511 0 0 0</inertia>
         </Body>
         <Body name="talus_l">
+          <mass>0.1</mass>
+          <mass_center>0 0 0</mass_center>
           <FrameGeometry name="frame_geometry">
             <socket_frame>..</socket_frame>
             <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
@@ -277,11 +280,11 @@
             <objects/>
             <groups/>
           </WrapObjectSet>
-          <mass>0.1</mass>
-          <mass_center>0 0 0</mass_center>
           <inertia>0.001 0.001 0.001 0 0 0</inertia>
         </Body>
         <Body name="calcn_l">
+          <mass>1.25</mass>
+          <mass_center>0.10000000000000001 0.029999999999999999 0</mass_center>
           <FrameGeometry name="frame_geometry">
             <socket_frame>..</socket_frame>
             <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
@@ -301,11 +304,11 @@
             <objects/>
             <groups/>
           </WrapObjectSet>
-          <mass>1.25</mass>
-          <mass_center>0.10000000000000001 0.029999999999999999 0</mass_center>
           <inertia>0.0014 0.0038999999999999998 0.0041000000000000003 0 0 0</inertia>
         </Body>
         <Body name="toes_l">
+          <mass>0.2166</mass>
+          <mass_center>0.034599999999999999 0.0060000000000000001 0.017500000000000002</mass_center>
           <FrameGeometry name="frame_geometry">
             <socket_frame>..</socket_frame>
             <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
@@ -325,11 +328,11 @@
             <objects/>
             <groups/>
           </WrapObjectSet>
-          <mass>0.2166</mass>
-          <mass_center>0.034599999999999999 0.0060000000000000001 0.017500000000000002</mass_center>
           <inertia>0.0001 0.00020000000000000001 0.0001 0 0 0</inertia>
         </Body>
         <Body name="torso">
+          <mass>34.2366</mass>
+          <mass_center>-0.029999999999999999 0.32000000000000001 0</mass_center>
           <FrameGeometry name="frame_geometry">
             <socket_frame>..</socket_frame>
             <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
@@ -376,8 +379,6 @@
             <objects/>
             <groups/>
           </WrapObjectSet>
-          <mass>34.2366</mass>
-          <mass_center>-0.029999999999999999 0.32000000000000001 0</mass_center>
           <inertia>1.4744999999999999 0.75549999999999995 1.4314 0 0 0</inertia>
         </Body>
       </objects>
@@ -422,7 +423,7 @@
               <prescribed_function/>
             </Coordinate>
             <Coordinate name="pelvis_ty">
-              <default_value>0.94999999999999996</default_value>
+              <default_value>0.95</default_value>
               <default_speed_value>0</default_speed_value>
               <range>-1 2</range>
               <clamped>false</clamped>
@@ -1425,7 +1426,7 @@
     </ConstraintSet>
     <ForceSet name="forceset">
       <objects>
-        <Millard2012EquilibriumMuscle name="glut_med1_r">
+        <Thelen2003Muscle name="glut_med1_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -1454,26 +1455,17 @@
           <optimal_fiber_length>0.0535</optimal_fiber_length>
           <tendon_slack_length>0.078</tendon_slack_length>
           <pennation_angle_at_optimal>0.13962634</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="glut_med1_r_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="glut_med1_r_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="glut_med1_r_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="glut_med1_r_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="glut_med2_r">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="glut_med2_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -1502,26 +1494,17 @@
           <optimal_fiber_length>0.0845</optimal_fiber_length>
           <tendon_slack_length>0.053</tendon_slack_length>
           <pennation_angle_at_optimal>0</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="glut_med2_r_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="glut_med2_r_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="glut_med2_r_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="glut_med2_r_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="glut_med3_r">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="glut_med3_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -1550,26 +1533,17 @@
           <optimal_fiber_length>0.0646</optimal_fiber_length>
           <tendon_slack_length>0.053</tendon_slack_length>
           <pennation_angle_at_optimal>0.33161256</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="glut_med3_r_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="glut_med3_r_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="glut_med3_r_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="glut_med3_r_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="glut_min1_r">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="glut_min1_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -1598,26 +1572,17 @@
           <optimal_fiber_length>0.068</optimal_fiber_length>
           <tendon_slack_length>0.016</tendon_slack_length>
           <pennation_angle_at_optimal>0.17453293</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="glut_min1_r_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="glut_min1_r_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="glut_min1_r_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="glut_min1_r_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="glut_min2_r">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="glut_min2_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -1646,26 +1611,17 @@
           <optimal_fiber_length>0.056</optimal_fiber_length>
           <tendon_slack_length>0.026</tendon_slack_length>
           <pennation_angle_at_optimal>0</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="glut_min2_r_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="glut_min2_r_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="glut_min2_r_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="glut_min2_r_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="glut_min3_r">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="glut_min3_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -1694,26 +1650,17 @@
           <optimal_fiber_length>0.038</optimal_fiber_length>
           <tendon_slack_length>0.051</tendon_slack_length>
           <pennation_angle_at_optimal>0.01745329</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="glut_min3_r_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="glut_min3_r_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="glut_min3_r_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="glut_min3_r_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="semimem_r">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="semimem_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -1748,26 +1695,17 @@
           <optimal_fiber_length>0.08</optimal_fiber_length>
           <tendon_slack_length>0.359</tendon_slack_length>
           <pennation_angle_at_optimal>0.26179939</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="semimem_r_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="semimem_r_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="semimem_r_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="semimem_r_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="semiten_r">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="semiten_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -1810,26 +1748,17 @@
           <optimal_fiber_length>0.201</optimal_fiber_length>
           <tendon_slack_length>0.2555</tendon_slack_length>
           <pennation_angle_at_optimal>0.08726646</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="semiten_r_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="semiten_r_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="semiten_r_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="semiten_r_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="bifemlh_r">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="bifemlh_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -1862,26 +1791,17 @@
           <optimal_fiber_length>0.109</optimal_fiber_length>
           <tendon_slack_length>0.326</tendon_slack_length>
           <pennation_angle_at_optimal>0</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="bifemlh_r_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="bifemlh_r_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="bifemlh_r_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="bifemlh_r_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="bifemsh_r">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="bifemsh_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -1914,26 +1834,17 @@
           <optimal_fiber_length>0.173</optimal_fiber_length>
           <tendon_slack_length>0.089</tendon_slack_length>
           <pennation_angle_at_optimal>0.40142573</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="bifemsh_r_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="bifemsh_r_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="bifemsh_r_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="bifemsh_r_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="sar_r">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="sar_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -1974,26 +1885,17 @@
           <optimal_fiber_length>0.52</optimal_fiber_length>
           <tendon_slack_length>0.1</tendon_slack_length>
           <pennation_angle_at_optimal>0</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="sar_r_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="sar_r_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="sar_r_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="sar_r_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="add_long_r">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="add_long_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -2022,26 +1924,17 @@
           <optimal_fiber_length>0.138</optimal_fiber_length>
           <tendon_slack_length>0.11</tendon_slack_length>
           <pennation_angle_at_optimal>0.10471976</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="add_long_r_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="add_long_r_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="add_long_r_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="add_long_r_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="add_brev_r">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="add_brev_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -2070,26 +1963,17 @@
           <optimal_fiber_length>0.133</optimal_fiber_length>
           <tendon_slack_length>0.02</tendon_slack_length>
           <pennation_angle_at_optimal>0</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="add_brev_r_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="add_brev_r_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="add_brev_r_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="add_brev_r_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="add_mag1_r">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="add_mag1_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -2118,26 +2002,17 @@
           <optimal_fiber_length>0.087</optimal_fiber_length>
           <tendon_slack_length>0.06</tendon_slack_length>
           <pennation_angle_at_optimal>0.08726646</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="add_mag1_r_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="add_mag1_r_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="add_mag1_r_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="add_mag1_r_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="add_mag2_r">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="add_mag2_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -2166,26 +2041,17 @@
           <optimal_fiber_length>0.121</optimal_fiber_length>
           <tendon_slack_length>0.12</tendon_slack_length>
           <pennation_angle_at_optimal>0.05235988</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="add_mag2_r_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="add_mag2_r_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="add_mag2_r_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="add_mag2_r_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="add_mag3_r">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="add_mag3_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -2214,26 +2080,17 @@
           <optimal_fiber_length>0.131</optimal_fiber_length>
           <tendon_slack_length>0.249</tendon_slack_length>
           <pennation_angle_at_optimal>0.08726646</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="add_mag3_r_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="add_mag3_r_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="add_mag3_r_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="add_mag3_r_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="tfl_r">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="tfl_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -2270,26 +2127,17 @@
           <optimal_fiber_length>0.095</optimal_fiber_length>
           <tendon_slack_length>0.425</tendon_slack_length>
           <pennation_angle_at_optimal>0.05235988</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="tfl_r_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="tfl_r_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="tfl_r_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="tfl_r_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="pect_r">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="pect_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -2318,26 +2166,17 @@
           <optimal_fiber_length>0.1</optimal_fiber_length>
           <tendon_slack_length>0.033</tendon_slack_length>
           <pennation_angle_at_optimal>0</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="pect_r_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="pect_r_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="pect_r_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="pect_r_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="grac_r">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="grac_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -2376,26 +2215,17 @@
           <optimal_fiber_length>0.352</optimal_fiber_length>
           <tendon_slack_length>0.126</tendon_slack_length>
           <pennation_angle_at_optimal>0.05235988</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="grac_r_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="grac_r_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="grac_r_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="grac_r_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="glut_max1_r">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="glut_max1_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -2432,26 +2262,17 @@
           <optimal_fiber_length>0.142</optimal_fiber_length>
           <tendon_slack_length>0.125</tendon_slack_length>
           <pennation_angle_at_optimal>0.08726646</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="glut_max1_r_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="glut_max1_r_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="glut_max1_r_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="glut_max1_r_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="glut_max2_r">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="glut_max2_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -2488,26 +2309,17 @@
           <optimal_fiber_length>0.147</optimal_fiber_length>
           <tendon_slack_length>0.127</tendon_slack_length>
           <pennation_angle_at_optimal>0</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="glut_max2_r_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="glut_max2_r_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="glut_max2_r_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="glut_max2_r_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="glut_max3_r">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="glut_max3_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -2544,26 +2356,17 @@
           <optimal_fiber_length>0.144</optimal_fiber_length>
           <tendon_slack_length>0.145</tendon_slack_length>
           <pennation_angle_at_optimal>0.08726646</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="glut_max3_r_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="glut_max3_r_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="glut_max3_r_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="glut_max3_r_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="iliacus_r">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="iliacus_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -2606,26 +2409,17 @@
           <optimal_fiber_length>0.1</optimal_fiber_length>
           <tendon_slack_length>0.1</tendon_slack_length>
           <pennation_angle_at_optimal>0.12217305</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="iliacus_r_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="iliacus_r_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="iliacus_r_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="iliacus_r_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="psoas_r">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="psoas_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -2668,26 +2462,17 @@
           <optimal_fiber_length>0.1</optimal_fiber_length>
           <tendon_slack_length>0.16</tendon_slack_length>
           <pennation_angle_at_optimal>0.13962634</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="psoas_r_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="psoas_r_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="psoas_r_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="psoas_r_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="quad_fem_r">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="quad_fem_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -2716,26 +2501,17 @@
           <optimal_fiber_length>0.054</optimal_fiber_length>
           <tendon_slack_length>0.024</tendon_slack_length>
           <pennation_angle_at_optimal>0</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="quad_fem_r_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="quad_fem_r_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="quad_fem_r_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="quad_fem_r_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="gem_r">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="gem_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -2764,26 +2540,17 @@
           <optimal_fiber_length>0.024</optimal_fiber_length>
           <tendon_slack_length>0.039</tendon_slack_length>
           <pennation_angle_at_optimal>0</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="gem_r_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="gem_r_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="gem_r_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="gem_r_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="peri_r">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="peri_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -2816,26 +2583,17 @@
           <optimal_fiber_length>0.026</optimal_fiber_length>
           <tendon_slack_length>0.115</tendon_slack_length>
           <pennation_angle_at_optimal>0.17453293</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="peri_r_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="peri_r_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="peri_r_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="peri_r_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="rect_fem_r">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="rect_fem_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -2890,26 +2648,17 @@
           <optimal_fiber_length>0.114</optimal_fiber_length>
           <tendon_slack_length>0.31</tendon_slack_length>
           <pennation_angle_at_optimal>0.08726646</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="rect_fem_r_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="rect_fem_r_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="rect_fem_r_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="rect_fem_r_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="vas_med_r">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="vas_med_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -2974,26 +2723,17 @@
           <optimal_fiber_length>0.089</optimal_fiber_length>
           <tendon_slack_length>0.126</tendon_slack_length>
           <pennation_angle_at_optimal>0.08726646</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="vas_med_r_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="vas_med_r_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="vas_med_r_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="vas_med_r_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="vas_int_r">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="vas_int_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -3052,26 +2792,17 @@
           <optimal_fiber_length>0.087</optimal_fiber_length>
           <tendon_slack_length>0.136</tendon_slack_length>
           <pennation_angle_at_optimal>0.05235988</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="vas_int_r_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="vas_int_r_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="vas_int_r_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="vas_int_r_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="vas_lat_r">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="vas_lat_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -3136,26 +2867,17 @@
           <optimal_fiber_length>0.084</optimal_fiber_length>
           <tendon_slack_length>0.157</tendon_slack_length>
           <pennation_angle_at_optimal>0.08726646</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="vas_lat_r_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="vas_lat_r_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="vas_lat_r_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="vas_lat_r_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="med_gas_r">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="med_gas_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -3190,26 +2912,17 @@
           <optimal_fiber_length>0.06</optimal_fiber_length>
           <tendon_slack_length>0.39</tendon_slack_length>
           <pennation_angle_at_optimal>0.29670597</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="med_gas_r_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="med_gas_r_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="med_gas_r_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="med_gas_r_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="lat_gas_r">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="lat_gas_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -3244,26 +2957,17 @@
           <optimal_fiber_length>0.064</optimal_fiber_length>
           <tendon_slack_length>0.38</tendon_slack_length>
           <pennation_angle_at_optimal>0.13962634</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="lat_gas_r_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="lat_gas_r_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="lat_gas_r_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="lat_gas_r_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="soleus_r">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="soleus_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -3292,26 +2996,17 @@
           <optimal_fiber_length>0.05</optimal_fiber_length>
           <tendon_slack_length>0.25</tendon_slack_length>
           <pennation_angle_at_optimal>0.43633231</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="soleus_r_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="soleus_r_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="soleus_r_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="soleus_r_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="tib_post_r">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="tib_post_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -3348,26 +3043,17 @@
           <optimal_fiber_length>0.031</optimal_fiber_length>
           <tendon_slack_length>0.31</tendon_slack_length>
           <pennation_angle_at_optimal>0.20943951</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="tib_post_r_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="tib_post_r_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="tib_post_r_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="tib_post_r_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="flex_dig_r">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="flex_dig_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -3420,26 +3106,17 @@
           <optimal_fiber_length>0.034</optimal_fiber_length>
           <tendon_slack_length>0.4</tendon_slack_length>
           <pennation_angle_at_optimal>0.12217305</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="flex_dig_r_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="flex_dig_r_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="flex_dig_r_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="flex_dig_r_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="flex_hal_r">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="flex_hal_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -3488,26 +3165,17 @@
           <optimal_fiber_length>0.043</optimal_fiber_length>
           <tendon_slack_length>0.38</tendon_slack_length>
           <pennation_angle_at_optimal>0.17453293</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="flex_hal_r_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="flex_hal_r_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="flex_hal_r_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="flex_hal_r_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="tib_ant_r">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="tib_ant_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -3540,26 +3208,17 @@
           <optimal_fiber_length>0.098</optimal_fiber_length>
           <tendon_slack_length>0.223</tendon_slack_length>
           <pennation_angle_at_optimal>0.08726646</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="tib_ant_r_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="tib_ant_r_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="tib_ant_r_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="tib_ant_r_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="per_brev_r">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="per_brev_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -3600,26 +3259,17 @@
           <optimal_fiber_length>0.05</optimal_fiber_length>
           <tendon_slack_length>0.161</tendon_slack_length>
           <pennation_angle_at_optimal>0.08726646</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="per_brev_r_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="per_brev_r_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="per_brev_r_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="per_brev_r_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="per_long_r">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="per_long_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -3668,26 +3318,17 @@
           <optimal_fiber_length>0.049</optimal_fiber_length>
           <tendon_slack_length>0.345</tendon_slack_length>
           <pennation_angle_at_optimal>0.17453293</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="per_long_r_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="per_long_r_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="per_long_r_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="per_long_r_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="per_tert_r">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="per_tert_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -3720,26 +3361,17 @@
           <optimal_fiber_length>0.079</optimal_fiber_length>
           <tendon_slack_length>0.1</tendon_slack_length>
           <pennation_angle_at_optimal>0.2268928</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="per_tert_r_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="per_tert_r_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="per_tert_r_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="per_tert_r_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="ext_dig_r">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="ext_dig_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -3784,26 +3416,17 @@
           <optimal_fiber_length>0.102</optimal_fiber_length>
           <tendon_slack_length>0.345</tendon_slack_length>
           <pennation_angle_at_optimal>0.13962634</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="ext_dig_r_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="ext_dig_r_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="ext_dig_r_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="ext_dig_r_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="ext_hal_r">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="ext_hal_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -3852,26 +3475,17 @@
           <optimal_fiber_length>0.111</optimal_fiber_length>
           <tendon_slack_length>0.305</tendon_slack_length>
           <pennation_angle_at_optimal>0.10471976</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="ext_hal_r_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="ext_hal_r_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="ext_hal_r_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="ext_hal_r_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="glut_med1_l">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="glut_med1_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -3900,26 +3514,17 @@
           <optimal_fiber_length>0.0535</optimal_fiber_length>
           <tendon_slack_length>0.078</tendon_slack_length>
           <pennation_angle_at_optimal>0.13962634</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="glut_med1_l_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="glut_med1_l_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="glut_med1_l_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="glut_med1_l_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="glut_med2_l">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="glut_med2_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -3948,26 +3553,17 @@
           <optimal_fiber_length>0.0845</optimal_fiber_length>
           <tendon_slack_length>0.053</tendon_slack_length>
           <pennation_angle_at_optimal>0</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="glut_med2_l_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="glut_med2_l_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="glut_med2_l_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="glut_med2_l_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="glut_med3_l">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="glut_med3_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -3996,26 +3592,17 @@
           <optimal_fiber_length>0.0646</optimal_fiber_length>
           <tendon_slack_length>0.053</tendon_slack_length>
           <pennation_angle_at_optimal>0.33161256</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="glut_med3_l_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="glut_med3_l_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="glut_med3_l_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="glut_med3_l_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="glut_min1_l">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="glut_min1_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -4044,26 +3631,17 @@
           <optimal_fiber_length>0.068</optimal_fiber_length>
           <tendon_slack_length>0.016</tendon_slack_length>
           <pennation_angle_at_optimal>0.17453293</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="glut_min1_l_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="glut_min1_l_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="glut_min1_l_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="glut_min1_l_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="glut_min2_l">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="glut_min2_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -4092,26 +3670,17 @@
           <optimal_fiber_length>0.056</optimal_fiber_length>
           <tendon_slack_length>0.026</tendon_slack_length>
           <pennation_angle_at_optimal>0</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="glut_min2_l_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="glut_min2_l_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="glut_min2_l_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="glut_min2_l_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="glut_min3_l">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="glut_min3_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -4140,26 +3709,17 @@
           <optimal_fiber_length>0.038</optimal_fiber_length>
           <tendon_slack_length>0.051</tendon_slack_length>
           <pennation_angle_at_optimal>0.01745329</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="glut_min3_l_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="glut_min3_l_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="glut_min3_l_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="glut_min3_l_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="semimem_l">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="semimem_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -4194,26 +3754,17 @@
           <optimal_fiber_length>0.08</optimal_fiber_length>
           <tendon_slack_length>0.359</tendon_slack_length>
           <pennation_angle_at_optimal>0.26179939</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="semimem_l_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="semimem_l_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="semimem_l_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="semimem_l_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="semiten_l">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="semiten_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -4256,26 +3807,17 @@
           <optimal_fiber_length>0.201</optimal_fiber_length>
           <tendon_slack_length>0.2555</tendon_slack_length>
           <pennation_angle_at_optimal>0.08726646</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="semiten_l_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="semiten_l_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="semiten_l_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="semiten_l_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="bifemlh_l">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="bifemlh_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -4308,26 +3850,17 @@
           <optimal_fiber_length>0.109</optimal_fiber_length>
           <tendon_slack_length>0.326</tendon_slack_length>
           <pennation_angle_at_optimal>0</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="bifemlh_l_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="bifemlh_l_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="bifemlh_l_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="bifemlh_l_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="bifemsh_l">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="bifemsh_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -4360,26 +3893,17 @@
           <optimal_fiber_length>0.173</optimal_fiber_length>
           <tendon_slack_length>0.089</tendon_slack_length>
           <pennation_angle_at_optimal>0.40142573</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="bifemsh_l_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="bifemsh_l_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="bifemsh_l_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="bifemsh_l_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="sar_l">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="sar_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -4420,26 +3944,17 @@
           <optimal_fiber_length>0.52</optimal_fiber_length>
           <tendon_slack_length>0.1</tendon_slack_length>
           <pennation_angle_at_optimal>0</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="sar_l_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="sar_l_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="sar_l_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="sar_l_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="add_long_l">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="add_long_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -4468,26 +3983,17 @@
           <optimal_fiber_length>0.138</optimal_fiber_length>
           <tendon_slack_length>0.11</tendon_slack_length>
           <pennation_angle_at_optimal>0.10471976</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="add_long_l_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="add_long_l_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="add_long_l_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="add_long_l_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="add_brev_l">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="add_brev_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -4516,26 +4022,17 @@
           <optimal_fiber_length>0.133</optimal_fiber_length>
           <tendon_slack_length>0.02</tendon_slack_length>
           <pennation_angle_at_optimal>0</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="add_brev_l_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="add_brev_l_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="add_brev_l_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="add_brev_l_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="add_mag1_l">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="add_mag1_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -4564,26 +4061,17 @@
           <optimal_fiber_length>0.087</optimal_fiber_length>
           <tendon_slack_length>0.06</tendon_slack_length>
           <pennation_angle_at_optimal>0.08726646</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="add_mag1_l_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="add_mag1_l_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="add_mag1_l_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="add_mag1_l_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="add_mag2_l">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="add_mag2_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -4612,26 +4100,17 @@
           <optimal_fiber_length>0.121</optimal_fiber_length>
           <tendon_slack_length>0.12</tendon_slack_length>
           <pennation_angle_at_optimal>0.05235988</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="add_mag2_l_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="add_mag2_l_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="add_mag2_l_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="add_mag2_l_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="add_mag3_l">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="add_mag3_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -4660,26 +4139,17 @@
           <optimal_fiber_length>0.131</optimal_fiber_length>
           <tendon_slack_length>0.249</tendon_slack_length>
           <pennation_angle_at_optimal>0.08726646</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="add_mag3_l_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="add_mag3_l_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="add_mag3_l_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="add_mag3_l_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="tfl_l">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="tfl_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -4716,26 +4186,17 @@
           <optimal_fiber_length>0.095</optimal_fiber_length>
           <tendon_slack_length>0.425</tendon_slack_length>
           <pennation_angle_at_optimal>0.05235988</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="tfl_l_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="tfl_l_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="tfl_l_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="tfl_l_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="pect_l">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="pect_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -4764,26 +4225,17 @@
           <optimal_fiber_length>0.1</optimal_fiber_length>
           <tendon_slack_length>0.033</tendon_slack_length>
           <pennation_angle_at_optimal>0</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="pect_l_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="pect_l_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="pect_l_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="pect_l_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="grac_l">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="grac_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -4822,26 +4274,17 @@
           <optimal_fiber_length>0.352</optimal_fiber_length>
           <tendon_slack_length>0.126</tendon_slack_length>
           <pennation_angle_at_optimal>0.05235988</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="grac_l_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="grac_l_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="grac_l_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="grac_l_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="glut_max1_l">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="glut_max1_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -4878,26 +4321,17 @@
           <optimal_fiber_length>0.142</optimal_fiber_length>
           <tendon_slack_length>0.125</tendon_slack_length>
           <pennation_angle_at_optimal>0.08726646</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="glut_max1_l_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="glut_max1_l_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="glut_max1_l_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="glut_max1_l_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="glut_max2_l">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="glut_max2_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -4934,26 +4368,17 @@
           <optimal_fiber_length>0.147</optimal_fiber_length>
           <tendon_slack_length>0.127</tendon_slack_length>
           <pennation_angle_at_optimal>0</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="glut_max2_l_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="glut_max2_l_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="glut_max2_l_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="glut_max2_l_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="glut_max3_l">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="glut_max3_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -4990,26 +4415,17 @@
           <optimal_fiber_length>0.144</optimal_fiber_length>
           <tendon_slack_length>0.145</tendon_slack_length>
           <pennation_angle_at_optimal>0.08726646</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="glut_max3_l_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="glut_max3_l_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="glut_max3_l_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="glut_max3_l_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="iliacus_l">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="iliacus_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -5052,26 +4468,17 @@
           <optimal_fiber_length>0.1</optimal_fiber_length>
           <tendon_slack_length>0.1</tendon_slack_length>
           <pennation_angle_at_optimal>0.12217305</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="iliacus_l_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="iliacus_l_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="iliacus_l_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="iliacus_l_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="psoas_l">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="psoas_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -5114,26 +4521,17 @@
           <optimal_fiber_length>0.1</optimal_fiber_length>
           <tendon_slack_length>0.16</tendon_slack_length>
           <pennation_angle_at_optimal>0.13962634</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="psoas_l_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="psoas_l_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="psoas_l_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="psoas_l_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="quad_fem_l">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="quad_fem_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -5162,26 +4560,17 @@
           <optimal_fiber_length>0.054</optimal_fiber_length>
           <tendon_slack_length>0.024</tendon_slack_length>
           <pennation_angle_at_optimal>0</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="quad_fem_l_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="quad_fem_l_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="quad_fem_l_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="quad_fem_l_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="gem_l">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="gem_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -5210,26 +4599,17 @@
           <optimal_fiber_length>0.024</optimal_fiber_length>
           <tendon_slack_length>0.039</tendon_slack_length>
           <pennation_angle_at_optimal>0</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="gem_l_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="gem_l_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="gem_l_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="gem_l_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="peri_l">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="peri_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -5262,26 +4642,17 @@
           <optimal_fiber_length>0.026</optimal_fiber_length>
           <tendon_slack_length>0.115</tendon_slack_length>
           <pennation_angle_at_optimal>0.17453293</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="peri_l_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="peri_l_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="peri_l_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="peri_l_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="rect_fem_l">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="rect_fem_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -5336,26 +4707,17 @@
           <optimal_fiber_length>0.114</optimal_fiber_length>
           <tendon_slack_length>0.31</tendon_slack_length>
           <pennation_angle_at_optimal>0.08726646</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="rect_fem_l_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="rect_fem_l_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="rect_fem_l_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="rect_fem_l_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="vas_med_l">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="vas_med_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -5420,26 +4782,17 @@
           <optimal_fiber_length>0.089</optimal_fiber_length>
           <tendon_slack_length>0.126</tendon_slack_length>
           <pennation_angle_at_optimal>0.08726646</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="vas_med_l_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="vas_med_l_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="vas_med_l_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="vas_med_l_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="vas_int_l">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="vas_int_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -5498,26 +4851,17 @@
           <optimal_fiber_length>0.087</optimal_fiber_length>
           <tendon_slack_length>0.136</tendon_slack_length>
           <pennation_angle_at_optimal>0.05235988</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="vas_int_l_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="vas_int_l_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="vas_int_l_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="vas_int_l_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="vas_lat_l">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="vas_lat_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -5582,26 +4926,17 @@
           <optimal_fiber_length>0.084</optimal_fiber_length>
           <tendon_slack_length>0.157</tendon_slack_length>
           <pennation_angle_at_optimal>0.08726646</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="vas_lat_l_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="vas_lat_l_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="vas_lat_l_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="vas_lat_l_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="med_gas_l">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="med_gas_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -5636,26 +4971,17 @@
           <optimal_fiber_length>0.06</optimal_fiber_length>
           <tendon_slack_length>0.39</tendon_slack_length>
           <pennation_angle_at_optimal>0.29670597</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="med_gas_l_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="med_gas_l_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="med_gas_l_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="med_gas_l_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="lat_gas_l">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="lat_gas_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -5690,26 +5016,17 @@
           <optimal_fiber_length>0.064</optimal_fiber_length>
           <tendon_slack_length>0.38</tendon_slack_length>
           <pennation_angle_at_optimal>0.13962634</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="lat_gas_l_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="lat_gas_l_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="lat_gas_l_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="lat_gas_l_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="soleus_l">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="soleus_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -5738,26 +5055,17 @@
           <optimal_fiber_length>0.05</optimal_fiber_length>
           <tendon_slack_length>0.25</tendon_slack_length>
           <pennation_angle_at_optimal>0.43633231</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="soleus_l_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="soleus_l_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="soleus_l_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="soleus_l_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="tib_post_l">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="tib_post_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -5794,26 +5102,17 @@
           <optimal_fiber_length>0.031</optimal_fiber_length>
           <tendon_slack_length>0.31</tendon_slack_length>
           <pennation_angle_at_optimal>0.20943951</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="tib_post_l_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="tib_post_l_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="tib_post_l_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="tib_post_l_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="flex_dig_l">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="flex_dig_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -5866,26 +5165,17 @@
           <optimal_fiber_length>0.034</optimal_fiber_length>
           <tendon_slack_length>0.4</tendon_slack_length>
           <pennation_angle_at_optimal>0.12217305</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="flex_dig_l_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="flex_dig_l_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="flex_dig_l_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="flex_dig_l_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="flex_hal_l">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="flex_hal_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -5934,26 +5224,17 @@
           <optimal_fiber_length>0.043</optimal_fiber_length>
           <tendon_slack_length>0.38</tendon_slack_length>
           <pennation_angle_at_optimal>0.17453293</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="flex_hal_l_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="flex_hal_l_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="flex_hal_l_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="flex_hal_l_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="tib_ant_l">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="tib_ant_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -5986,26 +5267,17 @@
           <optimal_fiber_length>0.098</optimal_fiber_length>
           <tendon_slack_length>0.223</tendon_slack_length>
           <pennation_angle_at_optimal>0.08726646</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="tib_ant_l_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="tib_ant_l_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="tib_ant_l_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="tib_ant_l_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="per_brev_l">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="per_brev_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -6046,26 +5318,17 @@
           <optimal_fiber_length>0.05</optimal_fiber_length>
           <tendon_slack_length>0.161</tendon_slack_length>
           <pennation_angle_at_optimal>0.08726646</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="per_brev_l_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="per_brev_l_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="per_brev_l_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="per_brev_l_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="per_long_l">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="per_long_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -6114,26 +5377,17 @@
           <optimal_fiber_length>0.049</optimal_fiber_length>
           <tendon_slack_length>0.345</tendon_slack_length>
           <pennation_angle_at_optimal>0.17453293</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="per_long_l_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="per_long_l_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="per_long_l_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="per_long_l_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="per_tert_l">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="per_tert_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -6166,26 +5420,17 @@
           <optimal_fiber_length>0.079</optimal_fiber_length>
           <tendon_slack_length>0.1</tendon_slack_length>
           <pennation_angle_at_optimal>0.2268928</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="per_tert_l_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="per_tert_l_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="per_tert_l_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="per_tert_l_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="ext_dig_l">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="ext_dig_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -6230,26 +5475,17 @@
           <optimal_fiber_length>0.102</optimal_fiber_length>
           <tendon_slack_length>0.345</tendon_slack_length>
           <pennation_angle_at_optimal>0.13962634</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="ext_dig_l_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="ext_dig_l_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="ext_dig_l_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="ext_dig_l_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="ext_hal_l">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="ext_hal_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -6298,26 +5534,17 @@
           <optimal_fiber_length>0.111</optimal_fiber_length>
           <tendon_slack_length>0.305</tendon_slack_length>
           <pennation_angle_at_optimal>0.10471976</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="ext_hal_l_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="ext_hal_l_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="ext_hal_l_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="ext_hal_l_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="ercspn_r">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="ercspn_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -6346,26 +5573,17 @@
           <optimal_fiber_length>0.12</optimal_fiber_length>
           <tendon_slack_length>0.03</tendon_slack_length>
           <pennation_angle_at_optimal>0</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="ercspn_r_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="ercspn_r_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="ercspn_r_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="ercspn_r_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="ercspn_l">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="ercspn_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -6394,26 +5612,17 @@
           <optimal_fiber_length>0.12</optimal_fiber_length>
           <tendon_slack_length>0.03</tendon_slack_length>
           <pennation_angle_at_optimal>0</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="ercspn_l_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="ercspn_l_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="ercspn_l_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="ercspn_l_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="intobl_r">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="intobl_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -6442,26 +5651,17 @@
           <optimal_fiber_length>0.1</optimal_fiber_length>
           <tendon_slack_length>0.1</tendon_slack_length>
           <pennation_angle_at_optimal>0</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="intobl_r_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="intobl_r_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="intobl_r_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="intobl_r_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="intobl_l">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="intobl_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -6490,26 +5690,17 @@
           <optimal_fiber_length>0.1</optimal_fiber_length>
           <tendon_slack_length>0.1</tendon_slack_length>
           <pennation_angle_at_optimal>0</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="intobl_l_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="intobl_l_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="intobl_l_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="intobl_l_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="extobl_r">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="extobl_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -6538,26 +5729,17 @@
           <optimal_fiber_length>0.12</optimal_fiber_length>
           <tendon_slack_length>0.14</tendon_slack_length>
           <pennation_angle_at_optimal>0</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="extobl_r_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="extobl_r_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="extobl_r_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="extobl_r_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
-        <Millard2012EquilibriumMuscle name="extobl_l">
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
+        <Thelen2003Muscle name="extobl_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
             <PathPointSet>
@@ -6586,25 +5768,16 @@
           <optimal_fiber_length>0.12</optimal_fiber_length>
           <tendon_slack_length>0.14</tendon_slack_length>
           <pennation_angle_at_optimal>0</pennation_angle_at_optimal>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <ActiveForceLengthCurve name="extobl_l_ActiveForceLengthCurve">
-            <minimum_value>0</minimum_value>
-          </ActiveForceLengthCurve>
-          <ForceVelocityCurve name="extobl_l_ForceVelocityCurve">
-            <concentric_slope_at_vmax>0</concentric_slope_at_vmax>
-            <concentric_slope_near_vmax>0.25</concentric_slope_near_vmax>
-            <isometric_slope>5</isometric_slope>
-            <eccentric_slope_at_vmax>0</eccentric_slope_at_vmax>
-            <eccentric_slope_near_vmax>0.14999999999999999</eccentric_slope_near_vmax>
-            <max_eccentric_velocity_force_multiplier>1.3999999999999999</max_eccentric_velocity_force_multiplier>
-          </ForceVelocityCurve>
-          <FiberForceLengthCurve name="extobl_l_FiberForceLengthCurve">
-						
-					</FiberForceLengthCurve>
-          <TendonForceLengthCurve name="extobl_l_TendonForceLengthCurve">
-						
-					</TendonForceLengthCurve>
-        </Millard2012EquilibriumMuscle>
+          <FmaxTendonStrain>0.033</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <KshapeActive>0.5</KshapeActive>
+          <KshapePassive>4</KshapePassive>
+          <Af>0.3</Af>
+          <Flen>1.8</Flen>
+        </Thelen2003Muscle>
       </objects>
       <groups>
         <ObjectGroup name="R_hip_abd">

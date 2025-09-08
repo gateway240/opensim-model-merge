@@ -89,7 +89,6 @@ class Constant:
         default=None,
         metadata={
             "type": "Attribute",
-            "required": True,
         },
     )
     value: Optional[int] = field(
@@ -107,7 +106,6 @@ class ConstraintSet:
         default=None,
         metadata={
             "type": "Attribute",
-            "required": True,
         },
     )
     objects: Optional[object] = field(
@@ -179,7 +177,13 @@ class Coordinate:
             "required": True,
         },
     )
-    default_value: Optional[Union[int, Decimal]] = field(
+    motion_type: Optional[str] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    default_value: Optional[Union[float, int, Decimal]] = field(
         default=None,
         metadata={
             "type": "Element",
@@ -210,10 +214,68 @@ class Coordinate:
             "type": "Element",
         },
     )
+    prescribed: Optional[bool] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
     prescribed_function: Optional[object] = field(
         default=None,
         metadata={
             "type": "Element",
+        },
+    )
+
+
+@dataclass
+class DisplayGeometry:
+    geometry_file: Optional[str] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
+        },
+    )
+    color: Optional[str] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
+        },
+    )
+    texture_file: Optional[object] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    transform: Optional[str] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
+        },
+    )
+    scale_factors: Optional[str] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
+        },
+    )
+    display_preference: Optional[int] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
+        },
+    )
+    opacity: Optional[int] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
         },
     )
 
@@ -340,7 +402,6 @@ class LinearFunction:
         default=None,
         metadata={
             "type": "Attribute",
-            "required": True,
         },
     )
     coefficients: Optional[str] = field(
@@ -425,7 +486,6 @@ class PathPoint:
         default=None,
         metadata={
             "type": "Element",
-            "required": True,
         },
     )
     location: Optional[str] = field(
@@ -435,17 +495,7 @@ class PathPoint:
             "required": True,
         },
     )
-
-
-@dataclass
-class PathWrapSet:
-    objects: Optional[object] = field(
-        default=None,
-        metadata={
-            "type": "Element",
-        },
-    )
-    groups: Optional[object] = field(
+    body: Optional[str] = field(
         default=None,
         metadata={
             "type": "Element",
@@ -454,21 +504,15 @@ class PathWrapSet:
 
 
 @dataclass
-class ProbeSet:
-    name: Optional[str] = field(
+class PathWrap:
+    wrap_object: Optional[str] = field(
         default=None,
         metadata={
-            "type": "Attribute",
+            "type": "Element",
             "required": True,
         },
     )
-    objects: Optional[object] = field(
-        default=None,
-        metadata={
-            "type": "Element",
-        },
-    )
-    groups: Optional[object] = field(
+    method: Optional[str] = field(
         default=None,
         metadata={
             "type": "Element",
@@ -529,7 +573,10 @@ class TendonForceLengthCurve:
 
 
 @dataclass
-class WrapObjectSet:
+class Umberger2010MuscleMetabolicsProbeMetabolicMuscleParameter:
+    class Meta:
+        name = "Umberger2010MuscleMetabolicsProbe_MetabolicMuscleParameter"
+
     name: Optional[str] = field(
         default=None,
         metadata={
@@ -537,16 +584,169 @@ class WrapObjectSet:
             "required": True,
         },
     )
-    objects: Optional[object] = field(
+    ratio_slow_twitch_fibers: Optional[float] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
+        },
+    )
+    use_provided_muscle_mass: Optional[bool] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
+        },
+    )
+    provided_muscle_mass: Optional[Decimal] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
+        },
+    )
+
+
+@dataclass
+class WrapCylinder:
+    name: Optional[str] = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+            "required": True,
+        },
+    )
+    display_preference: Optional[int] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
+        },
+    )
+    xyz_body_rotation: Optional[str] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
+        },
+    )
+    translation: Optional[str] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
+        },
+    )
+    active: Optional[bool] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
+        },
+    )
+    quadrant: Optional[str] = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    groups: Optional[object] = field(
+    radius: Optional[float] = field(
         default=None,
         metadata={
             "type": "Element",
+            "required": True,
+        },
+    )
+    length: Optional[float] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
+        },
+    )
+
+
+@dataclass
+class WrapEllipsoid:
+    name: Optional[str] = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+            "required": True,
+        },
+    )
+    xyz_body_rotation: Optional[str] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
+        },
+    )
+    translation: Optional[str] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
+        },
+    )
+    active: Optional[bool] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
+        },
+    )
+    dimensions: Optional[str] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
+        },
+    )
+
+
+@dataclass
+class WrapSphere:
+    name: Optional[str] = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+            "required": True,
+        },
+    )
+    display_preference: Optional[int] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
+        },
+    )
+    xyz_body_rotation: Optional[str] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
+        },
+    )
+    translation: Optional[str] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
+        },
+    )
+    active: Optional[bool] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
+        },
+    )
+    radius: Optional[float] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
         },
     )
 
@@ -651,28 +851,25 @@ class PhysicalOffsetFrame:
 
 
 @dataclass
-class TransformAxis:
-    name: Optional[str] = field(
-        default=None,
+class Coordinates:
+    class Meta:
+        name = "coordinates"
+
+    coordinate: list[Coordinate] = field(
+        default_factory=list,
         metadata={
-            "type": "Attribute",
-            "required": True,
-        },
-    )
-    coordinates: Optional[str] = field(
-        default=None,
-        metadata={
+            "name": "Coordinate",
             "type": "Element",
-            "required": True,
+            "min_occurs": 1,
         },
     )
-    axis: Optional[str] = field(
-        default=None,
-        metadata={
-            "type": "Element",
-            "required": True,
-        },
-    )
+
+
+@dataclass
+class Function:
+    class Meta:
+        name = "function"
+
     constant: Optional[Constant] = field(
         default=None,
         metadata={
@@ -685,28 +882,6 @@ class TransformAxis:
         metadata={
             "name": "LinearFunction",
             "type": "Element",
-        },
-    )
-    simm_spline: Optional[SimmSpline] = field(
-        default=None,
-        metadata={
-            "name": "SimmSpline",
-            "type": "Element",
-        },
-    )
-
-
-@dataclass
-class Coordinates:
-    class Meta:
-        name = "coordinates"
-
-    coordinate: list[Coordinate] = field(
-        default_factory=list,
-        metadata={
-            "name": "Coordinate",
-            "type": "Element",
-            "min_occurs": 1,
         },
     )
 
@@ -952,18 +1127,6 @@ class MovingPathPoint:
 
 
 @dataclass
-class SpatialTransform:
-    transform_axis: list[TransformAxis] = field(
-        default_factory=list,
-        metadata={
-            "name": "TransformAxis",
-            "type": "Element",
-            "min_occurs": 1,
-        },
-    )
-
-
-@dataclass
 class Sphere:
     name: Optional[str] = field(
         default=None,
@@ -998,6 +1161,57 @@ class Sphere:
         metadata={
             "type": "Element",
             "required": True,
+        },
+    )
+
+
+@dataclass
+class TransformAxis:
+    name: Optional[str] = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+            "required": True,
+        },
+    )
+    coordinates: Optional[str] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    axis: Optional[str] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
+        },
+    )
+    function: Optional[Function] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    constant: Optional[Constant] = field(
+        default=None,
+        metadata={
+            "name": "Constant",
+            "type": "Element",
+        },
+    )
+    linear_function: Optional[LinearFunction] = field(
+        default=None,
+        metadata={
+            "name": "LinearFunction",
+            "type": "Element",
+        },
+    )
+    simm_spline: Optional[SimmSpline] = field(
+        default=None,
+        metadata={
+            "name": "SimmSpline",
+            "type": "Element",
         },
     )
 
@@ -1057,80 +1271,13 @@ class BallJoint:
 
 
 @dataclass
-class CustomJoint:
-    name: Optional[str] = field(
-        default=None,
+class SpatialTransform:
+    transform_axis: list[TransformAxis] = field(
+        default_factory=list,
         metadata={
-            "type": "Attribute",
-            "required": True,
-        },
-    )
-    socket_parent_frame: Optional[str] = field(
-        default=None,
-        metadata={
+            "name": "TransformAxis",
             "type": "Element",
-            "required": True,
-        },
-    )
-    socket_child_frame: Optional[str] = field(
-        default=None,
-        metadata={
-            "type": "Element",
-            "required": True,
-        },
-    )
-    coordinates: Optional[Coordinates] = field(
-        default=None,
-        metadata={
-            "type": "Element",
-            "required": True,
-        },
-    )
-    frames: Optional[Frames] = field(
-        default=None,
-        metadata={
-            "type": "Element",
-            "required": True,
-        },
-    )
-    spatial_transform: Optional[SpatialTransform] = field(
-        default=None,
-        metadata={
-            "name": "SpatialTransform",
-            "type": "Element",
-            "required": True,
-        },
-    )
-
-
-@dataclass
-class WeldJoint:
-    name: Optional[str] = field(
-        default=None,
-        metadata={
-            "type": "Attribute",
-            "required": True,
-        },
-    )
-    socket_parent_frame: Optional[str] = field(
-        default=None,
-        metadata={
-            "type": "Element",
-            "required": True,
-        },
-    )
-    socket_child_frame: Optional[str] = field(
-        default=None,
-        metadata={
-            "type": "Element",
-            "required": True,
-        },
-    )
-    frames: Optional[Frames] = field(
-        default=None,
-        metadata={
-            "type": "Element",
-            "required": True,
+            "min_occurs": 1,
         },
     )
 
@@ -1216,6 +1363,386 @@ class Cylinder:
 
 
 @dataclass
+class Objects:
+    class Meta:
+        name = "objects"
+
+    path_point: list[PathPoint] = field(
+        default_factory=list,
+        metadata={
+            "name": "PathPoint",
+            "type": "Element",
+            "sequence": 1,
+        },
+    )
+    conditional_path_point: list[ConditionalPathPoint] = field(
+        default_factory=list,
+        metadata={
+            "name": "ConditionalPathPoint",
+            "type": "Element",
+            "sequence": 2,
+        },
+    )
+    moving_path_point: Optional[MovingPathPoint] = field(
+        default=None,
+        metadata={
+            "name": "MovingPathPoint",
+            "type": "Element",
+        },
+    )
+    wrap_sphere: list[WrapSphere] = field(
+        default_factory=list,
+        metadata={
+            "name": "WrapSphere",
+            "type": "Element",
+            "sequence": 1,
+        },
+    )
+    wrap_cylinder: list[WrapCylinder] = field(
+        default_factory=list,
+        metadata={
+            "name": "WrapCylinder",
+            "type": "Element",
+            "sequence": 2,
+        },
+    )
+    weld_joint: list["WeldJoint"] = field(
+        default_factory=list,
+        metadata={
+            "name": "WeldJoint",
+            "type": "Element",
+            "sequence": 1,
+        },
+    )
+    ball_joint: list[BallJoint] = field(
+        default_factory=list,
+        metadata={
+            "name": "BallJoint",
+            "type": "Element",
+            "sequence": 1,
+        },
+    )
+    umberger2010_muscle_metabolics_probe_metabolic_muscle_parameter: list[
+        Umberger2010MuscleMetabolicsProbeMetabolicMuscleParameter
+    ] = field(
+        default_factory=list,
+        metadata={
+            "name": "Umberger2010MuscleMetabolicsProbe_MetabolicMuscleParameter",
+            "type": "Element",
+        },
+    )
+    umberger2010_muscle_metabolics_probe: Optional[
+        "Umberger2010MuscleMetabolicsProbe"
+    ] = field(
+        default=None,
+        metadata={
+            "name": "Umberger2010MuscleMetabolicsProbe",
+            "type": "Element",
+        },
+    )
+    path_wrap: list[PathWrap] = field(
+        default_factory=list,
+        metadata={
+            "name": "PathWrap",
+            "type": "Element",
+        },
+    )
+    schutte1993_muscle_deprecated: list["Schutte1993MuscleDeprecated"] = field(
+        default_factory=list,
+        metadata={
+            "name": "Schutte1993Muscle_Deprecated",
+            "type": "Element",
+        },
+    )
+    display_geometry: list[DisplayGeometry] = field(
+        default_factory=list,
+        metadata={
+            "name": "DisplayGeometry",
+            "type": "Element",
+        },
+    )
+    coordinate: Optional[Coordinate] = field(
+        default=None,
+        metadata={
+            "name": "Coordinate",
+            "type": "Element",
+        },
+    )
+    wrap_ellipsoid: Optional[WrapEllipsoid] = field(
+        default=None,
+        metadata={
+            "name": "WrapEllipsoid",
+            "type": "Element",
+        },
+    )
+    body: list["Body"] = field(
+        default_factory=list,
+        metadata={
+            "name": "Body",
+            "type": "Element",
+        },
+    )
+    millard2012_equilibrium_muscle: list["Millard2012EquilibriumMuscle"] = (
+        field(
+            default_factory=list,
+            metadata={
+                "name": "Millard2012EquilibriumMuscle",
+                "type": "Element",
+            },
+        )
+    )
+    custom_joint: list["CustomJoint"] = field(
+        default_factory=list,
+        metadata={
+            "name": "CustomJoint",
+            "type": "Element",
+        },
+    )
+    thelen2003_muscle: list["Thelen2003Muscle"] = field(
+        default_factory=list,
+        metadata={
+            "name": "Thelen2003Muscle",
+            "type": "Element",
+        },
+    )
+    marker: list[Marker] = field(
+        default_factory=list,
+        metadata={
+            "name": "Marker",
+            "type": "Element",
+        },
+    )
+
+
+@dataclass
+class BodySet:
+    name: Optional[str] = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    objects: Optional[Objects] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
+        },
+    )
+    groups: Optional[object] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+
+
+@dataclass
+class CoordinateSet:
+    objects: Optional[Objects] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
+        },
+    )
+    groups: Optional[object] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+
+
+@dataclass
+class ForceSet:
+    name: Optional[str] = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    objects: Optional[Objects] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
+        },
+    )
+    groups: Optional[Groups] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
+        },
+    )
+
+
+@dataclass
+class GeometrySet:
+    objects: Optional[Objects] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
+        },
+    )
+    groups: Optional[object] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+
+
+@dataclass
+class JointSet:
+    name: Optional[str] = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+            "required": True,
+        },
+    )
+    objects: Optional[Objects] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
+        },
+    )
+    groups: Optional[object] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+
+
+@dataclass
+class MarkerSet:
+    name: Optional[str] = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    objects: Optional[Objects] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
+        },
+    )
+    groups: Optional[object] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+
+
+@dataclass
+class PathPointSet:
+    objects: Optional[Objects] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
+        },
+    )
+    groups: Optional[object] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+
+
+@dataclass
+class PathWrapSet:
+    objects: Optional[Objects] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
+        },
+    )
+    groups: Optional[object] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+
+
+@dataclass
+class ProbeSet:
+    name: Optional[str] = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    objects: Optional[Objects] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
+        },
+    )
+    groups: Optional[object] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+
+
+@dataclass
+class Umberger2010MuscleMetabolicsProbeMetabolicMuscleParameterSet:
+    class Meta:
+        name = "Umberger2010MuscleMetabolicsProbe_MetabolicMuscleParameterSet"
+
+    objects: Optional[Objects] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
+        },
+    )
+    groups: Optional[object] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+
+
+@dataclass
+class WrapObjectSet:
+    name: Optional[str] = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    objects: Optional[Objects] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
+        },
+    )
+    groups: Optional[object] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+
+
+@dataclass
 class AttachedGeometry:
     class Meta:
         name = "attached_geometry"
@@ -1251,7 +1778,7 @@ class AttachedGeometry:
 
 
 @dataclass
-class Body:
+class CustomJoint:
     name: Optional[str] = field(
         default=None,
         metadata={
@@ -1259,50 +1786,77 @@ class Body:
             "required": True,
         },
     )
-    components: Optional[Components] = field(
+    parent_body: Optional[str] = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    frame_geometry: Optional[FrameGeometry] = field(
-        default=None,
-        metadata={
-            "name": "FrameGeometry",
-            "type": "Element",
-            "required": True,
-        },
-    )
-    attached_geometry: Optional[AttachedGeometry] = field(
-        default=None,
-        metadata={
-            "type": "Element",
-            "required": True,
-        },
-    )
-    wrap_object_set: Optional[WrapObjectSet] = field(
-        default=None,
-        metadata={
-            "name": "WrapObjectSet",
-            "type": "Element",
-        },
-    )
-    mass: Optional[Union[Decimal, float, int]] = field(
-        default=None,
-        metadata={
-            "type": "Element",
-            "required": True,
-        },
-    )
-    mass_center: Optional[str] = field(
+    location_in_parent: Optional[str] = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    inertia: Optional[str] = field(
+    orientation_in_parent: Optional[str] = field(
         default=None,
         metadata={
+            "type": "Element",
+        },
+    )
+    location: Optional[str] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    orientation: Optional[str] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    coordinate_set: Optional[CoordinateSet] = field(
+        default=None,
+        metadata={
+            "name": "CoordinateSet",
+            "type": "Element",
+        },
+    )
+    reverse: Optional[bool] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    socket_parent_frame: Optional[str] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    socket_child_frame: Optional[str] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    coordinates: Optional[Coordinates] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    frames: Optional[Frames] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    spatial_transform: Optional[SpatialTransform] = field(
+        default=None,
+        metadata={
+            "name": "SpatialTransform",
             "type": "Element",
             "required": True,
         },
@@ -1342,89 +1896,7 @@ class Ground:
 
 
 @dataclass
-class Objects:
-    class Meta:
-        name = "objects"
-
-    path_point: list[PathPoint] = field(
-        default_factory=list,
-        metadata={
-            "name": "PathPoint",
-            "type": "Element",
-            "sequence": 1,
-        },
-    )
-    conditional_path_point: list[ConditionalPathPoint] = field(
-        default_factory=list,
-        metadata={
-            "name": "ConditionalPathPoint",
-            "type": "Element",
-        },
-    )
-    moving_path_point: Optional[MovingPathPoint] = field(
-        default=None,
-        metadata={
-            "name": "MovingPathPoint",
-            "type": "Element",
-        },
-    )
-    weld_joint: list[WeldJoint] = field(
-        default_factory=list,
-        metadata={
-            "name": "WeldJoint",
-            "type": "Element",
-            "sequence": 1,
-        },
-    )
-    ball_joint: list[BallJoint] = field(
-        default_factory=list,
-        metadata={
-            "name": "BallJoint",
-            "type": "Element",
-            "sequence": 1,
-        },
-    )
-    millard2012_equilibrium_muscle: list["Millard2012EquilibriumMuscle"] = (
-        field(
-            default_factory=list,
-            metadata={
-                "name": "Millard2012EquilibriumMuscle",
-                "type": "Element",
-            },
-        )
-    )
-    custom_joint: list[CustomJoint] = field(
-        default_factory=list,
-        metadata={
-            "name": "CustomJoint",
-            "type": "Element",
-        },
-    )
-    body: list[Body] = field(
-        default_factory=list,
-        metadata={
-            "name": "Body",
-            "type": "Element",
-        },
-    )
-    thelen2003_muscle: list["Thelen2003Muscle"] = field(
-        default_factory=list,
-        metadata={
-            "name": "Thelen2003Muscle",
-            "type": "Element",
-        },
-    )
-    marker: list[Marker] = field(
-        default_factory=list,
-        metadata={
-            "name": "Marker",
-            "type": "Element",
-        },
-    )
-
-
-@dataclass
-class BodySet:
+class Umberger2010MuscleMetabolicsProbe:
     name: Optional[str] = field(
         default=None,
         metadata={
@@ -1432,14 +1904,118 @@ class BodySet:
             "required": True,
         },
     )
-    objects: Optional[Objects] = field(
+    is_disabled: Optional[bool] = field(
+        default=None,
+        metadata={
+            "name": "isDisabled",
+            "type": "Element",
+            "required": True,
+        },
+    )
+    probe_operation: Optional[str] = field(
         default=None,
         metadata={
             "type": "Element",
             "required": True,
         },
     )
-    groups: Optional[object] = field(
+    initial_conditions_for_integration: Optional[int] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
+        },
+    )
+    activation_maintenance_rate_on: Optional[bool] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
+        },
+    )
+    shortening_rate_on: Optional[bool] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
+        },
+    )
+    basal_rate_on: Optional[bool] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
+        },
+    )
+    mechanical_work_rate_on: Optional[bool] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
+        },
+    )
+    aerobic_factor: Optional[float] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
+        },
+    )
+    report_total_metabolics_only: Optional[bool] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
+        },
+    )
+    umberger2010_muscle_metabolics_probe_metabolic_muscle_parameter_set: Optional[
+        Umberger2010MuscleMetabolicsProbeMetabolicMuscleParameterSet
+    ] = field(
+        default=None,
+        metadata={
+            "name": "Umberger2010MuscleMetabolicsProbe_MetabolicMuscleParameterSet",
+            "type": "Element",
+            "required": True,
+        },
+    )
+
+
+@dataclass
+class VisibleObject:
+    name: Optional[str] = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    geometry_set: Optional[GeometrySet] = field(
+        default=None,
+        metadata={
+            "name": "GeometrySet",
+            "type": "Element",
+            "required": True,
+        },
+    )
+    scale_factors: Optional[str] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
+        },
+    )
+    transform: Optional[str] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    show_axes: Optional[bool] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    display_preference: Optional[int] = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1448,7 +2024,7 @@ class BodySet:
 
 
 @dataclass
-class ForceSet:
+class WeldJoint:
     name: Optional[str] = field(
         default=None,
         metadata={
@@ -1456,80 +2032,56 @@ class ForceSet:
             "required": True,
         },
     )
-    objects: Optional[Objects] = field(
-        default=None,
-        metadata={
-            "type": "Element",
-            "required": True,
-        },
-    )
-    groups: Optional[Groups] = field(
-        default=None,
-        metadata={
-            "type": "Element",
-            "required": True,
-        },
-    )
-
-
-@dataclass
-class JointSet:
-    name: Optional[str] = field(
-        default=None,
-        metadata={
-            "type": "Attribute",
-            "required": True,
-        },
-    )
-    objects: Optional[Objects] = field(
-        default=None,
-        metadata={
-            "type": "Element",
-            "required": True,
-        },
-    )
-    groups: Optional[object] = field(
+    parent_body: Optional[str] = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-
-
-@dataclass
-class MarkerSet:
-    name: Optional[str] = field(
-        default=None,
-        metadata={
-            "type": "Attribute",
-            "required": True,
-        },
-    )
-    objects: Optional[Objects] = field(
-        default=None,
-        metadata={
-            "type": "Element",
-            "required": True,
-        },
-    )
-    groups: Optional[object] = field(
+    location_in_parent: Optional[str] = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-
-
-@dataclass
-class PathPointSet:
-    objects: Optional[Objects] = field(
+    orientation_in_parent: Optional[str] = field(
         default=None,
         metadata={
             "type": "Element",
-            "required": True,
         },
     )
-    groups: Optional[object] = field(
+    location: Optional[str] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    orientation: Optional[str] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    coordinate_set: Optional[CoordinateSet] = field(
+        default=None,
+        metadata={
+            "name": "CoordinateSet",
+            "type": "Element",
+        },
+    )
+    socket_parent_frame: Optional[str] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    socket_child_frame: Optional[str] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    frames: Optional[Frames] = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1543,7 +2095,6 @@ class GeometryPath:
         default=None,
         metadata={
             "type": "Attribute",
-            "required": True,
         },
     )
     path_point_set: Optional[PathPointSet] = field(
@@ -1559,7 +2110,6 @@ class GeometryPath:
         metadata={
             "name": "PathWrapSet",
             "type": "Element",
-            "required": True,
         },
     )
     appearance: Optional[Appearance] = field(
@@ -1567,13 +2117,37 @@ class GeometryPath:
         metadata={
             "name": "Appearance",
             "type": "Element",
-            "required": True,
+        },
+    )
+    visible_object: Optional[VisibleObject] = field(
+        default=None,
+        metadata={
+            "name": "VisibleObject",
+            "type": "Element",
         },
     )
 
 
 @dataclass
-class Model:
+class Joint:
+    weld_joint: Optional[WeldJoint] = field(
+        default=None,
+        metadata={
+            "name": "WeldJoint",
+            "type": "Element",
+        },
+    )
+    custom_joint: Optional[CustomJoint] = field(
+        default=None,
+        metadata={
+            "name": "CustomJoint",
+            "type": "Element",
+        },
+    )
+
+
+@dataclass
+class Body:
     name: Optional[str] = field(
         default=None,
         metadata={
@@ -1581,116 +2155,98 @@ class Model:
             "required": True,
         },
     )
-    ground: Optional[Ground] = field(
+    mass: Optional[Union[float, int, Decimal]] = field(
         default=None,
         metadata={
-            "name": "Ground",
             "type": "Element",
             "required": True,
         },
     )
-    gravity: Optional[str] = field(
+    mass_center: Optional[str] = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    credits: Optional[str] = field(
+    inertia_xx: Optional[Union[float, str, int]] = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    publications: Optional[str] = field(
+    inertia_yy: Optional[Union[float, str, int]] = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    length_units: Optional[str] = field(
+    inertia_zz: Optional[Union[float, str, int]] = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    force_units: Optional[str] = field(
+    inertia_xy: Optional[Union[int, str]] = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    body_set: Optional[BodySet] = field(
+    inertia_xz: Optional[Union[int, str]] = field(
         default=None,
         metadata={
-            "name": "BodySet",
-            "type": "Element",
-            "required": True,
-        },
-    )
-    joint_set: Optional[JointSet] = field(
-        default=None,
-        metadata={
-            "name": "JointSet",
-            "type": "Element",
-            "required": True,
-        },
-    )
-    controller_set: Optional[ControllerSet] = field(
-        default=None,
-        metadata={
-            "name": "ControllerSet",
-            "type": "Element",
-            "required": True,
-        },
-    )
-    constraint_set: Optional[ConstraintSet] = field(
-        default=None,
-        metadata={
-            "name": "ConstraintSet",
             "type": "Element",
         },
     )
-    force_set: Optional[ForceSet] = field(
+    inertia_yz: Optional[Union[int, str]] = field(
         default=None,
         metadata={
-            "name": "ForceSet",
-            "type": "Element",
-            "required": True,
-        },
-    )
-    marker_set: Optional[MarkerSet] = field(
-        default=None,
-        metadata={
-            "name": "MarkerSet",
-            "type": "Element",
-            "required": True,
-        },
-    )
-    contact_geometry_set: Optional[ContactGeometrySet] = field(
-        default=None,
-        metadata={
-            "name": "ContactGeometrySet",
             "type": "Element",
         },
     )
-    probe_set: Optional[ProbeSet] = field(
+    joint: Optional[Joint] = field(
         default=None,
         metadata={
-            "name": "ProbeSet",
+            "name": "Joint",
             "type": "Element",
         },
     )
-    component_set: Optional[ComponentSet] = field(
+    visible_object: Optional[VisibleObject] = field(
         default=None,
         metadata={
-            "name": "ComponentSet",
+            "name": "VisibleObject",
             "type": "Element",
         },
     )
-    model_visual_preferences: Optional[ModelVisualPreferences] = field(
+    components: Optional[Components] = field(
         default=None,
         metadata={
-            "name": "ModelVisualPreferences",
+            "type": "Element",
+        },
+    )
+    frame_geometry: Optional[FrameGeometry] = field(
+        default=None,
+        metadata={
+            "name": "FrameGeometry",
+            "type": "Element",
+        },
+    )
+    attached_geometry: Optional[AttachedGeometry] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    wrap_object_set: Optional[WrapObjectSet] = field(
+        default=None,
+        metadata={
+            "name": "WrapObjectSet",
+            "type": "Element",
+        },
+    )
+    inertia: Optional[str] = field(
+        default=None,
+        metadata={
             "type": "Element",
         },
     )
@@ -1798,19 +2354,71 @@ class Millard2012EquilibriumMuscle:
 
 
 @dataclass
-class OpenSimDocument:
-    version: Optional[int] = field(
+class Schutte1993MuscleDeprecated:
+    class Meta:
+        name = "Schutte1993Muscle_Deprecated"
+
+    name: Optional[str] = field(
         default=None,
         metadata={
-            "name": "Version",
             "type": "Attribute",
             "required": True,
         },
     )
-    model: Optional[Model] = field(
+    geometry_path: Optional[GeometryPath] = field(
         default=None,
         metadata={
-            "name": "Model",
+            "name": "GeometryPath",
+            "type": "Element",
+            "required": True,
+        },
+    )
+    max_isometric_force: Optional[int] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
+        },
+    )
+    optimal_fiber_length: Optional[float] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
+        },
+    )
+    tendon_slack_length: Optional[float] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
+        },
+    )
+    pennation_angle_at_optimal: Optional[Union[float, int]] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
+        },
+    )
+    activation1: Optional[float] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
+        },
+    )
+    activation2: Optional[float] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
+        },
+    )
+    simm_spline: Optional[SimmSpline] = field(
+        default=None,
+        metadata={
+            "name": "SimmSpline",
             "type": "Element",
             "required": True,
         },
@@ -1826,12 +2434,30 @@ class Thelen2003Muscle:
             "required": True,
         },
     )
+    is_disabled: Optional[bool] = field(
+        default=None,
+        metadata={
+            "name": "isDisabled",
+            "type": "Element",
+        },
+    )
+    min_control: Optional[float] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    max_control: Optional[int] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
     applies_force: Optional[bool] = field(
         default=None,
         metadata={
             "name": "appliesForce",
             "type": "Element",
-            "required": True,
         },
     )
     geometry_path: Optional[GeometryPath] = field(
@@ -1846,24 +2472,23 @@ class Thelen2003Muscle:
         default=None,
         metadata={
             "type": "Element",
-            "required": True,
         },
     )
-    max_isometric_force: Optional[int] = field(
+    max_isometric_force: Optional[Union[float, int]] = field(
         default=None,
         metadata={
             "type": "Element",
             "required": True,
         },
     )
-    optimal_fiber_length: Optional[Union[float, Decimal]] = field(
+    optimal_fiber_length: Optional[Union[int, float, Decimal]] = field(
         default=None,
         metadata={
             "type": "Element",
             "required": True,
         },
     )
-    tendon_slack_length: Optional[Union[Decimal, float]] = field(
+    tendon_slack_length: Optional[Union[int, Decimal, float]] = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1877,14 +2502,27 @@ class Thelen2003Muscle:
             "required": True,
         },
     )
-    max_contraction_velocity: Optional[int] = field(
+    activation_time_constant: Optional[float] = field(
         default=None,
         metadata={
             "type": "Element",
             "required": True,
         },
     )
-    fmax_tendon_strain: Optional[Decimal] = field(
+    deactivation_time_constant: Optional[Union[float, Decimal]] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
+        },
+    )
+    max_contraction_velocity: Optional[int] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    fmax_tendon_strain: Optional[Union[float, Decimal]] = field(
         default=None,
         metadata={
             "name": "FmaxTendonStrain",
@@ -1892,7 +2530,7 @@ class Thelen2003Muscle:
             "required": True,
         },
     )
-    fmax_muscle_strain: Optional[Decimal] = field(
+    fmax_muscle_strain: Optional[Union[float, Decimal]] = field(
         default=None,
         metadata={
             "name": "FmaxMuscleStrain",
@@ -1916,7 +2554,7 @@ class Thelen2003Muscle:
             "required": True,
         },
     )
-    af: Optional[Decimal] = field(
+    af: Optional[Union[float, Decimal]] = field(
         default=None,
         metadata={
             "name": "Af",
@@ -1932,16 +2570,164 @@ class Thelen2003Muscle:
             "required": True,
         },
     )
-    activation_time_constant: Optional[float] = field(
+
+
+@dataclass
+class Defaults:
+    class Meta:
+        name = "defaults"
+
+    thelen2003_muscle: Optional[Thelen2003Muscle] = field(
         default=None,
         metadata={
+            "name": "Thelen2003Muscle",
             "type": "Element",
             "required": True,
         },
     )
-    deactivation_time_constant: Optional[Decimal] = field(
+
+
+@dataclass
+class Model:
+    name: Optional[str] = field(
         default=None,
         metadata={
+            "type": "Attribute",
+            "required": True,
+        },
+    )
+    ground: Optional[Ground] = field(
+        default=None,
+        metadata={
+            "name": "Ground",
+            "type": "Element",
+        },
+    )
+    defaults: Optional[Defaults] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    gravity: Optional[str] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    credits: Optional[str] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    publications: Optional[str] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    length_units: Optional[str] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    force_units: Optional[str] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    body_set: Optional[BodySet] = field(
+        default=None,
+        metadata={
+            "name": "BodySet",
+            "type": "Element",
+            "required": True,
+        },
+    )
+    joint_set: Optional[JointSet] = field(
+        default=None,
+        metadata={
+            "name": "JointSet",
+            "type": "Element",
+        },
+    )
+    controller_set: Optional[ControllerSet] = field(
+        default=None,
+        metadata={
+            "name": "ControllerSet",
+            "type": "Element",
+        },
+    )
+    constraint_set: Optional[ConstraintSet] = field(
+        default=None,
+        metadata={
+            "name": "ConstraintSet",
+            "type": "Element",
+        },
+    )
+    force_set: Optional[ForceSet] = field(
+        default=None,
+        metadata={
+            "name": "ForceSet",
+            "type": "Element",
+            "required": True,
+        },
+    )
+    marker_set: Optional[MarkerSet] = field(
+        default=None,
+        metadata={
+            "name": "MarkerSet",
+            "type": "Element",
+            "required": True,
+        },
+    )
+    contact_geometry_set: Optional[ContactGeometrySet] = field(
+        default=None,
+        metadata={
+            "name": "ContactGeometrySet",
+            "type": "Element",
+        },
+    )
+    probe_set: Optional[ProbeSet] = field(
+        default=None,
+        metadata={
+            "name": "ProbeSet",
+            "type": "Element",
+        },
+    )
+    component_set: Optional[ComponentSet] = field(
+        default=None,
+        metadata={
+            "name": "ComponentSet",
+            "type": "Element",
+        },
+    )
+    model_visual_preferences: Optional[ModelVisualPreferences] = field(
+        default=None,
+        metadata={
+            "name": "ModelVisualPreferences",
+            "type": "Element",
+        },
+    )
+
+
+@dataclass
+class OpenSimDocument:
+    version: Optional[int] = field(
+        default=None,
+        metadata={
+            "name": "Version",
+            "type": "Attribute",
+            "required": True,
+        },
+    )
+    model: Optional[Model] = field(
+        default=None,
+        metadata={
+            "name": "Model",
             "type": "Element",
             "required": True,
         },
