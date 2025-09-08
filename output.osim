@@ -1,0 +1,349 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OpenSimDocument Version="40600">
+  <Model name="new_model">
+    <Ground name="ground">
+      <FrameGeometry name="frame_geometry">
+        <socket_frame>..</socket_frame>
+        <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
+      </FrameGeometry>
+    </Ground>
+    <BodySet name="bodyset">
+      <objects>
+        <Body name="ceiling">
+          <FrameGeometry name="frame_geometry">
+            <socket_frame>..</socket_frame>
+            <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
+          </FrameGeometry>
+          <attached_geometry>
+            <Brick name="ceiling">
+              <socket_frame>..</socket_frame>
+              <scale_factors>5 0.10000000149011612 5</scale_factors>
+              <Appearance>
+                <opacity>0.39215686917304993</opacity>
+                <color>1 1 1</color>
+              </Appearance>
+              <half_lengths>0.10000000000000001 0.10000000000000001 0.10000000000000001</half_lengths>
+            </Brick>
+            <Sphere name="ceiling_sphere">
+              <socket_frame>..</socket_frame>
+              <Appearance>
+                <opacity>1</opacity>
+                <color>0 0 1</color>
+              </Appearance>
+              <radius>0.05000000074505806</radius>
+            </Sphere>
+          </attached_geometry>
+          <mass>1</mass>
+          <inertia>0.01 0.01 0.01 0 0 0</inertia>
+        </Body>
+        <Body name="chain_link_middle">
+          <components>
+            <PhysicalOffsetFrame name="chain_link_middle_offsetframe">
+              <FrameGeometry name="frame_geometry">
+                <socket_frame>..</socket_frame>
+                <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
+              </FrameGeometry>
+              <attached_geometry>
+                <Cylinder name="chain_link_middle_offsetframe_geom_1">
+                  <socket_frame>..</socket_frame>
+                  <scale_factors>1 0.5 1</scale_factors>
+                  <Appearance>
+                    <opacity>1</opacity>
+                    <color>1 0 0</color>
+                  </Appearance>
+                  <radius>0.012500000186264515</radius>
+                  <half_height>0.699999988079071</half_height>
+                </Cylinder>
+              </attached_geometry>
+              <socket_parent>..</socket_parent>
+              <translation>0 0.34999999403953552 0</translation>
+            </PhysicalOffsetFrame>
+          </components>
+          <FrameGeometry name="frame_geometry">
+            <socket_frame>..</socket_frame>
+            <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
+          </FrameGeometry>
+          <attached_geometry>
+            <Sphere name="chain_link_middle_geom_1">
+              <socket_frame>..</socket_frame>
+              <scale_factors>1 1 1</scale_factors>
+              <Appearance>
+                <opacity>1</opacity>
+                <color>0 0 1</color>
+              </Appearance>
+              <radius>0.05000000074505806</radius>
+            </Sphere>
+          </attached_geometry>
+          <mass>1</mass>
+          <inertia>0.01 0.01 0.01 0 0 0</inertia>
+        </Body>
+        <Body name="chain_link_bottom">
+          <components>
+            <PhysicalOffsetFrame name="chain_link_bottom_offsetframe">
+              <FrameGeometry name="frame_geometry">
+                <socket_frame>..</socket_frame>
+                <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
+              </FrameGeometry>
+              <attached_geometry>
+                <Cylinder name="chain_link_bottom_offsetframe_geom_1">
+                  <socket_frame>..</socket_frame>
+                  <Appearance>
+                    <opacity>1</opacity>
+                    <color>1 0 0</color>
+                  </Appearance>
+                  <radius>0.012500000186264515</radius>
+                  <half_height>0.25</half_height>
+                </Cylinder>
+              </attached_geometry>
+              <socket_parent>..</socket_parent>
+              <translation>0 0.25 0</translation>
+              <orientation>0 0 0</orientation>
+            </PhysicalOffsetFrame>
+          </components>
+          <FrameGeometry name="frame_geometry">
+            <socket_frame>..</socket_frame>
+            <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
+          </FrameGeometry>
+          <attached_geometry>
+            <Sphere name="chain_link_bottom_geom_1">
+              <socket_frame>..</socket_frame>
+              <Appearance>
+                <opacity>1</opacity>
+                <color>0 0 1</color>
+              </Appearance>
+              <radius>0.05000000074505806</radius>
+            </Sphere>
+          </attached_geometry>
+          <mass>1</mass>
+          <inertia>0.01 0.01 0.01 0 0 0</inertia>
+        </Body>
+        <Body name="punching_sack">
+          <components>
+            <PhysicalOffsetFrame name="punching_bag_offsetframe">
+              <FrameGeometry name="frame_geometry">
+                <socket_frame>..</socket_frame>
+                <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
+              </FrameGeometry>
+              <socket_parent>..</socket_parent>
+              <translation>0 0 0</translation>
+              <orientation>0 0 0</orientation>
+            </PhysicalOffsetFrame>
+            <PhysicalOffsetFrame name="punching_bag_imu_offsetframe">
+              <components>
+                <IMU name="IMU">
+                  <socket_frame>..</socket_frame>
+                </IMU>
+              </components>
+              <FrameGeometry name="frame_geometry">
+                <socket_frame>..</socket_frame>
+                <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
+              </FrameGeometry>
+              <socket_parent>..</socket_parent>
+              <translation>0 -0.75499999523162842 0</translation>
+              <orientation>1.5707962512969971 0 0</orientation>
+            </PhysicalOffsetFrame>
+          </components>
+          <FrameGeometry name="frame_geometry">
+            <socket_frame>..</socket_frame>
+            <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
+          </FrameGeometry>
+          <attached_geometry>
+            <Cylinder name="punching_bag_geom_1">
+              <components>
+                <ContactCylinder name="ContactCylinder">
+                  <socket_frame>/bodyset/punching_sack</socket_frame>
+                  <orientation>1.5707962512969971 0 0</orientation>
+                  <Appearance>
+                    <color>0 1 1</color>
+                    <SurfaceProperties>
+                      <representation>3</representation>
+                    </SurfaceProperties>
+                  </Appearance>
+                  <radius>0.16</radius>
+                </ContactCylinder>
+              </components>
+              <socket_frame>..</socket_frame>
+              <Appearance>
+                <opacity>1</opacity>
+                <color>1 0.87610620260238647 0</color>
+              </Appearance>
+              <radius>0.15915000438690186</radius>
+              <half_height>0.75</half_height>
+            </Cylinder>
+          </attached_geometry>
+          <mass>40</mass>
+          <mass_center>0 0 0</mass_center>
+          <inertia>1 1 1 0 0 0</inertia>
+        </Body>
+      </objects>
+      <groups/>
+    </BodySet>
+    <JointSet name="jointset">
+      <objects>
+        <WeldJoint name="ceiling_to_ground">
+          <socket_parent_frame>ground_offset</socket_parent_frame>
+          <socket_child_frame>ceiling_offset</socket_child_frame>
+          <frames>
+            <PhysicalOffsetFrame name="ground_offset">
+              <FrameGeometry name="frame_geometry">
+                <socket_frame>..</socket_frame>
+                <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
+              </FrameGeometry>
+              <socket_parent>/ground</socket_parent>
+              <translation>0.10000000149011612 3.2999999523162842 1.1499999761581421</translation>
+              <orientation>-0 0 -0</orientation>
+            </PhysicalOffsetFrame>
+            <PhysicalOffsetFrame name="ceiling_offset">
+              <FrameGeometry name="frame_geometry">
+                <socket_frame>..</socket_frame>
+                <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
+              </FrameGeometry>
+              <socket_parent>/bodyset/ceiling</socket_parent>
+              <translation>0 0 0</translation>
+            </PhysicalOffsetFrame>
+          </frames>
+        </WeldJoint>
+        <BallJoint name="chain_link_middle_to_ceiling">
+          <socket_parent_frame>ceiling_offset</socket_parent_frame>
+          <socket_child_frame>chain_link_middle_offset</socket_child_frame>
+          <coordinates>
+            <Coordinate name="rx">
+              <default_value>0</default_value>
+            </Coordinate>
+            <Coordinate name="ry">
+              <default_value>0</default_value>
+            </Coordinate>
+            <Coordinate name="rz">
+              <default_value>0</default_value>
+            </Coordinate>
+          </coordinates>
+          <frames>
+            <PhysicalOffsetFrame name="ceiling_offset">
+              <FrameGeometry name="frame_geometry">
+                <socket_frame>..</socket_frame>
+                <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
+              </FrameGeometry>
+              <socket_parent>/bodyset/ceiling</socket_parent>
+              <translation>0 0 0</translation>
+              <orientation>0 0 0</orientation>
+            </PhysicalOffsetFrame>
+            <PhysicalOffsetFrame name="chain_link_middle_offset">
+              <FrameGeometry name="frame_geometry">
+                <socket_frame>..</socket_frame>
+                <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
+              </FrameGeometry>
+              <socket_parent>/bodyset/chain_link_middle</socket_parent>
+              <translation>0 0.69999998807907104 0</translation>
+              <orientation>0 0 0</orientation>
+            </PhysicalOffsetFrame>
+          </frames>
+        </BallJoint>
+        <WeldJoint name="sack_to_chain_link_bottom">
+          <socket_parent_frame>chain_link_bottom_offset</socket_parent_frame>
+          <socket_child_frame>punching_bag_offset</socket_child_frame>
+          <frames>
+            <PhysicalOffsetFrame name="chain_link_bottom_offset">
+              <FrameGeometry name="frame_geometry">
+                <socket_frame>..</socket_frame>
+                <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
+              </FrameGeometry>
+              <socket_parent>/bodyset/chain_link_bottom</socket_parent>
+            </PhysicalOffsetFrame>
+            <PhysicalOffsetFrame name="punching_bag_offset">
+              <FrameGeometry name="frame_geometry">
+                <socket_frame>..</socket_frame>
+                <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
+              </FrameGeometry>
+              <socket_parent>/bodyset/punching_sack</socket_parent>
+              <translation>0 0.75 0</translation>
+            </PhysicalOffsetFrame>
+          </frames>
+        </WeldJoint>
+        <BallJoint name="chain_link_bottom_to_chain_link_middle">
+          <socket_parent_frame>chain_link_middle_offset</socket_parent_frame>
+          <socket_child_frame>punching_bag_offset</socket_child_frame>
+          <coordinates>
+            <Coordinate name="rx">
+              <default_value>0</default_value>
+            </Coordinate>
+            <Coordinate name="ry">
+              <default_value>0</default_value>
+            </Coordinate>
+            <Coordinate name="rz">
+              <default_value>0</default_value>
+            </Coordinate>
+          </coordinates>
+          <frames>
+            <PhysicalOffsetFrame name="chain_link_middle_offset">
+              <FrameGeometry name="frame_geometry">
+                <socket_frame>..</socket_frame>
+                <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
+              </FrameGeometry>
+              <socket_parent>/bodyset/chain_link_middle</socket_parent>
+              <translation>0 0 0</translation>
+              <orientation>-0 0 -0</orientation>
+            </PhysicalOffsetFrame>
+            <PhysicalOffsetFrame name="punching_bag_offset">
+              <components/>
+              <FrameGeometry name="frame_geometry">
+                <socket_frame>..</socket_frame>
+                <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
+              </FrameGeometry>
+              <socket_parent>/bodyset/chain_link_bottom</socket_parent>
+              <translation>0 0.5 0</translation>
+              <orientation>0 0 0</orientation>
+            </PhysicalOffsetFrame>
+          </frames>
+        </BallJoint>
+      </objects>
+      <groups/>
+    </JointSet>
+    <ControllerSet name="controllerset">
+      <objects/>
+      <groups/>
+    </ControllerSet>
+    <ForceSet name="forceset">
+      <objects/>
+      <groups/>
+    </ForceSet>
+    <MarkerSet name="markerset">
+      <objects>
+        <Marker name="SSM">
+          <socket_parent_frame>/bodyset/punching_sack</socket_parent_frame>
+          <location>0 -0.20000000298023224 -0.16914999485015869</location>
+          <fixed>false</fixed>
+        </Marker>
+        <Marker name="SSB">
+          <socket_parent_frame>/bodyset/punching_sack</socket_parent_frame>
+          <location>0 -0.69999998807907104 -0.16914999485015869</location>
+        </Marker>
+        <Marker name="SBR">
+          <socket_parent_frame>/bodyset/punching_sack</socket_parent_frame>
+          <location>0.10999999940395355 -0.72000002861022949 0.11500000208616257</location>
+        </Marker>
+        <Marker name="SL1">
+          <socket_parent_frame>/bodyset/punching_sack</socket_parent_frame>
+          <location>-0.14000000059604645 0.34999999403953552 -0.10000000149011612</location>
+        </Marker>
+        <Marker name="SL2">
+          <socket_parent_frame>/bodyset/punching_sack</socket_parent_frame>
+          <location>-0.079999998211860657 0.34999999403953552 0.15000000596046448</location>
+        </Marker>
+        <Marker name="SL4">
+          <socket_parent_frame>/bodyset/punching_sack</socket_parent_frame>
+          <location>0.079999998211860657 0.34999999403953552 -0.15000000596046448</location>
+        </Marker>
+        <Marker name="SL3">
+          <socket_parent_frame>/bodyset/punching_sack</socket_parent_frame>
+          <location>0.15000000596046448 0.34999999403953552 0.079999998211860657</location>
+        </Marker>
+      </objects>
+      <groups/>
+    </MarkerSet>
+    <ModelVisualPreferences name="modelvisualpreferences">
+      <ModelDisplayHints>
+        <show_frames>true</show_frames>
+      </ModelDisplayHints>
+    </ModelVisualPreferences>
+  </Model>
+</OpenSimDocument>

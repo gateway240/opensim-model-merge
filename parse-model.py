@@ -1,15 +1,24 @@
 import os
+from pprint import pprint
+from pathlib import Path
 
-from generated import OpenSimDocument
+from osim_schema import OpenSimDocument
 from xsdata.formats.dataclass.parsers import XmlParser
 from xsdata.formats.dataclass.serializers import XmlSerializer
+from xsdata.formats.dataclass.serializers.config import SerializerConfig
 
 models_dir = "models"
-opensack_model = os.path.join(models_dir, "opensack_with_markers.osim")
-base_model = os.path.join(models_dir, "gait2392_thelen2003muscle.osim")
+base_model_name = "gait2392_thelen2003muscle"
+base_opensack_name = "opensack_with_markers"
+# base_model_name = "gait2392_millard2012muscle"
+ext_xml = "xml"
+ext_osim = "osim"
+opensack_model = os.path.join(models_dir, f"{base_opensack_name}.{ext_xml}")
+base_model = os.path.join(models_dir, f"{base_model_name}.{ext_xml}")
 # Parse XML
+
 parser = XmlParser()
-opensim_doc = parser.parse(opensack_model, OpenSimDocument)
+opensim_doc = parser.parse(base_model, OpenSimDocument)
 
 # Modify
 opensim_doc.model.name = "new_model"
@@ -18,6 +27,11 @@ opensim_doc.model.name = "new_model"
 # )
 
 # Serialize back
-serializer = XmlSerializer()
+config = SerializerConfig(indent="  ")
+serializer = XmlSerializer(context=parser.context, config=config)
 new_xml = serializer.render(opensim_doc)
 print(new_xml)
+
+path = Path(f"{base_model_name}-output.{ext_osim}")
+with path.open("w") as fp:
+    serializer.write(fp, opensim_doc)
