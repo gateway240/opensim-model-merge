@@ -38,6 +38,8 @@ def extract_joints_from_bodies(body_list: list[Body]) -> JointSet:
                     if field_name:
                         getattr(objects, field_name).append(joint)
                         print(f"Added {type(joint).__name__} '{joint.name}' to Objects.{field_name}")
+                        # Clear joint from original body
+                        body.joint = None
                     else:
                         print(f"⚠️ Unknown joint type: {type(joint).__name__} — not added.")
                     break  # One joint per body
@@ -60,7 +62,7 @@ opensim_model: OpenSimDocument = parser.parse(base_model, OpenSimDocument)
 # Modify
 new_model_name = f"{base_model_name}_{suffix}"
 opensim_model.model.name = new_model_name
-opensim_model.model.version = 40600
+opensim_model.version = 40600
 # Clear Muscles and Forces
 opensim_model.model.force_set.objects = Objects()
 opensim_model.model.force_set.groups = Groups()
@@ -68,12 +70,12 @@ opensim_model.model.probe_set.objects = Objects()
 # Clear defaults block
 opensim_model.model.defaults = None
 
-joint_set = JointSet()
+# Extract joint set from bodies
 body_set = opensim_model.model.body_set.objects.body
-
 joint_set_extracted = extract_joints_from_bodies(body_set)
-
 opensim_model.model.joint_set = joint_set_extracted
+
+# Create left and right side version
 
 # Serialize back
 config = SerializerConfig(indent="  ")

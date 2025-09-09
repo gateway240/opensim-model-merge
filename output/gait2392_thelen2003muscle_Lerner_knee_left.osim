@@ -31,8 +31,6 @@
     <BodySet name="bodyset">
       <objects>
         <Body name="pelvis">
-          <mass>11.777</mass>
-          <mass_center>-0.070699999999999999 0 0</mass_center>
           <FrameGeometry name="frame_geometry">
             <socket_frame>..</socket_frame>
             <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
@@ -70,11 +68,11 @@
             <objects/>
             <groups/>
           </WrapObjectSet>
+          <mass>11.777</mass>
+          <mass_center>-0.070699999999999999 0 0</mass_center>
           <inertia>0.1028 0.087099999999999997 0.0579 0 0 0</inertia>
         </Body>
         <Body name="femur_r">
-          <mass>9.3014</mass>
-          <mass_center>0 -0.17000000000000001 0</mass_center>
           <FrameGeometry name="frame_geometry">
             <socket_frame>..</socket_frame>
             <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
@@ -94,11 +92,11 @@
             <objects/>
             <groups/>
           </WrapObjectSet>
+          <mass>9.3014</mass>
+          <mass_center>0 -0.17000000000000001 0</mass_center>
           <inertia>0.13389999999999999 0.035099999999999999 0.14119999999999999 0 0 0</inertia>
         </Body>
         <Body name="tibia_r">
-          <mass>3.7075</mass>
-          <mass_center>0 -0.1867 0</mass_center>
           <FrameGeometry name="frame_geometry">
             <socket_frame>..</socket_frame>
             <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
@@ -127,11 +125,11 @@
             <objects/>
             <groups/>
           </WrapObjectSet>
+          <mass>3.7075</mass>
+          <mass_center>0 -0.1867 0</mass_center>
           <inertia>0.0504 0.0051000000000000004 0.0511 0 0 0</inertia>
         </Body>
         <Body name="talus_r">
-          <mass>0.1</mass>
-          <mass_center>0 0 0</mass_center>
           <FrameGeometry name="frame_geometry">
             <socket_frame>..</socket_frame>
             <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
@@ -151,11 +149,11 @@
             <objects/>
             <groups/>
           </WrapObjectSet>
+          <mass>0.1</mass>
+          <mass_center>0 0 0</mass_center>
           <inertia>0.001 0.001 0.001 0 0 0</inertia>
         </Body>
         <Body name="calcn_r">
-          <mass>1.25</mass>
-          <mass_center>0.10000000000000001 0.029999999999999999 0</mass_center>
           <FrameGeometry name="frame_geometry">
             <socket_frame>..</socket_frame>
             <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
@@ -175,11 +173,11 @@
             <objects/>
             <groups/>
           </WrapObjectSet>
+          <mass>1.25</mass>
+          <mass_center>0.10000000000000001 0.029999999999999999 0</mass_center>
           <inertia>0.0014 0.0038999999999999998 0.0041000000000000003 0 0 0</inertia>
         </Body>
         <Body name="toes_r">
-          <mass>0.2166</mass>
-          <mass_center>0.034599999999999999 0.0060000000000000001 -0.017500000000000002</mass_center>
           <FrameGeometry name="frame_geometry">
             <socket_frame>..</socket_frame>
             <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
@@ -199,11 +197,11 @@
             <objects/>
             <groups/>
           </WrapObjectSet>
+          <mass>0.2166</mass>
+          <mass_center>0.034599999999999999 0.0060000000000000001 -0.017500000000000002</mass_center>
           <inertia>0.0001 0.00020000000000000001 0.0001 0 0 0</inertia>
         </Body>
         <Body name="femur_l">
-          <mass>9.3014</mass>
-          <mass_center>0 -0.17000000000000001 0</mass_center>
           <FrameGeometry name="frame_geometry">
             <socket_frame>..</socket_frame>
             <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
@@ -223,11 +221,11 @@
             <objects/>
             <groups/>
           </WrapObjectSet>
+          <mass>9.3014</mass>
+          <mass_center>0 -0.17000000000000001 0</mass_center>
           <inertia>0.13389999999999999 0.035099999999999999 0.14119999999999999 0 0 0</inertia>
         </Body>
         <Body name="tibia_l">
-          <mass>3.7075</mass>
-          <mass_center>0 -0.1867 0</mass_center>
           <FrameGeometry name="frame_geometry">
             <socket_frame>..</socket_frame>
             <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
@@ -256,11 +254,11 @@
             <objects/>
             <groups/>
           </WrapObjectSet>
+          <mass>3.7075</mass>
+          <mass_center>0 -0.1867 0</mass_center>
           <inertia>0.0504 0.0051000000000000004 0.0511 0 0 0</inertia>
         </Body>
         <Body name="talus_l">
-          <mass>0.1</mass>
-          <mass_center>0 0 0</mass_center>
           <FrameGeometry name="frame_geometry">
             <socket_frame>..</socket_frame>
             <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
@@ -280,11 +278,11 @@
             <objects/>
             <groups/>
           </WrapObjectSet>
+          <mass>0.1</mass>
+          <mass_center>0 0 0</mass_center>
           <inertia>0.001 0.001 0.001 0 0 0</inertia>
         </Body>
         <Body name="calcn_l">
-          <mass>1.25</mass>
-          <mass_center>0.10000000000000001 0.029999999999999999 0</mass_center>
           <FrameGeometry name="frame_geometry">
             <socket_frame>..</socket_frame>
             <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
@@ -304,11 +302,11 @@
             <objects/>
             <groups/>
           </WrapObjectSet>
+          <mass>1.25</mass>
+          <mass_center>0.10000000000000001 0.029999999999999999 0</mass_center>
           <inertia>0.0014 0.0038999999999999998 0.0041000000000000003 0 0 0</inertia>
         </Body>
         <Body name="toes_l">
-          <mass>0.2166</mass>
-          <mass_center>0.034599999999999999 0.0060000000000000001 0.017500000000000002</mass_center>
           <FrameGeometry name="frame_geometry">
             <socket_frame>..</socket_frame>
             <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
@@ -328,11 +326,11 @@
             <objects/>
             <groups/>
           </WrapObjectSet>
+          <mass>0.2166</mass>
+          <mass_center>0.034599999999999999 0.0060000000000000001 0.017500000000000002</mass_center>
           <inertia>0.0001 0.00020000000000000001 0.0001 0 0 0</inertia>
         </Body>
         <Body name="torso">
-          <mass>34.2366</mass>
-          <mass_center>-0.029999999999999999 0.32000000000000001 0</mass_center>
           <FrameGeometry name="frame_geometry">
             <socket_frame>..</socket_frame>
             <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
@@ -379,11 +377,11 @@
             <objects/>
             <groups/>
           </WrapObjectSet>
+          <mass>34.2366</mass>
+          <mass_center>-0.029999999999999999 0.32000000000000001 0</mass_center>
           <inertia>1.4744999999999999 0.75549999999999995 1.4314 0 0 0</inertia>
         </Body>
         <Body name="femoral_cond_l">
-          <mass>0</mass>
-          <mass_center>0 0 0</mass_center>
           <components>
             <PhysicalOffsetFrame name="femoral_cond_l_geom_frame_1">
               <FrameGeometry name="frame_geometry">
@@ -396,7 +394,7 @@
                   <scale_factors>1 1 1</scale_factors>
                   <Appearance>
                     <visible>false</visible>
-                    <opacity>0.97999999999999998</opacity>
+                    <opacity>0.98</opacity>
                     <color>0.93333333730697632 0.91764706373214722 0.91764706373214722</color>
                   </Appearance>
                   <mesh_file>fem_cond.vtp</mesh_file>
@@ -416,11 +414,11 @@
             <objects/>
             <groups/>
           </WrapObjectSet>
+          <mass>0</mass>
+          <mass_center>0 0 0</mass_center>
           <inertia>0 0 0 0 0 0</inertia>
         </Body>
         <Body name="sagittal_articulation_frame_l">
-          <mass>0</mass>
-          <mass_center>0 0 0</mass_center>
           <FrameGeometry name="frame_geometry">
             <socket_frame>..</socket_frame>
             <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
@@ -430,11 +428,11 @@
             <objects/>
             <groups/>
           </WrapObjectSet>
+          <mass>0</mass>
+          <mass_center>0 0 0</mass_center>
           <inertia>0 0 0 0 0 0</inertia>
         </Body>
         <Body name="med_cond_l">
-          <mass>0</mass>
-          <mass_center>0 0 0</mass_center>
           <FrameGeometry name="frame_geometry">
             <socket_frame>..</socket_frame>
             <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
@@ -444,7 +442,7 @@
               <socket_frame>..</socket_frame>
               <scale_factors>0.01 0.01 0.01</scale_factors>
               <Appearance>
-                <opacity>0.97999999999999998</opacity>
+                <opacity>0.98</opacity>
                 <color>0.93333333730697632 0.91764706373214722 0.91764706373214722</color>
               </Appearance>
               <mesh_file>sphere.vtp</mesh_file>
@@ -454,11 +452,11 @@
             <objects/>
             <groups/>
           </WrapObjectSet>
+          <mass>0</mass>
+          <mass_center>0 0 0</mass_center>
           <inertia>0 0 0 0 0 0</inertia>
         </Body>
         <Body name="lat_cond_l">
-          <mass>1E-07</mass>
-          <mass_center>0 0 0</mass_center>
           <FrameGeometry name="frame_geometry">
             <socket_frame>..</socket_frame>
             <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
@@ -468,7 +466,7 @@
               <socket_frame>..</socket_frame>
               <scale_factors>0.01 0.01 0.01</scale_factors>
               <Appearance>
-                <opacity>0.97999999999999998</opacity>
+                <opacity>0.98</opacity>
                 <color>0.93333333730697632 0.91764706373214722 0.91764706373214722</color>
               </Appearance>
               <mesh_file>sphere.vtp</mesh_file>
@@ -478,11 +476,11 @@
             <objects/>
             <groups/>
           </WrapObjectSet>
+          <mass>1E-07</mass>
+          <mass_center>0 0 0</mass_center>
           <inertia>9.9999999999999995e-08 9.9999999999999995e-08 9.9999999999999995e-08 0 0 0</inertia>
         </Body>
         <Body name="tibial_plat_l">
-          <mass>0</mass>
-          <mass_center>0 0 0</mass_center>
           <components>
             <PhysicalOffsetFrame name="tibial_plat_l_geom_frame_1">
               <FrameGeometry name="frame_geometry">
@@ -495,7 +493,7 @@
                   <scale_factors>1 1 1</scale_factors>
                   <Appearance>
                     <visible>false</visible>
-                    <opacity>0.97999999999999998</opacity>
+                    <opacity>0.98</opacity>
                     <color>0.93333333730697632 0.91764706373214722 0.91764706373214722</color>
                   </Appearance>
                   <mesh_file>tib_plat.vtp</mesh_file>
@@ -515,11 +513,11 @@
             <objects/>
             <groups/>
           </WrapObjectSet>
+          <mass>0</mass>
+          <mass_center>0 0 0</mass_center>
           <inertia>0 0 0 0 0 0</inertia>
         </Body>
         <Body name="patella_l">
-          <mass>0.0862</mass>
-          <mass_center>0.0018 0.0264 0</mass_center>
           <FrameGeometry name="frame_geometry">
             <socket_frame>..</socket_frame>
             <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
@@ -529,7 +527,7 @@
               <socket_frame>..</socket_frame>
               <scale_factors>1 1 1</scale_factors>
               <Appearance>
-                <opacity>0.97999999999999998</opacity>
+                <opacity>0.98</opacity>
                 <color>0.93333333730697632 0.91764706373214722 0.91764706373214722</color>
               </Appearance>
               <mesh_file>l_patella.vtp</mesh_file>
@@ -539,6 +537,8 @@
             <objects/>
             <groups/>
           </WrapObjectSet>
+          <mass>0.0862</mass>
+          <mass_center>0.0018 0.0264 0</mass_center>
           <inertia>2.8700000000000001e-06 1.311e-05 1.311e-05 0 0 0</inertia>
         </Body>
       </objects>

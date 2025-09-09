@@ -7,11 +7,13 @@ Use `Venitian Blinds` approach
  xsdata generate ./models/gait2392_millard2012muscle.osim
  xsdata generate ./models/gait2392_thelen2003muscle.osim  -p osim_model
  xsdata generate ./models/opensack_with_markers.osim
- xsdata generate models --recursive -p osim_schema --extensions osim
+ xsdata generate models -p osim_schema --extensions osim
 
 ``` 
 
 # Models
+
+> NOTE: Convert models in to current form in OpenSim UI first!
 
 - [OpenSim Models](https://github.com/opensim-org/opensim-models)
     - gait2352 (23 bodies, 52 muscles, no arms, head attached to torso)
