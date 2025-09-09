@@ -8,8 +8,6 @@ from xsdata.formats.dataclass.parsers import XmlParser
 from xsdata.formats.dataclass.serializers import XmlSerializer
 from xsdata.formats.dataclass.serializers.config import SerializerConfig
 
-T = TypeVar("T")
-
 models_dir = "models"
 output_dir = "output"
 base_model_name = "gait2392_thelen2003muscle"
