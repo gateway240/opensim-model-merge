@@ -91,33 +91,11 @@ class Constant:
             "type": "Attribute",
         },
     )
-    value: Optional[int] = field(
+    value: Optional[Union[Decimal, int]] = field(
         default=None,
         metadata={
             "type": "Element",
             "required": True,
-        },
-    )
-
-
-@dataclass
-class ConstraintSet:
-    name: Optional[str] = field(
-        default=None,
-        metadata={
-            "type": "Attribute",
-        },
-    )
-    objects: Optional[object] = field(
-        default=None,
-        metadata={
-            "type": "Element",
-        },
-    )
-    groups: Optional[object] = field(
-        default=None,
-        metadata={
-            "type": "Element",
         },
     )
 
@@ -183,7 +161,7 @@ class Coordinate:
             "type": "Element",
         },
     )
-    default_value: Optional[Union[float, int, Decimal]] = field(
+    default_value: Optional[Union[int, float, Decimal]] = field(
         default=None,
         metadata={
             "type": "Element",
@@ -214,13 +192,19 @@ class Coordinate:
             "type": "Element",
         },
     )
+    prescribed_function: Optional[object] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
     prescribed: Optional[bool] = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    prescribed_function: Optional[object] = field(
+    is_free_to_satisfy_constraints: Optional[bool] = field(
         default=None,
         metadata={
             "type": "Element",
@@ -759,7 +743,7 @@ class Appearance:
             "type": "Element",
         },
     )
-    opacity: Optional[Union[int, Decimal]] = field(
+    opacity: Optional[Union[Decimal, int]] = field(
         default=None,
         metadata={
             "type": "Element",
@@ -861,6 +845,21 @@ class Coordinates:
             "name": "Coordinate",
             "type": "Element",
             "min_occurs": 1,
+        },
+    )
+
+
+@dataclass
+class CoupledCoordinatesFunction:
+    class Meta:
+        name = "coupled_coordinates_function"
+
+    linear_function: Optional[LinearFunction] = field(
+        default=None,
+        metadata={
+            "name": "LinearFunction",
+            "type": "Element",
+            "required": True,
         },
     )
 
@@ -1018,6 +1017,53 @@ class ContactCylinder:
         },
     )
     radius: Optional[float] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
+        },
+    )
+
+
+@dataclass
+class CoordinateCouplerConstraint:
+    name: Optional[str] = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+            "required": True,
+        },
+    )
+    is_enforced: Optional[bool] = field(
+        default=None,
+        metadata={
+            "name": "isEnforced",
+            "type": "Element",
+            "required": True,
+        },
+    )
+    coupled_coordinates_function: Optional[CoupledCoordinatesFunction] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
+        },
+    )
+    independent_coordinate_names: Optional[str] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
+        },
+    )
+    dependent_coordinate_name: Optional[str] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
+        },
+    )
+    scale_factor: Optional[int] = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1187,16 +1233,17 @@ class TransformAxis:
             "required": True,
         },
     )
-    function: Optional[Function] = field(
-        default=None,
-        metadata={
-            "type": "Element",
-        },
-    )
     constant: Optional[Constant] = field(
         default=None,
         metadata={
             "name": "Constant",
+            "type": "Element",
+        },
+    )
+    simm_spline: Optional[SimmSpline] = field(
+        default=None,
+        metadata={
+            "name": "SimmSpline",
             "type": "Element",
         },
     )
@@ -1207,10 +1254,9 @@ class TransformAxis:
             "type": "Element",
         },
     )
-    simm_spline: Optional[SimmSpline] = field(
+    function: Optional[Function] = field(
         default=None,
         metadata={
-            "name": "SimmSpline",
             "type": "Element",
         },
     )
@@ -1283,10 +1329,57 @@ class SpatialTransform:
 
 
 @dataclass
+class WeldConstraint:
+    name: Optional[str] = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+            "required": True,
+        },
+    )
+    is_enforced: Optional[bool] = field(
+        default=None,
+        metadata={
+            "name": "isEnforced",
+            "type": "Element",
+            "required": True,
+        },
+    )
+    socket_frame1: Optional[str] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
+        },
+    )
+    socket_frame2: Optional[str] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
+        },
+    )
+    frames: Optional[Frames] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
+        },
+    )
+
+
+@dataclass
 class Components:
     class Meta:
         name = "components"
 
+    physical_offset_frame: list[PhysicalOffsetFrame] = field(
+        default_factory=list,
+        metadata={
+            "name": "PhysicalOffsetFrame",
+            "type": "Element",
+        },
+    )
     contact_cylinder: Optional[ContactCylinder] = field(
         default=None,
         metadata={
@@ -1298,13 +1391,6 @@ class Components:
         default=None,
         metadata={
             "name": "IMU",
-            "type": "Element",
-        },
-    )
-    physical_offset_frame: list[PhysicalOffsetFrame] = field(
-        default_factory=list,
-        metadata={
-            "name": "PhysicalOffsetFrame",
             "type": "Element",
         },
     )
@@ -1390,6 +1476,38 @@ class Objects:
             "type": "Element",
         },
     )
+    coordinate_coupler_constraint: list[CoordinateCouplerConstraint] = field(
+        default_factory=list,
+        metadata={
+            "name": "CoordinateCouplerConstraint",
+            "type": "Element",
+            "sequence": 1,
+        },
+    )
+    weld_constraint: list[WeldConstraint] = field(
+        default_factory=list,
+        metadata={
+            "name": "WeldConstraint",
+            "type": "Element",
+            "sequence": 2,
+        },
+    )
+    weld_joint: list["WeldJoint"] = field(
+        default_factory=list,
+        metadata={
+            "name": "WeldJoint",
+            "type": "Element",
+            "sequence": 1,
+        },
+    )
+    custom_joint: list["CustomJoint"] = field(
+        default_factory=list,
+        metadata={
+            "name": "CustomJoint",
+            "type": "Element",
+            "sequence": 1,
+        },
+    )
     wrap_sphere: list[WrapSphere] = field(
         default_factory=list,
         metadata={
@@ -1406,20 +1524,19 @@ class Objects:
             "sequence": 2,
         },
     )
-    weld_joint: list["WeldJoint"] = field(
-        default_factory=list,
-        metadata={
-            "name": "WeldJoint",
-            "type": "Element",
-            "sequence": 1,
-        },
-    )
     ball_joint: list[BallJoint] = field(
         default_factory=list,
         metadata={
             "name": "BallJoint",
             "type": "Element",
             "sequence": 1,
+        },
+    )
+    body: list["Body"] = field(
+        default_factory=list,
+        metadata={
+            "name": "Body",
+            "type": "Element",
         },
     )
     umberger2010_muscle_metabolics_probe_metabolic_muscle_parameter: list[
@@ -1475,13 +1592,6 @@ class Objects:
             "type": "Element",
         },
     )
-    body: list["Body"] = field(
-        default_factory=list,
-        metadata={
-            "name": "Body",
-            "type": "Element",
-        },
-    )
     millard2012_equilibrium_muscle: list["Millard2012EquilibriumMuscle"] = (
         field(
             default_factory=list,
@@ -1490,13 +1600,6 @@ class Objects:
                 "type": "Element",
             },
         )
-    )
-    custom_joint: list["CustomJoint"] = field(
-        default_factory=list,
-        metadata={
-            "name": "CustomJoint",
-            "type": "Element",
-        },
     )
     thelen2003_muscle: list["Thelen2003Muscle"] = field(
         default_factory=list,
@@ -1516,6 +1619,29 @@ class Objects:
 
 @dataclass
 class BodySet:
+    name: Optional[str] = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    objects: Optional[Objects] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "required": True,
+        },
+    )
+    groups: Optional[object] = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+
+
+@dataclass
+class ConstraintSet:
     name: Optional[str] = field(
         default=None,
         metadata={
@@ -2155,7 +2281,7 @@ class Body:
             "required": True,
         },
     )
-    mass: Optional[Union[float, int, Decimal]] = field(
+    mass: Optional[Union[float, int, str, Decimal]] = field(
         default=None,
         metadata={
             "type": "Element",
@@ -2673,7 +2799,6 @@ class Model:
         metadata={
             "name": "ForceSet",
             "type": "Element",
-            "required": True,
         },
     )
     marker_set: Optional[MarkerSet] = field(
@@ -2681,7 +2806,6 @@ class Model:
         metadata={
             "name": "MarkerSet",
             "type": "Element",
-            "required": True,
         },
     )
     contact_geometry_set: Optional[ContactGeometrySet] = field(
