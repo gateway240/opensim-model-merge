@@ -10,3 +10,15 @@ Use `Venitian Blinds` approach
  xsdata generate models --recursive -p osim_schema --extensions osim
 
 ``` 
+
+# Models
+
+- [OpenSim Models](https://github.com/opensim-org/opensim-models)
+    - gait2352 (23 bodies, 52 muscles, no arms, head attached to torso)
+    - gait2392 (23 bodies, 92 muscles, no arms, head attached to torso)
+    - Rajagopal2016 (no core or upper body muscles, head attached to torso) 
+    - RajagopalLaiUhlrich2023 (no core or upper body muscles, head attached to torso)
+    - FullBodyModel_Hamner2010_v2_0 (no core or upper body muscles, head attached to torso)
+- [Lerner Knee](https://simtk.org/frs/?group_id=980) (knee adduction/abduction)
+- [DAS3 Arm Model](https://simtk.org/projects/das) (proper arm modeling)
+- [Full Body Model with Core Muscles](https://simtk.org/projects/spine_ribcage)
