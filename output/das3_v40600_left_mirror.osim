@@ -148,7 +148,7 @@
             </Mesh>
           </attached_geometry>
           <mass>0.156</mass>
-          <mass_center>0.098299999999999998 0.0167 0.0041999999999999997</mass_center>
+          <mass_center>-0.0983 0.0167 0.0041999999999999997</mass_center>
           <inertia>6.3999999999999997e-06 2.6299999999999999e-05 2.4300000000000001e-05 -6.7000000000000002e-06 -9.5000000000000005e-06 2.9000000000000002e-06</inertia>
         </Body>
         <Body name="scapula_1">
@@ -186,7 +186,7 @@
             </Mesh>
           </attached_geometry>
           <mass>0.7054</mass>
-          <mass_center>-0.052999999999999999 -0.0229 -0.0247</mass_center>
+          <mass_center>0.053 -0.0229 -0.0247</mass_center>
           <inertia>0.001 0.001 0.001 0 0 0</inertia>
         </Body>
         <Body name="humerus_1">
@@ -306,7 +306,7 @@
             </objects>
           </WrapObjectSet>
           <mass>2.0519</mass>
-          <mass_center>0.0064000000000000003 -0.077600000000000002 -0.0035999999999999999</mass_center>
+          <mass_center>-0.0064 -0.077600000000000002 -0.0035999999999999999</mass_center>
           <inertia>0.0132 0.0019880000000000002 0.0132 0 0 0</inertia>
         </Body>
         <Body name="ulna_r">
@@ -390,7 +390,7 @@
             </objects>
           </WrapObjectSet>
           <mass>0.5464</mass>
-          <mass_center>-0.00029999999999999997 -0.063399999999999998 -0.0038999999999999998</mass_center>
+          <mass_center>0.0003 -0.063399999999999998 -0.0038999999999999998</mass_center>
           <inertia>0.0030585 0.00045324999999999999 0.0030585 0 0 0</inertia>
         </Body>
         <Body name="radius_r">
@@ -474,7 +474,7 @@
             </objects>
           </WrapObjectSet>
           <mass>0.5464</mass>
-          <mass_center>0.0106 -0.1179 -0.0129</mass_center>
+          <mass_center>-0.0106 -0.1179 -0.0129</mass_center>
           <inertia>0.0030585 0.00045324999999999999 0.0030585 0 0 0</inertia>
         </Body>
         <Body name="hand_r">
@@ -710,8 +710,8 @@
           <socket_child_frame>clavicle_r_offset</socket_child_frame>
           <coordinates>
             <Coordinate name="SC_x">
-              <default_value>-0.57446378</default_value>
-              <range>-0.0 -1.4486</range>
+              <default_value>0.57446378</default_value>
+              <range>0 1.4486000000000001</range>
               <clamped>false</clamped>
               <locked>false</locked>
               <prescribed>false</prescribed>
@@ -926,8 +926,8 @@
           <socket_child_frame>scapula_r_offset</socket_child_frame>
           <coordinates>
             <Coordinate name="AC_x">
-              <default_value>0.21051655</default_value>
-              <range>0.2967 -0.3142</range>
+              <default_value>-0.21051655</default_value>
+              <range>-0.29670000000000002 0.31419999999999998</range>
               <clamped>false</clamped>
               <locked>false</locked>
               <prescribed>false</prescribed>
@@ -1012,7 +1012,7 @@
                 <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
               </FrameGeometry>
               <socket_parent>/bodyset/scapula_r</socket_parent>
-              <translation>0.002 -0.023 -0.043900000000000002</translation>
+              <translation>-0.002 -0.023 -0.0439</translation>
               <orientation>0 0 0</orientation>
             </PhysicalOffsetFrame>
             <PhysicalOffsetFrame name="humerus_1_offset">
@@ -1070,8 +1070,8 @@
           <socket_child_frame>humerus_2_offset</socket_child_frame>
           <coordinates>
             <Coordinate name="GH_z">
-              <default_value>-0.5</default_value>
-              <range>-1.4661 0.5236</range>
+              <default_value>0.00379958</default_value>
+              <range>0.5236 -1.4661</range>
               <clamped>false</clamped>
               <locked>false</locked>
               <prescribed>false</prescribed>

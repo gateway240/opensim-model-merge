@@ -147,6 +147,27 @@ def flip_order_and_signs(s):
     numbers = s.split()
     flipped = [-float(num) for num in reversed(numbers)]
     return " ".join(repr(num) for num in flipped)
+def flip_first_number_sign(s):
+    """
+    Given a space-separated string of numbers, flips the sign of the first number only.
+    
+    Parameters:
+        s (str): Input string, e.g. '0.0983 0.0167 0.0042'
+    
+    Returns:
+        str: Modified string with the first number's sign flipped.
+    """
+    numbers = s.split()
+    if not numbers:
+        return s  # return original string if empty
+    
+    # Flip the sign of the first number
+    first_flipped = -float(numbers[0])
+    
+    # Keep the rest as-is
+    result = [repr(first_flipped)] + numbers[1:]
+    
+    return " ".join(result)
 
 
 models_dir = "models"
@@ -285,9 +306,9 @@ else:
 
 joint_coordinate_pairs = [
     ("sc2", "SC_z"),
-    ("sc3", "SC_x"),
+    # ("sc3", "SC_x"),
     ("ac2", "AC_z"),
-    ("ac3", "AC_x"),
+    # ("ac3", "AC_x"),
     # ("gh1", "GH_y"),
     ("gh2", "GH_z"),
     # ("gh3", "GH_yy"),
@@ -304,17 +325,12 @@ for joint_name, coordinate_name in joint_coordinate_pairs:
         )
         if found_coordinate:
             # print(found_coordinate)
-            if found_coordinate.name == "GH_z":
-                print("GHZ")
-                found_coordinate.range = flip_order_and_signs(found_coordinate.range)
-                found_coordinate.default_value = -0.5
-                print(found_coordinate.range)
-            else:
-                found_coordinate.range = flip_signs_in_string(found_coordinate.range)
-                found_coordinate.default_value = -found_coordinate.default_value
+            found_coordinate.range = flip_signs_in_string(found_coordinate.range)
+            found_coordinate.default_value = -found_coordinate.default_value
 
 joint_frame_pairs = [
-    ("gh1", "scapula_r_offset")("rc", "radius_r_offset"),
+    ("gh1", "scapula_r_offset"),
+    ("rc", "radius_r_offset"),
     ("hu", "humerus_r_offset"),
     ("ur", "ulna_r_offset"),
 ]
@@ -343,6 +359,22 @@ for joint_name, frame_name in joint_frame_pairs:
             found_frame.translation = apply_signs("- - -", found_frame.translation)
             # print(found_coordinate)
 
+# Fix the center of masses
+com_bodies = [
+    "clavicle_r",
+    "scapula_r",
+    "humerus_r",
+    "ulna_r",
+    "radius_r",
+]
+
+for body_name in com_bodies:
+    found_body = find_by_name(
+        arm_model.model.body_set.objects.body, body_name
+    )
+    if found_body:
+        print(f"Fixing center of mass for: {found_body.name}")
+        found_body.mass_center = flip_first_number_sign(found_body.mass_center)
 
 # Serialize back
 config = SerializerConfig(indent="  ")
