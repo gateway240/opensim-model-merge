@@ -169,7 +169,7 @@ def bulk_rename_joints_and_coordinates(
 models_dir = "models"
 output_dir = "output"
 arm_model_name = "das3_v40600"
-suffix = "left_rename"
+suffix = "right_rename"
 ext_osim = "osim"
 arm_model = os.path.join(models_dir, f"{arm_model_name}.{ext_osim}")
 # Parse XML

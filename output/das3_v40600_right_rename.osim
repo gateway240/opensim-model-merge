@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <OpenSimDocument Version="40600">
-  <Model name="das3_v40600_left_rename">
+  <Model name="das3_v40600_right_rename">
     <Ground name="ground">
       <FrameGeometry name="frame_geometry">
         <socket_frame>..</socket_frame>
