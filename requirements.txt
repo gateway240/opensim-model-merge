@@ -1,2 +1,3 @@
 black
 git+ssh://git@github.com/gateway240/xsdata.git@alex/extension-flag#egg=xsdata[cli,lxml,soap]
+pyvista
