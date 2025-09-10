@@ -6,6 +6,7 @@ from typing import List, TypeVar, Optional
 from osim_schema import (
     OpenSimDocument,
     Body,
+    Coordinate,
     CustomJoint,
     PhysicalOffsetFrame,
     Objects,
@@ -33,33 +34,121 @@ def extend_objects(dst: Objects, src: Objects):
         if isinstance(src_val, list) and isinstance(dst_val, list):
             dst_val.extend(src_val)
 
+
 def rename_mesh(name: str) -> str:
     # Replace all occurrences of '_r_' with '_l_'
-    name = name.replace('_r_', '_l_')
+    name = name.replace("_r_", "_l_")
 
     # Replace 'r_' at the start with 'l_'
-    if name.startswith('r_'):
-        name = 'l_' + name[2:]
+    if name.startswith("r_"):
+        name = "l_" + name[2:]
 
     # Replace '_r' at the end with '_l'
-    if name.endswith('_r'):
-        name = name[:-2] + '_l'
+    if name.endswith("_r"):
+        name = name[:-2] + "_l"
 
     # Replace single 'r' at the start ONLY if the whole string is 'r' or followed by underscore
-    if name.startswith('r') and (len(name) == 1 or name[1] == '_'):
-        name = 'l' + name[1:]
+    if name.startswith("r") and (len(name) == 1 or name[1] == "_"):
+        name = "l" + name[1:]
 
     # Replace single 'r' at the end ONLY if preceded by underscore or is the whole string
-    if name.endswith('r') and (len(name) == 1 or name[-2] == '_'):
-        name = name[:-1] + 'l'
+    if name.endswith("r") and (len(name) == 1 or name[-2] == "_"):
+        name = name[:-1] + "l"
 
     return name
+
 
 def rename_mesh_file(name: str) -> str:
-    if name.startswith('r'):
-        return 'l' + name[1:]
+    if name.startswith("r"):
+        return "l" + name[1:]
     return name
-    
+
+
+def remove_negatives_from_string(s):
+    """
+    Takes a string of space-separated numbers and returns a string
+    with all negative signs removed (i.e., absolute values).
+    """
+    try:
+        # Split the string, convert to float, take absolute value
+        numbers = [abs(float(num)) for num in s.split()]
+        # Convert back to string with full precision
+        return " ".join(repr(num) for num in numbers)
+    except ValueError:
+        raise ValueError(
+            "Input string must contain only valid float numbers separated by spaces."
+        )
+
+
+def all_negatives_from_string(s):
+    """
+    Takes a string of space-separated numbers and returns a string
+    with all negative signs added.
+    """
+    try:
+        # Split the string, convert to float, take absolute value
+        numbers = [-abs(float(num)) for num in s.split()]
+        # Convert back to string with full precision
+        return " ".join(repr(num) for num in numbers)
+    except ValueError:
+        raise ValueError(
+            "Input string must contain only valid float numbers separated by spaces."
+        )
+
+
+def flip_signs_in_string(s):
+    """
+    Takes a string of space-separated numbers and returns a string
+    with all signs flipped (positive becomes negative and vice versa).
+    """
+    try:
+        numbers = [-float(num) for num in s.split()]
+        return " ".join(repr(num) for num in numbers)
+    except ValueError:
+        raise ValueError(
+            "Input string must contain only valid float numbers separated by spaces."
+        )
+
+
+def apply_signs(signs_str, numbers_str):
+    """
+    Apply a sequence of '+' or '-' signs to numbers in a string.
+
+    Parameters:
+      signs_str (str): Space-separated signs, e.g. '- - +'
+      numbers_str (str): Space-separated numbers, e.g. '0.0014 -0.0152 0.0028'
+
+    Returns:
+      str: space-separated numbers with signs applied
+    """
+    signs = signs_str.split()
+    numbers = numbers_str.split()
+
+    if len(signs) != len(numbers):
+        raise ValueError("Number of signs and numbers must be equal")
+
+    result = []
+    for sign, num_str in zip(signs, numbers):
+        num = abs(float(num_str))
+        if sign == "-":
+            num = -num
+        elif sign != "+":
+            raise ValueError(f"Invalid sign: {sign}")
+        result.append(repr(num))
+
+    return " ".join(result)
+
+
+def flip_order_and_signs(s):
+    """
+    Takes a space-separated string of numbers,
+    reverses the order, and flips the sign of each number.
+    """
+    numbers = s.split()
+    flipped = [-float(num) for num in reversed(numbers)]
+    return " ".join(repr(num) for num in flipped)
+
+
 models_dir = "models"
 output_dir = "output"
 arm_model_name = "das3_v40600"
@@ -75,6 +164,10 @@ arm_model: OpenSimDocument = parser.parse(arm_model, OpenSimDocument)
 new_model_name = f"{arm_model_name}_{suffix}"
 arm_model.model.name = new_model_name
 
+# Clear Muscles and Forces
+arm_model.model.force_set.objects = Objects()
+arm_model.model.force_set.groups = Groups()
+arm_model.model.probe_set.objects = Objects()
 # Clear defaults block
 arm_model.model.defaults = None
 
@@ -86,7 +179,7 @@ for arm_body in arm_body_set:
     name = arm_body.name
     if name == "thorax":
         continue  # Skip 'thorax'
-    if 'r' in name:
+    if "r" in name:
         new_name = rename_mesh(name)
     else:
         new_name = f"{name}_l"
@@ -98,7 +191,7 @@ for arm_body in arm_body_set:
     print(f"Starting: {mesh_name} and {frame_name}")
     if arm_body.attached_geometry:
         # print(arm_body.attached_geometry)
-        found_mesh = find_by_name(arm_body.attached_geometry.mesh, mesh_name )
+        found_mesh = find_by_name(arm_body.attached_geometry.mesh, mesh_name)
         if found_mesh:
             print(f"    Found mesh: {found_mesh.name}")
             new_mesh_name = rename_mesh(found_mesh.name)
@@ -107,17 +200,22 @@ for arm_body in arm_body_set:
             found_mesh.mesh_file = rename_mesh_file(found_mesh.mesh_file)
             print(found_mesh.mesh_file)
             if ".vtp" in found_mesh.mesh_file:
-                found_mesh.mesh_file = found_mesh.mesh_file.replace('.vtp','.obj')
+                found_mesh.mesh_file = found_mesh.mesh_file.replace(".vtp", ".obj")
             found_mesh.name = new_mesh_name
     # print('\nFinished with attached geometry!\n')
     if arm_body.components:
-        found_frame = find_by_name(arm_body.components.physical_offset_frame, frame_name )
+        found_frame = find_by_name(
+            arm_body.components.physical_offset_frame, frame_name
+        )
         if found_frame:
             print(f"    Found frame: {found_frame.name}")
             found_frame_name = found_frame.name
-            new_found_frame= rename_mesh(found_frame_name)
+            new_found_frame = rename_mesh(found_frame_name)
             print(f"    - {new_found_frame}")
-            found_mesh = find_by_name(found_frame.attached_geometry.mesh, mesh_name )
+            if found_frame_name == "hand_r_geom_frame_1":
+                found_frame.translation = apply_signs("+ + +", found_frame.translation)
+                print("found hand")
+            found_mesh = find_by_name(found_frame.attached_geometry.mesh, mesh_name)
             if found_mesh:
                 print(f"    Found mesh: {found_mesh.name}")
                 new_mesh_name = rename_mesh(found_mesh.name)
@@ -125,16 +223,125 @@ for arm_body in arm_body_set:
 
                 found_mesh.mesh_file = rename_mesh_file(found_mesh.mesh_file)
                 if ".vtp" in found_mesh.mesh_file:
-                    found_mesh.mesh_file = found_mesh.mesh_file.replace('.vtp','.obj')
+                    found_mesh.mesh_file = found_mesh.mesh_file.replace(".vtp", ".obj")
                 found_mesh.name = new_mesh_name
 
-            # found_frame.mesh_file = rename_mesh(found_frame.mesh_file)
-            # if ".vtp" in found_frame.mesh_file:
-            #     found_frame.mesh_file = found_frame.mesh_file.replace('.vtp','.obj')
-            # found_frame.name = new_found_frame
 
 # Joints
 arm_joint_set = arm_model.model.joint_set.objects
+# Reset signs on SC joint
+joint_name = "sc1"
+coordinate_name = "SC_y"
+frame_name = "thorax_offset"
+
+found_joint: CustomJoint = find_by_name(
+    arm_model.model.joint_set.objects.custom_joint, joint_name
+)
+if found_joint:
+    print(f"Found joint: {found_joint.name}")
+    found_coordinate: Coordinate = find_by_name(
+        found_joint.coordinates.coordinate, coordinate_name
+    )
+    if found_coordinate:
+        found_coordinate.default_value = -found_coordinate.default_value
+        found_coordinate.range = flip_signs_in_string(found_coordinate.range)
+
+    found_frame: PhysicalOffsetFrame = find_by_name(
+        found_joint.frames.physical_offset_frame, frame_name
+    )
+    if found_frame:
+        signs = "- - +"
+        found_frame.translation = apply_signs(signs, found_frame.translation)
+        print(found_frame.translation)
+else:
+    print(f"Joint '{joint_name}' not found.")
+
+# Reset signs on AC_y joint
+joint_name = "ac1"
+coordinate_name = "AC_y"
+frame_name = "clavicle_r_offset"
+
+found_joint: CustomJoint = find_by_name(
+    arm_model.model.joint_set.objects.custom_joint, joint_name
+)
+if found_joint:
+    print(f"Found joint: {found_joint.name}")
+    found_coordinate: Coordinate = find_by_name(
+        found_joint.coordinates.coordinate, coordinate_name
+    )
+    if found_coordinate:
+        print(found_coordinate)
+        found_coordinate.default_value = -found_coordinate.default_value
+        found_coordinate.range = flip_signs_in_string(found_coordinate.range)
+
+    found_frame: PhysicalOffsetFrame = find_by_name(
+        found_joint.frames.physical_offset_frame, frame_name
+    )
+    if found_frame:
+        found_frame.translation = apply_signs("- - +", found_frame.translation)
+        # print(found_frame.translation)
+else:
+    print(f"Joint '{joint_name}' not found.")
+
+joint_coordinate_pairs = [
+    ("sc2", "SC_z"),
+    ("sc3", "SC_x"),
+    ("ac2", "AC_z"),
+    ("ac3", "AC_x"),
+    # ("gh1", "GH_y"),
+    ("gh2", "GH_z"),
+    # ("gh3", "GH_yy"),
+]
+
+for joint_name, coordinate_name in joint_coordinate_pairs:
+    found_joint: CustomJoint = find_by_name(
+        arm_model.model.joint_set.objects.custom_joint, joint_name
+    )
+    if found_joint:
+        print(f"Found joint: {found_joint.name}")
+        found_coordinate: Coordinate = find_by_name(
+            found_joint.coordinates.coordinate, coordinate_name
+        )
+        if found_coordinate:
+            # print(found_coordinate)
+            if found_coordinate.name == "GH_z":
+                print("GHZ")
+                found_coordinate.range = flip_order_and_signs(found_coordinate.range)
+                found_coordinate.default_value = -0.5
+                print(found_coordinate.range)
+            else:
+                found_coordinate.range = flip_signs_in_string(found_coordinate.range)
+                found_coordinate.default_value = -found_coordinate.default_value
+
+joint_frame_pairs = [
+    ("gh1", "scapula_r_offset")("rc", "radius_r_offset"),
+    ("hu", "humerus_r_offset"),
+    ("ur", "ulna_r_offset"),
+]
+for joint_name, frame_name in joint_frame_pairs:
+    found_joint: CustomJoint = find_by_name(
+        arm_model.model.joint_set.objects.custom_joint, joint_name
+    )
+    if found_joint:
+        print(f"Found joint: {found_joint.name}")
+        found_frame: PhysicalOffsetFrame = find_by_name(
+            found_joint.frames.physical_offset_frame, frame_name
+        )
+        if found_frame:
+            found_frame.translation = apply_signs("- - -", found_frame.translation)
+            # print(found_coordinate)
+
+# For weld joint - make code better
+for joint_name, frame_name in joint_frame_pairs:
+    found_joint = find_by_name(arm_model.model.joint_set.objects.weld_joint, joint_name)
+    if found_joint:
+        print(f"Found joint: {found_joint.name}")
+        found_frame: PhysicalOffsetFrame = find_by_name(
+            found_joint.frames.physical_offset_frame, frame_name
+        )
+        if found_frame:
+            found_frame.translation = apply_signs("- - -", found_frame.translation)
+            # print(found_coordinate)
 
 
 # Serialize back
@@ -146,4 +353,4 @@ output_file = os.path.join(output_dir, f"{new_model_name}.{ext_osim}")
 path = Path(output_file)
 with path.open("w") as fp:
     serializer.write(fp, arm_model)
-print("arm mirror finished!")
+print(f"arm mirror finished! wrote {output_file}")

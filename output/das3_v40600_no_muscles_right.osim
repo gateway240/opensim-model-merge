@@ -144,7 +144,7 @@
                 <opacity>1</opacity>
                 <color>1 1 1</color>
               </Appearance>
-              <mesh_file>rclavicle.vtp</mesh_file>
+              <mesh_file>rclavicle.obj</mesh_file>
             </Mesh>
           </attached_geometry>
           <mass>0.156</mass>
@@ -182,7 +182,7 @@
                 <opacity>1</opacity>
                 <color>1 1 1</color>
               </Appearance>
-              <mesh_file>rscapula.vtp</mesh_file>
+              <mesh_file>rscapula.obj</mesh_file>
             </Mesh>
           </attached_geometry>
           <mass>0.7054</mass>
@@ -220,7 +220,7 @@
                 <opacity>1</opacity>
                 <color>1 1 1</color>
               </Appearance>
-              <mesh_file>rhumerus.vtp</mesh_file>
+              <mesh_file>rhumerus.obj</mesh_file>
             </Mesh>
           </attached_geometry>
           <WrapObjectSet name="wrapobjectset">
@@ -324,7 +324,7 @@
                     <opacity>1</opacity>
                     <color>1 1 1</color>
                   </Appearance>
-                  <mesh_file>rulna.vtp</mesh_file>
+                  <mesh_file>rulna.obj</mesh_file>
                 </Mesh>
               </attached_geometry>
               <socket_parent>..</socket_parent>
@@ -408,7 +408,7 @@
                     <opacity>1</opacity>
                     <color>1 1 1</color>
                   </Appearance>
-                  <mesh_file>rradius.vtp</mesh_file>
+                  <mesh_file>rradius.obj</mesh_file>
                 </Mesh>
               </attached_geometry>
               <socket_parent>..</socket_parent>
@@ -492,7 +492,7 @@
                     <opacity>1</opacity>
                     <color>1 1 1</color>
                   </Appearance>
-                  <mesh_file>r_hand.vtp</mesh_file>
+                  <mesh_file>r_hand.obj</mesh_file>
                 </Mesh>
               </attached_geometry>
               <socket_parent>..</socket_parent>
