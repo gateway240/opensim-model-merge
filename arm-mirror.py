@@ -200,7 +200,7 @@ for arm_body in arm_body_set:
     name = arm_body.name
     if name == "thorax":
         continue  # Skip 'thorax'
-    if "r" in name:
+    if name.endswith("r"):
         new_name = rename_mesh(name)
     else:
         new_name = f"{name}_l"
