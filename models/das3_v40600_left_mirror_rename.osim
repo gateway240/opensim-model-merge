@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <OpenSimDocument Version="40600">
-  <Model name="das3_v40600_left_mirror">
+  <Model name="das3_v40600_left_mirror_rename">
     <Ground name="ground">
       <FrameGeometry name="frame_geometry">
         <socket_frame>..</socket_frame>
@@ -113,7 +113,7 @@
           <mass_center>0 -0.14860000000000001 0.0591</mass_center>
           <inertia>1.2984100000000001 0.55245 1.2984100000000001 0 0 0</inertia>
         </Body>
-        <Body name="clavicle_1">
+        <Body name="clavicle_1_l">
           <FrameGeometry name="frame_geometry">
             <socket_frame>..</socket_frame>
             <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
@@ -122,7 +122,7 @@
           <mass_center>0 0 0</mass_center>
           <inertia>0 0 0 0 0 0</inertia>
         </Body>
-        <Body name="clavicle_2">
+        <Body name="clavicle_2_l">
           <FrameGeometry name="frame_geometry">
             <socket_frame>..</socket_frame>
             <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
@@ -131,7 +131,7 @@
           <mass_center>0 0 0</mass_center>
           <inertia>0 0 0 0 0 0</inertia>
         </Body>
-        <Body name="clavicle_r">
+        <Body name="clavicle_l">
           <FrameGeometry name="frame_geometry">
             <socket_frame>..</socket_frame>
             <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
@@ -151,7 +151,7 @@
           <mass_center>-0.0983 0.0167 0.0041999999999999997</mass_center>
           <inertia>6.3999999999999997e-06 2.6299999999999999e-05 2.4300000000000001e-05 -6.7000000000000002e-06 -9.5000000000000005e-06 2.9000000000000002e-06</inertia>
         </Body>
-        <Body name="scapula_1">
+        <Body name="scapula_1_l">
           <FrameGeometry name="frame_geometry">
             <socket_frame>..</socket_frame>
             <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
@@ -160,7 +160,7 @@
           <mass_center>0 0 0</mass_center>
           <inertia>0 0 0 0 0 0</inertia>
         </Body>
-        <Body name="scapula_2">
+        <Body name="scapula_2_l">
           <FrameGeometry name="frame_geometry">
             <socket_frame>..</socket_frame>
             <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
@@ -169,7 +169,7 @@
           <mass_center>0 0 0</mass_center>
           <inertia>0 0 0 0 0 0</inertia>
         </Body>
-        <Body name="scapula_r">
+        <Body name="scapula_l">
           <FrameGeometry name="frame_geometry">
             <socket_frame>..</socket_frame>
             <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
@@ -189,7 +189,7 @@
           <mass_center>0.053 -0.0229 -0.0247</mass_center>
           <inertia>0.001 0.001 0.001 0 0 0</inertia>
         </Body>
-        <Body name="humerus_1">
+        <Body name="humerus_1_l">
           <FrameGeometry name="frame_geometry">
             <socket_frame>..</socket_frame>
             <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
@@ -198,7 +198,7 @@
           <mass_center>0 0 0</mass_center>
           <inertia>0 0 0 0 0 0</inertia>
         </Body>
-        <Body name="humerus_2">
+        <Body name="humerus_2_l">
           <FrameGeometry name="frame_geometry">
             <socket_frame>..</socket_frame>
             <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
@@ -207,7 +207,7 @@
           <mass_center>0 0 0</mass_center>
           <inertia>0 0 0 0 0 0</inertia>
         </Body>
-        <Body name="humerus_r">
+        <Body name="humerus_l">
           <FrameGeometry name="frame_geometry">
             <socket_frame>..</socket_frame>
             <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
@@ -309,9 +309,9 @@
           <mass_center>-0.0064 -0.077600000000000002 -0.0035999999999999999</mass_center>
           <inertia>0.0132 0.0019880000000000002 0.0132 0 0 0</inertia>
         </Body>
-        <Body name="ulna_r">
+        <Body name="ulna_l">
           <components>
-            <PhysicalOffsetFrame name="ulna_r_geom_frame_1">
+            <PhysicalOffsetFrame name="ulna_l_geom_frame_1">
               <FrameGeometry name="frame_geometry">
                 <socket_frame>..</socket_frame>
                 <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
@@ -393,9 +393,9 @@
           <mass_center>0.0003 -0.063399999999999998 -0.0038999999999999998</mass_center>
           <inertia>0.0030585 0.00045324999999999999 0.0030585 0 0 0</inertia>
         </Body>
-        <Body name="radius_r">
+        <Body name="radius_l">
           <components>
-            <PhysicalOffsetFrame name="radius_r_geom_frame_1">
+            <PhysicalOffsetFrame name="radius_l_geom_frame_1">
               <FrameGeometry name="frame_geometry">
                 <socket_frame>..</socket_frame>
                 <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
@@ -477,9 +477,9 @@
           <mass_center>-0.0106 -0.1179 -0.0129</mass_center>
           <inertia>0.0030585 0.00045324999999999999 0.0030585 0 0 0</inertia>
         </Body>
-        <Body name="hand_r">
+        <Body name="hand_l">
           <components>
-            <PhysicalOffsetFrame name="hand_r_geom_frame_1">
+            <PhysicalOffsetFrame name="hand_l_geom_frame_1">
               <FrameGeometry name="frame_geometry">
                 <socket_frame>..</socket_frame>
                 <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
@@ -537,11 +537,11 @@
             </PhysicalOffsetFrame>
           </frames>
         </WeldJoint>
-        <CustomJoint name="sc1">
+        <CustomJoint name="sc1_l">
           <socket_parent_frame>thorax_offset</socket_parent_frame>
-          <socket_child_frame>clavicle_1_offset</socket_child_frame>
+          <socket_child_frame>clavicle_1_l_offset</socket_child_frame>
           <coordinates>
-            <Coordinate name="SC_y">
+            <Coordinate name="SC_l_y">
               <default_value>0.58444078</default_value>
               <range>1.1345 0.3316</range>
               <clamped>false</clamped>
@@ -559,19 +559,19 @@
               <translation>-0.0014 -0.0152 0.0028</translation>
               <orientation>0 0 0</orientation>
             </PhysicalOffsetFrame>
-            <PhysicalOffsetFrame name="clavicle_1_offset">
+            <PhysicalOffsetFrame name="clavicle_1_l_offset">
               <FrameGeometry name="frame_geometry">
                 <socket_frame>..</socket_frame>
                 <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
               </FrameGeometry>
-              <socket_parent>/bodyset/clavicle_1</socket_parent>
+              <socket_parent>/bodyset/clavicle_1_l</socket_parent>
               <translation>0 0 0</translation>
               <orientation>0 0 0</orientation>
             </PhysicalOffsetFrame>
           </frames>
           <SpatialTransform>
             <TransformAxis name="rotation1">
-              <coordinates>SC_y</coordinates>
+              <coordinates>SC_l_y</coordinates>
               <axis>0 1 0</axis>
               <LinearFunction name="function">
                 <coefficients> 1 0</coefficients>
@@ -609,35 +609,35 @@
             </TransformAxis>
           </SpatialTransform>
         </CustomJoint>
-        <WeldJoint name="rc">
-          <socket_parent_frame>radius_r_offset</socket_parent_frame>
-          <socket_child_frame>hand_r_offset</socket_child_frame>
+        <WeldJoint name="rc_l">
+          <socket_parent_frame>radius_l_offset</socket_parent_frame>
+          <socket_child_frame>hand_l_offset</socket_child_frame>
           <frames>
-            <PhysicalOffsetFrame name="radius_r_offset">
+            <PhysicalOffsetFrame name="radius_l_offset">
               <FrameGeometry name="frame_geometry">
                 <socket_frame>..</socket_frame>
                 <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
               </FrameGeometry>
-              <socket_parent>/bodyset/radius_r</socket_parent>
+              <socket_parent>/bodyset/radius_l</socket_parent>
               <translation>-0.0169 -0.2251 -0.0712</translation>
               <orientation>0 0 0</orientation>
             </PhysicalOffsetFrame>
-            <PhysicalOffsetFrame name="hand_r_offset">
+            <PhysicalOffsetFrame name="hand_l_offset">
               <FrameGeometry name="frame_geometry">
                 <socket_frame>..</socket_frame>
                 <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
               </FrameGeometry>
-              <socket_parent>/bodyset/hand_r</socket_parent>
+              <socket_parent>/bodyset/hand_l</socket_parent>
               <translation>0 0 0</translation>
               <orientation>0 0 0</orientation>
             </PhysicalOffsetFrame>
           </frames>
         </WeldJoint>
-        <CustomJoint name="sc2">
-          <socket_parent_frame>clavicle_1_offset</socket_parent_frame>
-          <socket_child_frame>clavicle_2_offset</socket_child_frame>
+        <CustomJoint name="sc2_l">
+          <socket_parent_frame>clavicle_1_l_offset</socket_parent_frame>
+          <socket_child_frame>clavicle_2_l_offset</socket_child_frame>
           <coordinates>
-            <Coordinate name="SC_z">
+            <Coordinate name="SC_l_z">
               <default_value>-0.0873</default_value>
               <range>-0.0873 -0.5236</range>
               <clamped>false</clamped>
@@ -646,21 +646,21 @@
             </Coordinate>
           </coordinates>
           <frames>
-            <PhysicalOffsetFrame name="clavicle_1_offset">
+            <PhysicalOffsetFrame name="clavicle_1_l_offset">
               <FrameGeometry name="frame_geometry">
                 <socket_frame>..</socket_frame>
                 <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
               </FrameGeometry>
-              <socket_parent>/bodyset/clavicle_1</socket_parent>
+              <socket_parent>/bodyset/clavicle_1_l</socket_parent>
               <translation>0 0 0</translation>
               <orientation>0 0 0</orientation>
             </PhysicalOffsetFrame>
-            <PhysicalOffsetFrame name="clavicle_2_offset">
+            <PhysicalOffsetFrame name="clavicle_2_l_offset">
               <FrameGeometry name="frame_geometry">
                 <socket_frame>..</socket_frame>
                 <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
               </FrameGeometry>
-              <socket_parent>/bodyset/clavicle_2</socket_parent>
+              <socket_parent>/bodyset/clavicle_2_l</socket_parent>
               <translation>0 0 0</translation>
               <orientation>0 0 0</orientation>
             </PhysicalOffsetFrame>
@@ -673,7 +673,7 @@
               </Constant>
             </TransformAxis>
             <TransformAxis name="rotation2">
-              <coordinates>SC_z</coordinates>
+              <coordinates>SC_l_z</coordinates>
               <axis>0 0 1</axis>
               <LinearFunction name="function">
                 <coefficients> 1 0</coefficients>
@@ -705,11 +705,11 @@
             </TransformAxis>
           </SpatialTransform>
         </CustomJoint>
-        <CustomJoint name="sc3">
-          <socket_parent_frame>clavicle_2_offset</socket_parent_frame>
-          <socket_child_frame>clavicle_r_offset</socket_child_frame>
+        <CustomJoint name="sc3_l">
+          <socket_parent_frame>clavicle_2_l_offset</socket_parent_frame>
+          <socket_child_frame>clavicle_l_offset</socket_child_frame>
           <coordinates>
-            <Coordinate name="SC_x">
+            <Coordinate name="SC_l_x">
               <default_value>0.57446378</default_value>
               <range>0 1.4486000000000001</range>
               <clamped>false</clamped>
@@ -718,21 +718,21 @@
             </Coordinate>
           </coordinates>
           <frames>
-            <PhysicalOffsetFrame name="clavicle_2_offset">
+            <PhysicalOffsetFrame name="clavicle_2_l_offset">
               <FrameGeometry name="frame_geometry">
                 <socket_frame>..</socket_frame>
                 <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
               </FrameGeometry>
-              <socket_parent>/bodyset/clavicle_2</socket_parent>
+              <socket_parent>/bodyset/clavicle_2_l</socket_parent>
               <translation>0 0 0</translation>
               <orientation>0 0 0</orientation>
             </PhysicalOffsetFrame>
-            <PhysicalOffsetFrame name="clavicle_r_offset">
+            <PhysicalOffsetFrame name="clavicle_l_offset">
               <FrameGeometry name="frame_geometry">
                 <socket_frame>..</socket_frame>
                 <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
               </FrameGeometry>
-              <socket_parent>/bodyset/clavicle_r</socket_parent>
+              <socket_parent>/bodyset/clavicle_l</socket_parent>
               <translation>0 0 0</translation>
               <orientation>0 0 0</orientation>
             </PhysicalOffsetFrame>
@@ -751,7 +751,7 @@
               </Constant>
             </TransformAxis>
             <TransformAxis name="rotation3">
-              <coordinates>SC_x</coordinates>
+              <coordinates>SC_l_x</coordinates>
               <axis>1 0 0</axis>
               <LinearFunction name="function">
                 <coefficients> 1 0</coefficients>
@@ -777,11 +777,11 @@
             </TransformAxis>
           </SpatialTransform>
         </CustomJoint>
-        <CustomJoint name="ac1">
-          <socket_parent_frame>clavicle_r_offset</socket_parent_frame>
-          <socket_child_frame>scapula_1_offset</socket_child_frame>
+        <CustomJoint name="ac1_l">
+          <socket_parent_frame>clavicle_l_offset</socket_parent_frame>
+          <socket_child_frame>scapula_1_l_offset</socket_child_frame>
           <coordinates>
-            <Coordinate name="AC_y">
+            <Coordinate name="AC_l_y">
               <default_value>-0.7953626</default_value>
               <range>-0.576 -1.2043</range>
               <clamped>false</clamped>
@@ -790,28 +790,28 @@
             </Coordinate>
           </coordinates>
           <frames>
-            <PhysicalOffsetFrame name="clavicle_r_offset">
+            <PhysicalOffsetFrame name="clavicle_l_offset">
               <FrameGeometry name="frame_geometry">
                 <socket_frame>..</socket_frame>
                 <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
               </FrameGeometry>
-              <socket_parent>/bodyset/clavicle_r</socket_parent>
+              <socket_parent>/bodyset/clavicle_l</socket_parent>
               <translation>-0.2077 -0.0001 0.0282</translation>
               <orientation>0 0 0</orientation>
             </PhysicalOffsetFrame>
-            <PhysicalOffsetFrame name="scapula_1_offset">
+            <PhysicalOffsetFrame name="scapula_1_l_offset">
               <FrameGeometry name="frame_geometry">
                 <socket_frame>..</socket_frame>
                 <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
               </FrameGeometry>
-              <socket_parent>/bodyset/scapula_1</socket_parent>
+              <socket_parent>/bodyset/scapula_1_l</socket_parent>
               <translation>0 0 0</translation>
               <orientation>0 0 0</orientation>
             </PhysicalOffsetFrame>
           </frames>
           <SpatialTransform>
             <TransformAxis name="rotation1">
-              <coordinates>AC_y</coordinates>
+              <coordinates>AC_l_y</coordinates>
               <axis>0 1 0</axis>
               <LinearFunction name="function">
                 <coefficients> 1 0</coefficients>
@@ -849,11 +849,11 @@
             </TransformAxis>
           </SpatialTransform>
         </CustomJoint>
-        <CustomJoint name="ac2">
-          <socket_parent_frame>scapula_1_offset</socket_parent_frame>
-          <socket_child_frame>scapula_2_offset</socket_child_frame>
+        <CustomJoint name="ac2_l">
+          <socket_parent_frame>scapula_1_l_offset</socket_parent_frame>
+          <socket_child_frame>scapula_2_l_offset</socket_child_frame>
           <coordinates>
-            <Coordinate name="AC_z">
+            <Coordinate name="AC_l_z">
               <default_value>-0.00799797</default_value>
               <range>0.3819 -0.3491</range>
               <clamped>false</clamped>
@@ -862,21 +862,21 @@
             </Coordinate>
           </coordinates>
           <frames>
-            <PhysicalOffsetFrame name="scapula_1_offset">
+            <PhysicalOffsetFrame name="scapula_1_l_offset">
               <FrameGeometry name="frame_geometry">
                 <socket_frame>..</socket_frame>
                 <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
               </FrameGeometry>
-              <socket_parent>/bodyset/scapula_1</socket_parent>
+              <socket_parent>/bodyset/scapula_1_l</socket_parent>
               <translation>0 0 0</translation>
               <orientation>0 0 0</orientation>
             </PhysicalOffsetFrame>
-            <PhysicalOffsetFrame name="scapula_2_offset">
+            <PhysicalOffsetFrame name="scapula_2_l_offset">
               <FrameGeometry name="frame_geometry">
                 <socket_frame>..</socket_frame>
                 <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
               </FrameGeometry>
-              <socket_parent>/bodyset/scapula_2</socket_parent>
+              <socket_parent>/bodyset/scapula_2_l</socket_parent>
               <translation>0 0 0</translation>
               <orientation>0 0 0</orientation>
             </PhysicalOffsetFrame>
@@ -889,7 +889,7 @@
               </Constant>
             </TransformAxis>
             <TransformAxis name="rotation2">
-              <coordinates>AC_z</coordinates>
+              <coordinates>AC_l_z</coordinates>
               <axis>0 0 1</axis>
               <LinearFunction name="function">
                 <coefficients> 1 0</coefficients>
@@ -921,11 +921,11 @@
             </TransformAxis>
           </SpatialTransform>
         </CustomJoint>
-        <CustomJoint name="ac3">
-          <socket_parent_frame>scapula_2_offset</socket_parent_frame>
-          <socket_child_frame>scapula_r_offset</socket_child_frame>
+        <CustomJoint name="ac3_l">
+          <socket_parent_frame>scapula_2_l_offset</socket_parent_frame>
+          <socket_child_frame>scapula_l_offset</socket_child_frame>
           <coordinates>
-            <Coordinate name="AC_x">
+            <Coordinate name="AC_l_x">
               <default_value>-0.21051655</default_value>
               <range>-0.29670000000000002 0.31419999999999998</range>
               <clamped>false</clamped>
@@ -934,21 +934,21 @@
             </Coordinate>
           </coordinates>
           <frames>
-            <PhysicalOffsetFrame name="scapula_2_offset">
+            <PhysicalOffsetFrame name="scapula_2_l_offset">
               <FrameGeometry name="frame_geometry">
                 <socket_frame>..</socket_frame>
                 <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
               </FrameGeometry>
-              <socket_parent>/bodyset/scapula_2</socket_parent>
+              <socket_parent>/bodyset/scapula_2_l</socket_parent>
               <translation>0 0 0</translation>
               <orientation>0 0 0</orientation>
             </PhysicalOffsetFrame>
-            <PhysicalOffsetFrame name="scapula_r_offset">
+            <PhysicalOffsetFrame name="scapula_l_offset">
               <FrameGeometry name="frame_geometry">
                 <socket_frame>..</socket_frame>
                 <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
               </FrameGeometry>
-              <socket_parent>/bodyset/scapula_r</socket_parent>
+              <socket_parent>/bodyset/scapula_l</socket_parent>
               <translation>0 0 0</translation>
               <orientation>0 0 0</orientation>
             </PhysicalOffsetFrame>
@@ -967,7 +967,7 @@
               </Constant>
             </TransformAxis>
             <TransformAxis name="rotation3">
-              <coordinates>AC_x</coordinates>
+              <coordinates>AC_l_x</coordinates>
               <axis>1 0 0</axis>
               <LinearFunction name="function">
                 <coefficients> 1 0</coefficients>
@@ -993,11 +993,11 @@
             </TransformAxis>
           </SpatialTransform>
         </CustomJoint>
-        <CustomJoint name="gh1">
-          <socket_parent_frame>scapula_r_offset</socket_parent_frame>
-          <socket_child_frame>humerus_1_offset</socket_child_frame>
+        <CustomJoint name="gh1_l">
+          <socket_parent_frame>scapula_l_offset</socket_parent_frame>
+          <socket_child_frame>humerus_1_l_offset</socket_child_frame>
           <coordinates>
-            <Coordinate name="GH_y">
+            <Coordinate name="GH_l_y">
               <default_value>0.76557750628</default_value>
               <range>-2.9670999999999998 3.0543</range>
               <clamped>false</clamped>
@@ -1006,21 +1006,21 @@
             </Coordinate>
           </coordinates>
           <frames>
-            <PhysicalOffsetFrame name="scapula_r_offset">
+            <PhysicalOffsetFrame name="scapula_l_offset">
               <FrameGeometry name="frame_geometry">
                 <socket_frame>..</socket_frame>
                 <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
               </FrameGeometry>
-              <socket_parent>/bodyset/scapula_r</socket_parent>
+              <socket_parent>/bodyset/scapula_l</socket_parent>
               <translation>-0.002 -0.023 -0.0439</translation>
               <orientation>0 0 0</orientation>
             </PhysicalOffsetFrame>
-            <PhysicalOffsetFrame name="humerus_1_offset">
+            <PhysicalOffsetFrame name="humerus_1_l_offset">
               <FrameGeometry name="frame_geometry">
                 <socket_frame>..</socket_frame>
                 <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
               </FrameGeometry>
-              <socket_parent>/bodyset/humerus_1</socket_parent>
+              <socket_parent>/bodyset/humerus_1_l</socket_parent>
               <translation>0 0 0</translation>
               <orientation>0 0 0</orientation>
             </PhysicalOffsetFrame>
@@ -1033,7 +1033,7 @@
               </Constant>
             </TransformAxis>
             <TransformAxis name="rotation2">
-              <coordinates>GH_y</coordinates>
+              <coordinates>GH_l_y</coordinates>
               <axis>0 1 0</axis>
               <LinearFunction name="function">
                 <coefficients> 1 0</coefficients>
@@ -1065,11 +1065,11 @@
             </TransformAxis>
           </SpatialTransform>
         </CustomJoint>
-        <CustomJoint name="gh2">
-          <socket_parent_frame>humerus_1_offset</socket_parent_frame>
-          <socket_child_frame>humerus_2_offset</socket_child_frame>
+        <CustomJoint name="gh2_l">
+          <socket_parent_frame>humerus_1_l_offset</socket_parent_frame>
+          <socket_child_frame>humerus_2_l_offset</socket_child_frame>
           <coordinates>
-            <Coordinate name="GH_z">
+            <Coordinate name="GH_l_z">
               <default_value>0.00379958</default_value>
               <range>0.5236 -1.4661</range>
               <clamped>false</clamped>
@@ -1078,21 +1078,21 @@
             </Coordinate>
           </coordinates>
           <frames>
-            <PhysicalOffsetFrame name="humerus_1_offset">
+            <PhysicalOffsetFrame name="humerus_1_l_offset">
               <FrameGeometry name="frame_geometry">
                 <socket_frame>..</socket_frame>
                 <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
               </FrameGeometry>
-              <socket_parent>/bodyset/humerus_1</socket_parent>
+              <socket_parent>/bodyset/humerus_1_l</socket_parent>
               <translation>0 0 0</translation>
               <orientation>0 0 0</orientation>
             </PhysicalOffsetFrame>
-            <PhysicalOffsetFrame name="humerus_2_offset">
+            <PhysicalOffsetFrame name="humerus_2_l_offset">
               <FrameGeometry name="frame_geometry">
                 <socket_frame>..</socket_frame>
                 <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
               </FrameGeometry>
-              <socket_parent>/bodyset/humerus_2</socket_parent>
+              <socket_parent>/bodyset/humerus_2_l</socket_parent>
               <translation>0 0 0</translation>
               <orientation>0 0 0</orientation>
             </PhysicalOffsetFrame>
@@ -1111,7 +1111,7 @@
               </Constant>
             </TransformAxis>
             <TransformAxis name="rotation3">
-              <coordinates>GH_z</coordinates>
+              <coordinates>GH_l_z</coordinates>
               <axis>0 0 1</axis>
               <LinearFunction name="function">
                 <coefficients> 1 0</coefficients>
@@ -1137,11 +1137,11 @@
             </TransformAxis>
           </SpatialTransform>
         </CustomJoint>
-        <CustomJoint name="gh3">
-          <socket_parent_frame>humerus_2_offset</socket_parent_frame>
-          <socket_child_frame>humerus_r_offset</socket_child_frame>
+        <CustomJoint name="gh3_l">
+          <socket_parent_frame>humerus_2_l_offset</socket_parent_frame>
+          <socket_child_frame>humerus_l_offset</socket_child_frame>
           <coordinates>
-            <Coordinate name="GH_yy">
+            <Coordinate name="GH_l_yy">
               <default_value>-0.60490773</default_value>
               <range>-3.0891999999999999 3.1240999999999999</range>
               <clamped>false</clamped>
@@ -1150,21 +1150,21 @@
             </Coordinate>
           </coordinates>
           <frames>
-            <PhysicalOffsetFrame name="humerus_2_offset">
+            <PhysicalOffsetFrame name="humerus_2_l_offset">
               <FrameGeometry name="frame_geometry">
                 <socket_frame>..</socket_frame>
                 <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
               </FrameGeometry>
-              <socket_parent>/bodyset/humerus_2</socket_parent>
+              <socket_parent>/bodyset/humerus_2_l</socket_parent>
               <translation>0 0 0</translation>
               <orientation>0 0 0</orientation>
             </PhysicalOffsetFrame>
-            <PhysicalOffsetFrame name="humerus_r_offset">
+            <PhysicalOffsetFrame name="humerus_l_offset">
               <FrameGeometry name="frame_geometry">
                 <socket_frame>..</socket_frame>
                 <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
               </FrameGeometry>
-              <socket_parent>/bodyset/humerus_r</socket_parent>
+              <socket_parent>/bodyset/humerus_l</socket_parent>
               <translation>0 0 0</translation>
               <orientation>0 0 0</orientation>
             </PhysicalOffsetFrame>
@@ -1177,7 +1177,7 @@
               </Constant>
             </TransformAxis>
             <TransformAxis name="rotation2">
-              <coordinates>GH_yy</coordinates>
+              <coordinates>GH_l_yy</coordinates>
               <axis>0 1 0</axis>
               <LinearFunction name="function">
                 <coefficients> 1 0</coefficients>
@@ -1209,11 +1209,11 @@
             </TransformAxis>
           </SpatialTransform>
         </CustomJoint>
-        <CustomJoint name="hu">
-          <socket_parent_frame>humerus_r_offset</socket_parent_frame>
-          <socket_child_frame>ulna_r_offset</socket_child_frame>
+        <CustomJoint name="hu_l">
+          <socket_parent_frame>humerus_l_offset</socket_parent_frame>
+          <socket_child_frame>ulna_l_offset</socket_child_frame>
           <coordinates>
-            <Coordinate name="EL_x">
+            <Coordinate name="EL_l_x">
               <default_value>0.08726646</default_value>
               <range>0.087266460000000004 2.44346095</range>
               <clamped>false</clamped>
@@ -1222,28 +1222,28 @@
             </Coordinate>
           </coordinates>
           <frames>
-            <PhysicalOffsetFrame name="humerus_r_offset">
+            <PhysicalOffsetFrame name="humerus_l_offset">
               <FrameGeometry name="frame_geometry">
                 <socket_frame>..</socket_frame>
                 <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
               </FrameGeometry>
-              <socket_parent>/bodyset/humerus_r</socket_parent>
+              <socket_parent>/bodyset/humerus_l</socket_parent>
               <translation>-0.0058 -0.2907 -0.0049</translation>
               <orientation>0 0 0</orientation>
             </PhysicalOffsetFrame>
-            <PhysicalOffsetFrame name="ulna_r_offset">
+            <PhysicalOffsetFrame name="ulna_l_offset">
               <FrameGeometry name="frame_geometry">
                 <socket_frame>..</socket_frame>
                 <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
               </FrameGeometry>
-              <socket_parent>/bodyset/ulna_r</socket_parent>
+              <socket_parent>/bodyset/ulna_l</socket_parent>
               <translation>0 0 0</translation>
               <orientation>0 0 0</orientation>
             </PhysicalOffsetFrame>
           </frames>
           <SpatialTransform>
             <TransformAxis name="rotation1">
-              <coordinates>EL_x</coordinates>
+              <coordinates>EL_l_x</coordinates>
               <axis>0.99976611999999998 0.0084460000000000004 -0.019909</axis>
               <LinearFunction name="function">
                 <coefficients> 1 0</coefficients>
@@ -1281,11 +1281,11 @@
             </TransformAxis>
           </SpatialTransform>
         </CustomJoint>
-        <CustomJoint name="ur">
-          <socket_parent_frame>ulna_r_offset</socket_parent_frame>
-          <socket_child_frame>radius_r_offset</socket_child_frame>
+        <CustomJoint name="ur_l">
+          <socket_parent_frame>ulna_l_offset</socket_parent_frame>
+          <socket_child_frame>radius_l_offset</socket_child_frame>
           <coordinates>
-            <Coordinate name="PS_y">
+            <Coordinate name="PS_l_y">
               <default_value>0.08726646</default_value>
               <range>0.087266460000000004 2.7925268000000001</range>
               <clamped>false</clamped>
@@ -1294,28 +1294,28 @@
             </Coordinate>
           </coordinates>
           <frames>
-            <PhysicalOffsetFrame name="ulna_r_offset">
+            <PhysicalOffsetFrame name="ulna_l_offset">
               <FrameGeometry name="frame_geometry">
                 <socket_frame>..</socket_frame>
                 <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
               </FrameGeometry>
-              <socket_parent>/bodyset/ulna_r</socket_parent>
+              <socket_parent>/bodyset/ulna_l</socket_parent>
               <translation>-0.0171 -0.0133 -0.0163</translation>
               <orientation>0 0 0</orientation>
             </PhysicalOffsetFrame>
-            <PhysicalOffsetFrame name="radius_r_offset">
+            <PhysicalOffsetFrame name="radius_l_offset">
               <FrameGeometry name="frame_geometry">
                 <socket_frame>..</socket_frame>
                 <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
               </FrameGeometry>
-              <socket_parent>/bodyset/radius_r</socket_parent>
+              <socket_parent>/bodyset/radius_l</socket_parent>
               <translation>0 0 0</translation>
               <orientation>0 0 0</orientation>
             </PhysicalOffsetFrame>
           </frames>
           <SpatialTransform>
             <TransformAxis name="rotation1">
-              <coordinates>PS_y</coordinates>
+              <coordinates>PS_l_y</coordinates>
               <axis>-0.11329498 0.97405881999999999 0.19589196</axis>
               <LinearFunction name="function">
                 <coefficients> 1 0</coefficients>
