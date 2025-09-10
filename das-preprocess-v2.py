@@ -18,10 +18,10 @@ def extend_objects(dst: Objects, src: Objects):
             dst_val.extend(src_val)
 
 
-models_dir = "models/das3"
+models_dir = "models"
 output_dir = "output"
 base_model_name = "das3_v40600"
-suffix = "no_muscles"
+suffix = "no_muscles_right"
 ext_osim = "osim"
 base_model = os.path.join(models_dir, f"{base_model_name}.{ext_osim}")
 # Parse XML
