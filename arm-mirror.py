@@ -5,7 +5,6 @@ from typing import List, TypeVar, Optional
 
 from osim_schema import (
     OpenSimDocument,
-    Body,
     Coordinate,
     CustomJoint,
     PhysicalOffsetFrame,

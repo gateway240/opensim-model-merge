@@ -1,21 +1,17 @@
 import os
 from pathlib import Path
-from dataclasses import fields
-from typing import List, TypeVar, Optional
 
 from osim_schema import (
     OpenSimDocument,
-    Body,
-    Coordinate,
-    CustomJoint,
-    PhysicalOffsetFrame,
-    Objects,
-    Groups,
 )
 from xsdata.formats.dataclass.parsers import XmlParser
 from xsdata.formats.dataclass.serializers import XmlSerializer
 from xsdata.formats.dataclass.serializers.config import SerializerConfig
 
+from .src.osim_splicer.rename import (
+    rename_body_and_references,
+    bulk_rename_joints_and_coordinates,
+)
 
 models_dir = "models"
 output_dir = "output"

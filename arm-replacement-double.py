@@ -76,7 +76,7 @@ found_torso: Body = find_by_name(opensim_model.model.body_set.objects.body, tors
 if found_torso:
     print(f"Found torso: {found_torso.name}")
     opensim_model.model.body_set.objects.body.remove(found_torso)
-    print(f"Removed old torso!")
+    print("Removed old torso!")
 
 
 # found_joint: CustomJoint = find_by_name(
@@ -106,7 +106,7 @@ found_thorax: Body = find_by_name(arm_body_set, thorax_name)
 if found_thorax:
     print(f"Found thorax: {found_thorax.name}")
     found_thorax.name = torso_name
-    print(f"Renamed thorax to torso!")
+    print("Renamed thorax to torso!")
 
 
 # Remove old base joint

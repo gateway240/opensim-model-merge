@@ -1,6 +1,5 @@
 import os
 import pyvista as pv
-import numpy as np
 
 geometry_dir = "models/das3/Geometry"
 output_dir = "output/Geometry"

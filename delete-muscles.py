@@ -1,13 +1,8 @@
 import os
 from pathlib import Path
-from dataclasses import fields
-from typing import List, TypeVar, Optional
 
 from osim_schema import (
     OpenSimDocument,
-    Body,
-    CustomJoint,
-    PhysicalOffsetFrame,
     Objects,
     Groups,
 )

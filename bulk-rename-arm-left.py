@@ -1,16 +1,8 @@
 import os
 from pathlib import Path
-from dataclasses import fields
-from typing import List, TypeVar, Optional
 
 from osim_schema import (
     OpenSimDocument,
-    Body,
-    Coordinate,
-    CustomJoint,
-    PhysicalOffsetFrame,
-    Objects,
-    Groups,
 )
 from xsdata.formats.dataclass.parsers import XmlParser
 from xsdata.formats.dataclass.serializers import XmlSerializer
@@ -63,9 +55,6 @@ def rename_body_and_references(model, old_body_name: str, new_body_name: str):
         "ball_joint",
         # Add more joint types if needed
     ]
-
-    old_frame_prefix = f"{old_body_name}_geom_frame"
-    new_frame_prefix = f"{new_body_name}_geom_frame"
 
     for joint_type in joint_types:
         joints = getattr(model.joint_set.objects, joint_type, [])

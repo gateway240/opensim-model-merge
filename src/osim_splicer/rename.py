@@ -45,9 +45,6 @@ def rename_body_and_references(model, old_body_name: str, new_body_name: str):
         # Add more joint types if needed
     ]
 
-    old_frame_prefix = f"{old_body_name}_geom_frame"
-    new_frame_prefix = f"{new_body_name}_geom_frame"
-
     for joint_type in joint_types:
         joints = getattr(model.joint_set.objects, joint_type, [])
         for joint in joints:

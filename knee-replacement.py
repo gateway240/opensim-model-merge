@@ -5,9 +5,7 @@ from typing import List, TypeVar, Optional
 
 from osim_schema import (
     OpenSimDocument,
-    Body,
     CustomJoint,
-    PhysicalOffsetFrame,
     Objects,
     Groups,
 )
@@ -63,7 +61,7 @@ found_joint: CustomJoint = find_by_name(
 if found_joint:
     print(f"Found joint: {found_joint.name}")
     opensim_model.model.joint_set.objects.custom_joint.remove(found_joint)
-    print(f"Removed old knee joint!")
+    print("Removed old knee joint!")
 else:
     print(f"Joint '{joint_name}' not found.")
 
