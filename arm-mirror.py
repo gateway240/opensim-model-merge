@@ -147,26 +147,28 @@ def flip_order_and_signs(s):
     numbers = s.split()
     flipped = [-float(num) for num in reversed(numbers)]
     return " ".join(repr(num) for num in flipped)
+
+
 def flip_first_number_sign(s):
     """
     Given a space-separated string of numbers, flips the sign of the first number only.
-    
+
     Parameters:
         s (str): Input string, e.g. '0.0983 0.0167 0.0042'
-    
+
     Returns:
         str: Modified string with the first number's sign flipped.
     """
     numbers = s.split()
     if not numbers:
         return s  # return original string if empty
-    
+
     # Flip the sign of the first number
     first_flipped = -float(numbers[0])
-    
+
     # Keep the rest as-is
     result = [repr(first_flipped)] + numbers[1:]
-    
+
     return " ".join(result)
 
 
@@ -369,9 +371,7 @@ com_bodies = [
 ]
 
 for body_name in com_bodies:
-    found_body = find_by_name(
-        arm_model.model.body_set.objects.body, body_name
-    )
+    found_body = find_by_name(arm_model.model.body_set.objects.body, body_name)
     if found_body:
         print(f"Fixing center of mass for: {found_body.name}")
         found_body.mass_center = flip_first_number_sign(found_body.mass_center)

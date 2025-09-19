@@ -17,13 +17,34 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-linting = [
+static-analysis = [
+  'black==23.3.0',
+  'mypy',
+  'pre-commit',
   'pylint==2.17.4'
-]
-formatting = [
-  'black==23.3.0'
 ]
 preprocess = [
   'xsdata[cli,lxml,soap] @ git+https://github.com/gateway240/xsdata.git@alex/extension-flag'
 ]
-dev = ['osim_splicer[linting, formatting, preprocess]']
+dev = ['osim_splicer[static-analysis, preprocess]']
+
+[tool.black]
+line-length = 88
+target-version = ['py39']
+exclude = '''
+(
+  /(
+      \.eggs         # exclude a few common directories in the
+    | \.git          # root of the project
+    | \.hg
+    | \.mypy_cache
+    | \.tox
+    | \.venv
+    | _build
+    | buck-out
+    | build
+    | dist
+      src/osim_schema
+  )/
+)
+'''

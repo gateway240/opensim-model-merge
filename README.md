@@ -9,7 +9,7 @@ Use `Venitian Blinds` approach
  xsdata generate ./models/opensack_with_markers.osim
  xsdata generate models -p ./src/osim_schema --extensions osim
 
-``` 
+```
 
 # Models
 
@@ -18,7 +18,7 @@ Use `Venitian Blinds` approach
 - [OpenSim Models](https://github.com/opensim-org/opensim-models)
     - gait2352 (23 bodies, 52 muscles, no arms, head attached to torso)
     - gait2392 (23 bodies, 92 muscles, no arms, head attached to torso)
-    - Rajagopal2016 (no core or upper body muscles, head attached to torso) 
+    - Rajagopal2016 (no core or upper body muscles, head attached to torso)
     - RajagopalLaiUhlrich2023 (no core or upper body muscles, head attached to torso)
     - FullBodyModel_Hamner2010_v2_0 (no core or upper body muscles, head attached to torso)
 - [Lerner Knee](https://simtk.org/frs/?group_id=980) (knee adduction/abduction)

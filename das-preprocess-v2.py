@@ -3,10 +3,19 @@ from pathlib import Path
 from dataclasses import fields
 from typing import List, TypeVar, Optional
 
-from osim_schema import OpenSimDocument, Body, JointSet, CustomJoint, PhysicalOffsetFrame, Objects, Groups
+from osim_schema import (
+    OpenSimDocument,
+    Body,
+    JointSet,
+    CustomJoint,
+    PhysicalOffsetFrame,
+    Objects,
+    Groups,
+)
 from xsdata.formats.dataclass.parsers import XmlParser
 from xsdata.formats.dataclass.serializers import XmlSerializer
 from xsdata.formats.dataclass.serializers.config import SerializerConfig
+
 
 def extend_objects(dst: Objects, src: Objects):
     for field_info in fields(Objects):

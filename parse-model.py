@@ -32,7 +32,7 @@ new_xml = serializer.render(opensim_doc)
 print(new_xml)
 
 
-output_file = os.path.join(output_dir,f"{base_model_name}-output.{ext_osim}")
+output_file = os.path.join(output_dir, f"{base_model_name}-output.{ext_osim}")
 path = Path(output_file)
 with path.open("w") as fp:
     serializer.write(fp, opensim_doc)

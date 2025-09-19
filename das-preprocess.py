@@ -3,10 +3,19 @@ from pathlib import Path
 from dataclasses import fields
 from typing import List, TypeVar, Optional
 
-from osim_schema import OpenSimDocument, Body, JointSet, CustomJoint, PhysicalOffsetFrame, Objects, Groups
+from osim_schema import (
+    OpenSimDocument,
+    Body,
+    JointSet,
+    CustomJoint,
+    PhysicalOffsetFrame,
+    Objects,
+    Groups,
+)
 from xsdata.formats.dataclass.parsers import XmlParser
 from xsdata.formats.dataclass.serializers import XmlSerializer
 from xsdata.formats.dataclass.serializers.config import SerializerConfig
+
 
 def extend_objects(dst: Objects, src: Objects):
     for field_info in fields(Objects):
@@ -16,6 +25,7 @@ def extend_objects(dst: Objects, src: Objects):
         # Extend only if both are lists
         if isinstance(src_val, list) and isinstance(dst_val, list):
             dst_val.extend(src_val)
+
 
 def extract_joints_from_bodies(body_list: list[Body]) -> JointSet:
     objects = Objects()
@@ -37,15 +47,18 @@ def extract_joints_from_bodies(body_list: list[Body]) -> JointSet:
                     field_name = joint_type_field_map.get(type(joint).__name__)
                     if field_name:
                         getattr(objects, field_name).append(joint)
-                        print(f"Added {type(joint).__name__} '{joint.name}' to Objects.{field_name}")
+                        print(
+                            f"Added {type(joint).__name__} '{joint.name}' to Objects.{field_name}"
+                        )
                         # Clear joint from original body
                         body.joint = None
                     else:
-                        print(f"⚠️ Unknown joint type: {type(joint).__name__} — not added.")
+                        print(
+                            f"⚠️ Unknown joint type: {type(joint).__name__} — not added."
+                        )
                     break  # One joint per body
 
     return JointSet(name="jointset", objects=objects)
-
 
 
 models_dir = "models/das3"

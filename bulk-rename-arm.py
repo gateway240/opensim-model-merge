@@ -17,7 +17,6 @@ from xsdata.formats.dataclass.serializers import XmlSerializer
 from xsdata.formats.dataclass.serializers.config import SerializerConfig
 
 
-
 models_dir = "models"
 output_dir = "output"
 arm_model_name = "das3_v40600"

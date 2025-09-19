@@ -1,4 +1,3 @@
-
 def rename_body_and_references(model, old_body_name: str, new_body_name: str):
     """
     Renames a Body and all related references in PhysicalOffsetFrames and JointSet.
