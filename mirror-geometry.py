@@ -1,6 +1,6 @@
 import os
 
-from .src.osim_splicer.mesh_mirror import convert_vtp_to_obj, mirror_vtp
+from src.osim_splicer.mesh_mirror import convert_vtp_to_obj, mirror_vtp
 
 geometry_dir = "models/das3/Geometry"
 output_dir = "output/Geometry"

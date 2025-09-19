@@ -1,7 +1,7 @@
 import os
 from pathlib import Path
 
-from osim_schema import OpenSimDocument
+from src.osim_schema import OpenSimDocument
 from xsdata.formats.dataclass.parsers import XmlParser
 from xsdata.formats.dataclass.serializers import XmlSerializer
 from xsdata.formats.dataclass.serializers.config import SerializerConfig
