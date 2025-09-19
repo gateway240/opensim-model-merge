@@ -31,8 +31,6 @@
     <BodySet name="bodyset">
       <objects>
         <Body name="pelvis">
-          <mass>11.777</mass>
-          <mass_center>-0.070699999999999999 0 0</mass_center>
           <FrameGeometry name="frame_geometry">
             <socket_frame>..</socket_frame>
             <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
@@ -70,11 +68,11 @@
             <objects/>
             <groups/>
           </WrapObjectSet>
+          <mass>11.777</mass>
+          <mass_center>-0.070699999999999999 0 0</mass_center>
           <inertia>0.1028 0.087099999999999997 0.0579 0 0 0</inertia>
         </Body>
         <Body name="femur_r">
-          <mass>9.3014</mass>
-          <mass_center>0 -0.17000000000000001 0</mass_center>
           <FrameGeometry name="frame_geometry">
             <socket_frame>..</socket_frame>
             <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
@@ -94,11 +92,11 @@
             <objects/>
             <groups/>
           </WrapObjectSet>
+          <mass>9.3014</mass>
+          <mass_center>0 -0.17000000000000001 0</mass_center>
           <inertia>0.13389999999999999 0.035099999999999999 0.14119999999999999 0 0 0</inertia>
         </Body>
         <Body name="tibia_r">
-          <mass>3.7075</mass>
-          <mass_center>0 -0.1867 0</mass_center>
           <FrameGeometry name="frame_geometry">
             <socket_frame>..</socket_frame>
             <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
@@ -127,11 +125,11 @@
             <objects/>
             <groups/>
           </WrapObjectSet>
+          <mass>3.7075</mass>
+          <mass_center>0 -0.1867 0</mass_center>
           <inertia>0.0504 0.0051000000000000004 0.0511 0 0 0</inertia>
         </Body>
         <Body name="talus_r">
-          <mass>0.1</mass>
-          <mass_center>0 0 0</mass_center>
           <FrameGeometry name="frame_geometry">
             <socket_frame>..</socket_frame>
             <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
@@ -151,11 +149,11 @@
             <objects/>
             <groups/>
           </WrapObjectSet>
+          <mass>0.1</mass>
+          <mass_center>0 0 0</mass_center>
           <inertia>0.001 0.001 0.001 0 0 0</inertia>
         </Body>
         <Body name="calcn_r">
-          <mass>1.25</mass>
-          <mass_center>0.10000000000000001 0.029999999999999999 0</mass_center>
           <FrameGeometry name="frame_geometry">
             <socket_frame>..</socket_frame>
             <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
@@ -175,11 +173,11 @@
             <objects/>
             <groups/>
           </WrapObjectSet>
+          <mass>1.25</mass>
+          <mass_center>0.10000000000000001 0.029999999999999999 0</mass_center>
           <inertia>0.0014 0.0038999999999999998 0.0041000000000000003 0 0 0</inertia>
         </Body>
         <Body name="toes_r">
-          <mass>0.2166</mass>
-          <mass_center>0.034599999999999999 0.0060000000000000001 -0.017500000000000002</mass_center>
           <FrameGeometry name="frame_geometry">
             <socket_frame>..</socket_frame>
             <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
@@ -199,11 +197,11 @@
             <objects/>
             <groups/>
           </WrapObjectSet>
+          <mass>0.2166</mass>
+          <mass_center>0.034599999999999999 0.0060000000000000001 -0.017500000000000002</mass_center>
           <inertia>0.0001 0.00020000000000000001 0.0001 0 0 0</inertia>
         </Body>
         <Body name="femur_l">
-          <mass>9.3014</mass>
-          <mass_center>0 -0.17000000000000001 0</mass_center>
           <FrameGeometry name="frame_geometry">
             <socket_frame>..</socket_frame>
             <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
@@ -223,11 +221,11 @@
             <objects/>
             <groups/>
           </WrapObjectSet>
+          <mass>9.3014</mass>
+          <mass_center>0 -0.17000000000000001 0</mass_center>
           <inertia>0.13389999999999999 0.035099999999999999 0.14119999999999999 0 0 0</inertia>
         </Body>
         <Body name="tibia_l">
-          <mass>3.7075</mass>
-          <mass_center>0 -0.1867 0</mass_center>
           <FrameGeometry name="frame_geometry">
             <socket_frame>..</socket_frame>
             <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
@@ -256,11 +254,11 @@
             <objects/>
             <groups/>
           </WrapObjectSet>
+          <mass>3.7075</mass>
+          <mass_center>0 -0.1867 0</mass_center>
           <inertia>0.0504 0.0051000000000000004 0.0511 0 0 0</inertia>
         </Body>
         <Body name="talus_l">
-          <mass>0.1</mass>
-          <mass_center>0 0 0</mass_center>
           <FrameGeometry name="frame_geometry">
             <socket_frame>..</socket_frame>
             <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
@@ -280,11 +278,11 @@
             <objects/>
             <groups/>
           </WrapObjectSet>
+          <mass>0.1</mass>
+          <mass_center>0 0 0</mass_center>
           <inertia>0.001 0.001 0.001 0 0 0</inertia>
         </Body>
         <Body name="calcn_l">
-          <mass>1.25</mass>
-          <mass_center>0.10000000000000001 0.029999999999999999 0</mass_center>
           <FrameGeometry name="frame_geometry">
             <socket_frame>..</socket_frame>
             <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
@@ -304,11 +302,11 @@
             <objects/>
             <groups/>
           </WrapObjectSet>
+          <mass>1.25</mass>
+          <mass_center>0.10000000000000001 0.029999999999999999 0</mass_center>
           <inertia>0.0014 0.0038999999999999998 0.0041000000000000003 0 0 0</inertia>
         </Body>
         <Body name="toes_l">
-          <mass>0.2166</mass>
-          <mass_center>0.034599999999999999 0.0060000000000000001 0.017500000000000002</mass_center>
           <FrameGeometry name="frame_geometry">
             <socket_frame>..</socket_frame>
             <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
@@ -328,11 +326,11 @@
             <objects/>
             <groups/>
           </WrapObjectSet>
+          <mass>0.2166</mass>
+          <mass_center>0.034599999999999999 0.0060000000000000001 0.017500000000000002</mass_center>
           <inertia>0.0001 0.00020000000000000001 0.0001 0 0 0</inertia>
         </Body>
         <Body name="torso">
-          <mass>34.2366</mass>
-          <mass_center>-0.029999999999999999 0.32000000000000001 0</mass_center>
           <FrameGeometry name="frame_geometry">
             <socket_frame>..</socket_frame>
             <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
@@ -379,10 +377,11 @@
             <objects/>
             <groups/>
           </WrapObjectSet>
+          <mass>34.2366</mass>
+          <mass_center>-0.029999999999999999 0.32000000000000001 0</mass_center>
           <inertia>1.4744999999999999 0.75549999999999995 1.4314 0 0 0</inertia>
         </Body>
         <Body name="ceiling">
-          <mass>1</mass>
           <FrameGeometry name="frame_geometry">
             <socket_frame>..</socket_frame>
             <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
@@ -392,7 +391,7 @@
               <socket_frame>..</socket_frame>
               <scale_factors>5 0.10000000149011612 5</scale_factors>
               <Appearance>
-                <opacity>0.39215686917304993</opacity>
+                <opacity>0.3921568691730499</opacity>
                 <color>1 1 1</color>
               </Appearance>
               <half_lengths>0.10000000000000001 0.10000000000000001 0.10000000000000001</half_lengths>
@@ -406,10 +405,10 @@
               <radius>0.05000000074505806</radius>
             </Sphere>
           </attached_geometry>
+          <mass>1</mass>
           <inertia>0.01 0.01 0.01 0 0 0</inertia>
         </Body>
         <Body name="chain_link_middle">
-          <mass>1</mass>
           <components>
             <PhysicalOffsetFrame name="chain_link_middle_offsetframe">
               <FrameGeometry name="frame_geometry">
@@ -447,10 +446,10 @@
               <radius>0.05000000074505806</radius>
             </Sphere>
           </attached_geometry>
+          <mass>1</mass>
           <inertia>0.01 0.01 0.01 0 0 0</inertia>
         </Body>
         <Body name="chain_link_bottom">
-          <mass>1</mass>
           <components>
             <PhysicalOffsetFrame name="chain_link_bottom_offsetframe">
               <FrameGeometry name="frame_geometry">
@@ -487,11 +486,10 @@
               <radius>0.05000000074505806</radius>
             </Sphere>
           </attached_geometry>
+          <mass>1</mass>
           <inertia>0.01 0.01 0.01 0 0 0</inertia>
         </Body>
         <Body name="punching_sack">
-          <mass>40</mass>
-          <mass_center>0 0 0</mass_center>
           <components>
             <PhysicalOffsetFrame name="punching_bag_offsetframe">
               <FrameGeometry name="frame_geometry">
@@ -545,6 +543,8 @@
               <half_height>0.75</half_height>
             </Cylinder>
           </attached_geometry>
+          <mass>40</mass>
+          <mass_center>0 0 0</mass_center>
           <inertia>1 1 1 0 0 0</inertia>
         </Body>
       </objects>
@@ -575,98 +575,6 @@
             </PhysicalOffsetFrame>
           </frames>
         </WeldJoint>
-        <BallJoint name="chain_link_middle_to_ceiling">
-          <socket_parent_frame>ceiling_offset</socket_parent_frame>
-          <socket_child_frame>chain_link_middle_offset</socket_child_frame>
-          <coordinates>
-            <Coordinate name="clm_x">
-              <default_value>0</default_value>
-            </Coordinate>
-            <Coordinate name="clm_y">
-              <default_value>0</default_value>
-            </Coordinate>
-            <Coordinate name="clm_z">
-              <default_value>0</default_value>
-            </Coordinate>
-          </coordinates>
-          <frames>
-            <PhysicalOffsetFrame name="ceiling_offset">
-              <FrameGeometry name="frame_geometry">
-                <socket_frame>..</socket_frame>
-                <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
-              </FrameGeometry>
-              <socket_parent>/bodyset/ceiling</socket_parent>
-              <translation>0 0 0</translation>
-              <orientation>0 0 0</orientation>
-            </PhysicalOffsetFrame>
-            <PhysicalOffsetFrame name="chain_link_middle_offset">
-              <FrameGeometry name="frame_geometry">
-                <socket_frame>..</socket_frame>
-                <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
-              </FrameGeometry>
-              <socket_parent>/bodyset/chain_link_middle</socket_parent>
-              <translation>0 0.69999998807907104 0</translation>
-              <orientation>0 0 0</orientation>
-            </PhysicalOffsetFrame>
-          </frames>
-        </BallJoint>
-        <WeldJoint name="sack_to_chain_link_bottom">
-          <socket_parent_frame>chain_link_bottom_offset</socket_parent_frame>
-          <socket_child_frame>punching_bag_offset</socket_child_frame>
-          <frames>
-            <PhysicalOffsetFrame name="chain_link_bottom_offset">
-              <FrameGeometry name="frame_geometry">
-                <socket_frame>..</socket_frame>
-                <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
-              </FrameGeometry>
-              <socket_parent>/bodyset/chain_link_bottom</socket_parent>
-            </PhysicalOffsetFrame>
-            <PhysicalOffsetFrame name="punching_bag_offset">
-              <FrameGeometry name="frame_geometry">
-                <socket_frame>..</socket_frame>
-                <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
-              </FrameGeometry>
-              <socket_parent>/bodyset/punching_sack</socket_parent>
-              <translation>0 0.75 0</translation>
-            </PhysicalOffsetFrame>
-          </frames>
-        </WeldJoint>
-        <BallJoint name="chain_link_bottom_to_chain_link_middle">
-          <socket_parent_frame>chain_link_middle_offset</socket_parent_frame>
-          <socket_child_frame>punching_bag_offset</socket_child_frame>
-          <coordinates>
-            <Coordinate name="sack_x">
-              <default_value>0</default_value>
-            </Coordinate>
-            <Coordinate name="sack_y">
-              <default_value>0</default_value>
-            </Coordinate>
-            <Coordinate name="sack_z">
-              <default_value>0</default_value>
-            </Coordinate>
-          </coordinates>
-          <frames>
-            <PhysicalOffsetFrame name="chain_link_middle_offset">
-              <FrameGeometry name="frame_geometry">
-                <socket_frame>..</socket_frame>
-                <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
-              </FrameGeometry>
-              <socket_parent>/bodyset/chain_link_middle</socket_parent>
-              <translation>0 0 0</translation>
-              <orientation>-0 0 -0</orientation>
-            </PhysicalOffsetFrame>
-            <PhysicalOffsetFrame name="punching_bag_offset">
-              <components/>
-              <FrameGeometry name="frame_geometry">
-                <socket_frame>..</socket_frame>
-                <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
-              </FrameGeometry>
-              <socket_parent>/bodyset/chain_link_bottom</socket_parent>
-              <translation>0 0.5 0</translation>
-              <orientation>0 0 0</orientation>
-            </PhysicalOffsetFrame>
-          </frames>
-        </BallJoint>
         <CustomJoint name="ground_pelvis">
           <socket_parent_frame>ground_offset</socket_parent_frame>
           <socket_child_frame>pelvis_offset</socket_child_frame>
@@ -785,6 +693,62 @@
             </TransformAxis>
           </SpatialTransform>
         </CustomJoint>
+        <BallJoint name="chain_link_middle_to_ceiling">
+          <socket_parent_frame>ceiling_offset</socket_parent_frame>
+          <socket_child_frame>chain_link_middle_offset</socket_child_frame>
+          <coordinates>
+            <Coordinate name="clm_x">
+              <default_value>0</default_value>
+            </Coordinate>
+            <Coordinate name="clm_y">
+              <default_value>0</default_value>
+            </Coordinate>
+            <Coordinate name="clm_z">
+              <default_value>0</default_value>
+            </Coordinate>
+          </coordinates>
+          <frames>
+            <PhysicalOffsetFrame name="ceiling_offset">
+              <FrameGeometry name="frame_geometry">
+                <socket_frame>..</socket_frame>
+                <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
+              </FrameGeometry>
+              <socket_parent>/bodyset/ceiling</socket_parent>
+              <translation>0 0 0</translation>
+              <orientation>0 0 0</orientation>
+            </PhysicalOffsetFrame>
+            <PhysicalOffsetFrame name="chain_link_middle_offset">
+              <FrameGeometry name="frame_geometry">
+                <socket_frame>..</socket_frame>
+                <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
+              </FrameGeometry>
+              <socket_parent>/bodyset/chain_link_middle</socket_parent>
+              <translation>0 0.69999998807907104 0</translation>
+              <orientation>0 0 0</orientation>
+            </PhysicalOffsetFrame>
+          </frames>
+        </BallJoint>
+        <WeldJoint name="sack_to_chain_link_bottom">
+          <socket_parent_frame>chain_link_bottom_offset</socket_parent_frame>
+          <socket_child_frame>punching_bag_offset</socket_child_frame>
+          <frames>
+            <PhysicalOffsetFrame name="chain_link_bottom_offset">
+              <FrameGeometry name="frame_geometry">
+                <socket_frame>..</socket_frame>
+                <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
+              </FrameGeometry>
+              <socket_parent>/bodyset/chain_link_bottom</socket_parent>
+            </PhysicalOffsetFrame>
+            <PhysicalOffsetFrame name="punching_bag_offset">
+              <FrameGeometry name="frame_geometry">
+                <socket_frame>..</socket_frame>
+                <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
+              </FrameGeometry>
+              <socket_parent>/bodyset/punching_sack</socket_parent>
+              <translation>0 0.75 0</translation>
+            </PhysicalOffsetFrame>
+          </frames>
+        </WeldJoint>
         <CustomJoint name="hip_r">
           <socket_parent_frame>pelvis_offset</socket_parent_frame>
           <socket_child_frame>femur_r_offset</socket_child_frame>
@@ -879,6 +843,42 @@
             </TransformAxis>
           </SpatialTransform>
         </CustomJoint>
+        <BallJoint name="chain_link_bottom_to_chain_link_middle">
+          <socket_parent_frame>chain_link_middle_offset</socket_parent_frame>
+          <socket_child_frame>punching_bag_offset</socket_child_frame>
+          <coordinates>
+            <Coordinate name="sack_x">
+              <default_value>0</default_value>
+            </Coordinate>
+            <Coordinate name="sack_y">
+              <default_value>0</default_value>
+            </Coordinate>
+            <Coordinate name="sack_z">
+              <default_value>0</default_value>
+            </Coordinate>
+          </coordinates>
+          <frames>
+            <PhysicalOffsetFrame name="chain_link_middle_offset">
+              <FrameGeometry name="frame_geometry">
+                <socket_frame>..</socket_frame>
+                <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
+              </FrameGeometry>
+              <socket_parent>/bodyset/chain_link_middle</socket_parent>
+              <translation>0 0 0</translation>
+              <orientation>-0 0 -0</orientation>
+            </PhysicalOffsetFrame>
+            <PhysicalOffsetFrame name="punching_bag_offset">
+              <components/>
+              <FrameGeometry name="frame_geometry">
+                <socket_frame>..</socket_frame>
+                <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
+              </FrameGeometry>
+              <socket_parent>/bodyset/chain_link_bottom</socket_parent>
+              <translation>0 0.5 0</translation>
+              <orientation>0 0 0</orientation>
+            </PhysicalOffsetFrame>
+          </frames>
+        </BallJoint>
         <CustomJoint name="knee_r">
           <socket_parent_frame>femur_r_offset</socket_parent_frame>
           <socket_child_frame>tibia_r_offset</socket_child_frame>
@@ -1710,6 +1710,9 @@
         <Thelen2003Muscle name="glut_med1_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="glut_med1_r-P1">
@@ -1727,28 +1730,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>819</max_isometric_force>
           <optimal_fiber_length>0.0535</optimal_fiber_length>
           <tendon_slack_length>0.078</tendon_slack_length>
           <pennation_angle_at_optimal>0.13962634</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="glut_med2_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="glut_med2_r-P1">
@@ -1766,28 +1769,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>573</max_isometric_force>
           <optimal_fiber_length>0.0845</optimal_fiber_length>
           <tendon_slack_length>0.053</tendon_slack_length>
           <pennation_angle_at_optimal>0</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="glut_med3_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="glut_med3_r-P1">
@@ -1805,28 +1808,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>653</max_isometric_force>
           <optimal_fiber_length>0.0646</optimal_fiber_length>
           <tendon_slack_length>0.053</tendon_slack_length>
           <pennation_angle_at_optimal>0.33161256</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="glut_min1_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="glut_min1_r-P1">
@@ -1844,28 +1847,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>270</max_isometric_force>
           <optimal_fiber_length>0.068</optimal_fiber_length>
           <tendon_slack_length>0.016</tendon_slack_length>
           <pennation_angle_at_optimal>0.17453293</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="glut_min2_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="glut_min2_r-P1">
@@ -1883,28 +1886,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>285</max_isometric_force>
           <optimal_fiber_length>0.056</optimal_fiber_length>
           <tendon_slack_length>0.026</tendon_slack_length>
           <pennation_angle_at_optimal>0</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="glut_min3_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="glut_min3_r-P1">
@@ -1922,28 +1925,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>323</max_isometric_force>
           <optimal_fiber_length>0.038</optimal_fiber_length>
           <tendon_slack_length>0.051</tendon_slack_length>
           <pennation_angle_at_optimal>0.01745329</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="semimem_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="semimem_r-P1">
@@ -1967,28 +1970,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>1288</max_isometric_force>
           <optimal_fiber_length>0.08</optimal_fiber_length>
           <tendon_slack_length>0.359</tendon_slack_length>
           <pennation_angle_at_optimal>0.26179939</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="semiten_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="semiten_r-P1">
@@ -2020,28 +2023,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>410</max_isometric_force>
           <optimal_fiber_length>0.201</optimal_fiber_length>
           <tendon_slack_length>0.2555</tendon_slack_length>
           <pennation_angle_at_optimal>0.08726646</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="bifemlh_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="bifemlh_r-P1">
@@ -2063,28 +2066,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>896</max_isometric_force>
           <optimal_fiber_length>0.109</optimal_fiber_length>
           <tendon_slack_length>0.326</tendon_slack_length>
           <pennation_angle_at_optimal>0</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="bifemsh_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="bifemsh_r-P1">
@@ -2106,28 +2109,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>804</max_isometric_force>
           <optimal_fiber_length>0.173</optimal_fiber_length>
           <tendon_slack_length>0.089</tendon_slack_length>
           <pennation_angle_at_optimal>0.40142573</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="sar_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="sar_r-P1">
@@ -2157,28 +2160,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>156</max_isometric_force>
           <optimal_fiber_length>0.52</optimal_fiber_length>
           <tendon_slack_length>0.1</tendon_slack_length>
           <pennation_angle_at_optimal>0</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="add_long_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="add_long_r-P1">
@@ -2196,28 +2199,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>627</max_isometric_force>
           <optimal_fiber_length>0.138</optimal_fiber_length>
           <tendon_slack_length>0.11</tendon_slack_length>
           <pennation_angle_at_optimal>0.10471976</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="add_brev_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="add_brev_r-P1">
@@ -2235,28 +2238,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>429</max_isometric_force>
           <optimal_fiber_length>0.133</optimal_fiber_length>
           <tendon_slack_length>0.02</tendon_slack_length>
           <pennation_angle_at_optimal>0</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="add_mag1_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="add_mag1_r-P1">
@@ -2274,28 +2277,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>381</max_isometric_force>
           <optimal_fiber_length>0.087</optimal_fiber_length>
           <tendon_slack_length>0.06</tendon_slack_length>
           <pennation_angle_at_optimal>0.08726646</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="add_mag2_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="add_mag2_r-P1">
@@ -2313,28 +2316,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>343</max_isometric_force>
           <optimal_fiber_length>0.121</optimal_fiber_length>
           <tendon_slack_length>0.12</tendon_slack_length>
           <pennation_angle_at_optimal>0.05235988</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="add_mag3_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="add_mag3_r-P1">
@@ -2352,28 +2355,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>488</max_isometric_force>
           <optimal_fiber_length>0.131</optimal_fiber_length>
           <tendon_slack_length>0.249</tendon_slack_length>
           <pennation_angle_at_optimal>0.08726646</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="tfl_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="tfl_r-P1">
@@ -2399,28 +2402,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>233</max_isometric_force>
           <optimal_fiber_length>0.095</optimal_fiber_length>
           <tendon_slack_length>0.425</tendon_slack_length>
           <pennation_angle_at_optimal>0.05235988</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="pect_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="pect_r-P1">
@@ -2438,28 +2441,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>266</max_isometric_force>
           <optimal_fiber_length>0.1</optimal_fiber_length>
           <tendon_slack_length>0.033</tendon_slack_length>
           <pennation_angle_at_optimal>0</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="grac_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="grac_r-P1">
@@ -2487,28 +2490,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>162</max_isometric_force>
           <optimal_fiber_length>0.352</optimal_fiber_length>
           <tendon_slack_length>0.126</tendon_slack_length>
           <pennation_angle_at_optimal>0.05235988</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="glut_max1_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="glut_max1_r-P1">
@@ -2534,28 +2537,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>573</max_isometric_force>
           <optimal_fiber_length>0.142</optimal_fiber_length>
           <tendon_slack_length>0.125</tendon_slack_length>
           <pennation_angle_at_optimal>0.08726646</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="glut_max2_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="glut_max2_r-P1">
@@ -2581,28 +2584,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>819</max_isometric_force>
           <optimal_fiber_length>0.147</optimal_fiber_length>
           <tendon_slack_length>0.127</tendon_slack_length>
           <pennation_angle_at_optimal>0</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="glut_max3_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="glut_max3_r-P1">
@@ -2628,28 +2631,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>552</max_isometric_force>
           <optimal_fiber_length>0.144</optimal_fiber_length>
           <tendon_slack_length>0.145</tendon_slack_length>
           <pennation_angle_at_optimal>0.08726646</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="iliacus_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="iliacus_r-P1">
@@ -2681,28 +2684,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>1073</max_isometric_force>
           <optimal_fiber_length>0.1</optimal_fiber_length>
           <tendon_slack_length>0.1</tendon_slack_length>
           <pennation_angle_at_optimal>0.12217305</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="psoas_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="psoas_r-P1">
@@ -2734,28 +2737,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>1113</max_isometric_force>
           <optimal_fiber_length>0.1</optimal_fiber_length>
           <tendon_slack_length>0.16</tendon_slack_length>
           <pennation_angle_at_optimal>0.13962634</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="quad_fem_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="quad_fem_r-P1">
@@ -2773,28 +2776,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>381</max_isometric_force>
           <optimal_fiber_length>0.054</optimal_fiber_length>
           <tendon_slack_length>0.024</tendon_slack_length>
           <pennation_angle_at_optimal>0</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="gem_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="gem_r-P1">
@@ -2812,28 +2815,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>164</max_isometric_force>
           <optimal_fiber_length>0.024</optimal_fiber_length>
           <tendon_slack_length>0.039</tendon_slack_length>
           <pennation_angle_at_optimal>0</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="peri_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="peri_r-P1">
@@ -2855,28 +2858,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>444</max_isometric_force>
           <optimal_fiber_length>0.026</optimal_fiber_length>
           <tendon_slack_length>0.115</tendon_slack_length>
           <pennation_angle_at_optimal>0.17453293</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="rect_fem_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="rect_fem_r-P1">
@@ -2920,28 +2923,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>1169</max_isometric_force>
           <optimal_fiber_length>0.114</optimal_fiber_length>
           <tendon_slack_length>0.31</tendon_slack_length>
           <pennation_angle_at_optimal>0.08726646</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="vas_med_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="vas_med_r-P1">
@@ -2995,28 +2998,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>1294</max_isometric_force>
           <optimal_fiber_length>0.089</optimal_fiber_length>
           <tendon_slack_length>0.126</tendon_slack_length>
           <pennation_angle_at_optimal>0.08726646</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="vas_int_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="vas_int_r-P1">
@@ -3064,28 +3067,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>1365</max_isometric_force>
           <optimal_fiber_length>0.087</optimal_fiber_length>
           <tendon_slack_length>0.136</tendon_slack_length>
           <pennation_angle_at_optimal>0.05235988</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="vas_lat_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="vas_lat_r-P1">
@@ -3139,28 +3142,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>1871</max_isometric_force>
           <optimal_fiber_length>0.084</optimal_fiber_length>
           <tendon_slack_length>0.157</tendon_slack_length>
           <pennation_angle_at_optimal>0.08726646</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="med_gas_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="med_gas_r-P1">
@@ -3184,28 +3187,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>1558</max_isometric_force>
           <optimal_fiber_length>0.06</optimal_fiber_length>
           <tendon_slack_length>0.39</tendon_slack_length>
           <pennation_angle_at_optimal>0.29670597</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="lat_gas_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="lat_gas_r-P1">
@@ -3229,28 +3232,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>683</max_isometric_force>
           <optimal_fiber_length>0.064</optimal_fiber_length>
           <tendon_slack_length>0.38</tendon_slack_length>
           <pennation_angle_at_optimal>0.13962634</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="soleus_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="soleus_r-P1">
@@ -3268,28 +3271,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>3549</max_isometric_force>
           <optimal_fiber_length>0.05</optimal_fiber_length>
           <tendon_slack_length>0.25</tendon_slack_length>
           <pennation_angle_at_optimal>0.43633231</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="tib_post_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="tib_post_r-P1">
@@ -3315,28 +3318,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>1588</max_isometric_force>
           <optimal_fiber_length>0.031</optimal_fiber_length>
           <tendon_slack_length>0.31</tendon_slack_length>
           <pennation_angle_at_optimal>0.20943951</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="flex_dig_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="flex_dig_r-P1">
@@ -3378,28 +3381,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>310</max_isometric_force>
           <optimal_fiber_length>0.034</optimal_fiber_length>
           <tendon_slack_length>0.4</tendon_slack_length>
           <pennation_angle_at_optimal>0.12217305</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="flex_hal_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="flex_hal_r-P1">
@@ -3437,28 +3440,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>322</max_isometric_force>
           <optimal_fiber_length>0.043</optimal_fiber_length>
           <tendon_slack_length>0.38</tendon_slack_length>
           <pennation_angle_at_optimal>0.17453293</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="tib_ant_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="tib_ant_r-P1">
@@ -3480,28 +3483,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>905</max_isometric_force>
           <optimal_fiber_length>0.098</optimal_fiber_length>
           <tendon_slack_length>0.223</tendon_slack_length>
           <pennation_angle_at_optimal>0.08726646</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="per_brev_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="per_brev_r-P1">
@@ -3531,28 +3534,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>435</max_isometric_force>
           <optimal_fiber_length>0.05</optimal_fiber_length>
           <tendon_slack_length>0.161</tendon_slack_length>
           <pennation_angle_at_optimal>0.08726646</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="per_long_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="per_long_r-P1">
@@ -3590,28 +3593,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>943</max_isometric_force>
           <optimal_fiber_length>0.049</optimal_fiber_length>
           <tendon_slack_length>0.345</tendon_slack_length>
           <pennation_angle_at_optimal>0.17453293</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="per_tert_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="per_tert_r-P1">
@@ -3633,28 +3636,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>180</max_isometric_force>
           <optimal_fiber_length>0.079</optimal_fiber_length>
           <tendon_slack_length>0.1</tendon_slack_length>
           <pennation_angle_at_optimal>0.2268928</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="ext_dig_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="ext_dig_r-P1">
@@ -3688,28 +3691,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>512</max_isometric_force>
           <optimal_fiber_length>0.102</optimal_fiber_length>
           <tendon_slack_length>0.345</tendon_slack_length>
           <pennation_angle_at_optimal>0.13962634</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="ext_hal_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="ext_hal_r-P1">
@@ -3747,28 +3750,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>162</max_isometric_force>
           <optimal_fiber_length>0.111</optimal_fiber_length>
           <tendon_slack_length>0.305</tendon_slack_length>
           <pennation_angle_at_optimal>0.10471976</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="glut_med1_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="glut_med1_l-P1">
@@ -3786,28 +3789,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>819</max_isometric_force>
           <optimal_fiber_length>0.0535</optimal_fiber_length>
           <tendon_slack_length>0.078</tendon_slack_length>
           <pennation_angle_at_optimal>0.13962634</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="glut_med2_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="glut_med2_l-P1">
@@ -3825,28 +3828,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>573</max_isometric_force>
           <optimal_fiber_length>0.0845</optimal_fiber_length>
           <tendon_slack_length>0.053</tendon_slack_length>
           <pennation_angle_at_optimal>0</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="glut_med3_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="glut_med3_l-P1">
@@ -3864,28 +3867,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>653</max_isometric_force>
           <optimal_fiber_length>0.0646</optimal_fiber_length>
           <tendon_slack_length>0.053</tendon_slack_length>
           <pennation_angle_at_optimal>0.33161256</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="glut_min1_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="glut_min1_l-P1">
@@ -3903,28 +3906,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>270</max_isometric_force>
           <optimal_fiber_length>0.068</optimal_fiber_length>
           <tendon_slack_length>0.016</tendon_slack_length>
           <pennation_angle_at_optimal>0.17453293</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="glut_min2_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="glut_min2_l-P1">
@@ -3942,28 +3945,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>285</max_isometric_force>
           <optimal_fiber_length>0.056</optimal_fiber_length>
           <tendon_slack_length>0.026</tendon_slack_length>
           <pennation_angle_at_optimal>0</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="glut_min3_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="glut_min3_l-P1">
@@ -3981,28 +3984,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>323</max_isometric_force>
           <optimal_fiber_length>0.038</optimal_fiber_length>
           <tendon_slack_length>0.051</tendon_slack_length>
           <pennation_angle_at_optimal>0.01745329</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="semimem_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="semimem_l-P1">
@@ -4026,28 +4029,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>1288</max_isometric_force>
           <optimal_fiber_length>0.08</optimal_fiber_length>
           <tendon_slack_length>0.359</tendon_slack_length>
           <pennation_angle_at_optimal>0.26179939</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="semiten_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="semiten_l-P1">
@@ -4079,28 +4082,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>410</max_isometric_force>
           <optimal_fiber_length>0.201</optimal_fiber_length>
           <tendon_slack_length>0.2555</tendon_slack_length>
           <pennation_angle_at_optimal>0.08726646</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="bifemlh_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="bifemlh_l-P1">
@@ -4122,28 +4125,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>896</max_isometric_force>
           <optimal_fiber_length>0.109</optimal_fiber_length>
           <tendon_slack_length>0.326</tendon_slack_length>
           <pennation_angle_at_optimal>0</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="bifemsh_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="bifemsh_l-P1">
@@ -4165,28 +4168,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>804</max_isometric_force>
           <optimal_fiber_length>0.173</optimal_fiber_length>
           <tendon_slack_length>0.089</tendon_slack_length>
           <pennation_angle_at_optimal>0.40142573</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="sar_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="sar_l-P1">
@@ -4216,28 +4219,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>156</max_isometric_force>
           <optimal_fiber_length>0.52</optimal_fiber_length>
           <tendon_slack_length>0.1</tendon_slack_length>
           <pennation_angle_at_optimal>0</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="add_long_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="add_long_l-P1">
@@ -4255,28 +4258,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>627</max_isometric_force>
           <optimal_fiber_length>0.138</optimal_fiber_length>
           <tendon_slack_length>0.11</tendon_slack_length>
           <pennation_angle_at_optimal>0.10471976</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="add_brev_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="add_brev_l-P1">
@@ -4294,28 +4297,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>429</max_isometric_force>
           <optimal_fiber_length>0.133</optimal_fiber_length>
           <tendon_slack_length>0.02</tendon_slack_length>
           <pennation_angle_at_optimal>0</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="add_mag1_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="add_mag1_l-P1">
@@ -4333,28 +4336,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>381</max_isometric_force>
           <optimal_fiber_length>0.087</optimal_fiber_length>
           <tendon_slack_length>0.06</tendon_slack_length>
           <pennation_angle_at_optimal>0.08726646</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="add_mag2_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="add_mag2_l-P1">
@@ -4372,28 +4375,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>343</max_isometric_force>
           <optimal_fiber_length>0.121</optimal_fiber_length>
           <tendon_slack_length>0.12</tendon_slack_length>
           <pennation_angle_at_optimal>0.05235988</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="add_mag3_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="add_mag3_l-P1">
@@ -4411,28 +4414,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>488</max_isometric_force>
           <optimal_fiber_length>0.131</optimal_fiber_length>
           <tendon_slack_length>0.249</tendon_slack_length>
           <pennation_angle_at_optimal>0.08726646</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="tfl_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="tfl_l-P1">
@@ -4458,28 +4461,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>233</max_isometric_force>
           <optimal_fiber_length>0.095</optimal_fiber_length>
           <tendon_slack_length>0.425</tendon_slack_length>
           <pennation_angle_at_optimal>0.05235988</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="pect_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="pect_l-P1">
@@ -4497,28 +4500,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>266</max_isometric_force>
           <optimal_fiber_length>0.1</optimal_fiber_length>
           <tendon_slack_length>0.033</tendon_slack_length>
           <pennation_angle_at_optimal>0</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="grac_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="grac_l-P1">
@@ -4546,28 +4549,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>162</max_isometric_force>
           <optimal_fiber_length>0.352</optimal_fiber_length>
           <tendon_slack_length>0.126</tendon_slack_length>
           <pennation_angle_at_optimal>0.05235988</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="glut_max1_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="glut_max1_l-P1">
@@ -4593,28 +4596,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>573</max_isometric_force>
           <optimal_fiber_length>0.142</optimal_fiber_length>
           <tendon_slack_length>0.125</tendon_slack_length>
           <pennation_angle_at_optimal>0.08726646</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="glut_max2_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="glut_max2_l-P1">
@@ -4640,28 +4643,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>819</max_isometric_force>
           <optimal_fiber_length>0.147</optimal_fiber_length>
           <tendon_slack_length>0.127</tendon_slack_length>
           <pennation_angle_at_optimal>0</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="glut_max3_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="glut_max3_l-P1">
@@ -4687,28 +4690,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>552</max_isometric_force>
           <optimal_fiber_length>0.144</optimal_fiber_length>
           <tendon_slack_length>0.145</tendon_slack_length>
           <pennation_angle_at_optimal>0.08726646</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="iliacus_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="iliacus_l-P1">
@@ -4740,28 +4743,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>1073</max_isometric_force>
           <optimal_fiber_length>0.1</optimal_fiber_length>
           <tendon_slack_length>0.1</tendon_slack_length>
           <pennation_angle_at_optimal>0.12217305</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="psoas_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="psoas_l-P1">
@@ -4793,28 +4796,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>1113</max_isometric_force>
           <optimal_fiber_length>0.1</optimal_fiber_length>
           <tendon_slack_length>0.16</tendon_slack_length>
           <pennation_angle_at_optimal>0.13962634</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="quad_fem_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="quad_fem_l-P1">
@@ -4832,28 +4835,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>381</max_isometric_force>
           <optimal_fiber_length>0.054</optimal_fiber_length>
           <tendon_slack_length>0.024</tendon_slack_length>
           <pennation_angle_at_optimal>0</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="gem_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="gem_l-P1">
@@ -4871,28 +4874,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>164</max_isometric_force>
           <optimal_fiber_length>0.024</optimal_fiber_length>
           <tendon_slack_length>0.039</tendon_slack_length>
           <pennation_angle_at_optimal>0</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="peri_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="peri_l-P1">
@@ -4914,28 +4917,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>444</max_isometric_force>
           <optimal_fiber_length>0.026</optimal_fiber_length>
           <tendon_slack_length>0.115</tendon_slack_length>
           <pennation_angle_at_optimal>0.17453293</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="rect_fem_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="rect_fem_l-P1">
@@ -4979,28 +4982,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>1169</max_isometric_force>
           <optimal_fiber_length>0.114</optimal_fiber_length>
           <tendon_slack_length>0.31</tendon_slack_length>
           <pennation_angle_at_optimal>0.08726646</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="vas_med_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="vas_med_l-P1">
@@ -5054,28 +5057,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>1294</max_isometric_force>
           <optimal_fiber_length>0.089</optimal_fiber_length>
           <tendon_slack_length>0.126</tendon_slack_length>
           <pennation_angle_at_optimal>0.08726646</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="vas_int_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="vas_int_l-P1">
@@ -5123,28 +5126,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>1365</max_isometric_force>
           <optimal_fiber_length>0.087</optimal_fiber_length>
           <tendon_slack_length>0.136</tendon_slack_length>
           <pennation_angle_at_optimal>0.05235988</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="vas_lat_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="vas_lat_l-P1">
@@ -5198,28 +5201,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>1871</max_isometric_force>
           <optimal_fiber_length>0.084</optimal_fiber_length>
           <tendon_slack_length>0.157</tendon_slack_length>
           <pennation_angle_at_optimal>0.08726646</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="med_gas_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="med_gas_l-P1">
@@ -5243,28 +5246,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>1558</max_isometric_force>
           <optimal_fiber_length>0.06</optimal_fiber_length>
           <tendon_slack_length>0.39</tendon_slack_length>
           <pennation_angle_at_optimal>0.29670597</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="lat_gas_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="lat_gas_l-P1">
@@ -5288,28 +5291,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>683</max_isometric_force>
           <optimal_fiber_length>0.064</optimal_fiber_length>
           <tendon_slack_length>0.38</tendon_slack_length>
           <pennation_angle_at_optimal>0.13962634</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="soleus_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="soleus_l-P1">
@@ -5327,28 +5330,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>3549</max_isometric_force>
           <optimal_fiber_length>0.05</optimal_fiber_length>
           <tendon_slack_length>0.25</tendon_slack_length>
           <pennation_angle_at_optimal>0.43633231</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="tib_post_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="tib_post_l-P1">
@@ -5374,28 +5377,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>1588</max_isometric_force>
           <optimal_fiber_length>0.031</optimal_fiber_length>
           <tendon_slack_length>0.31</tendon_slack_length>
           <pennation_angle_at_optimal>0.20943951</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="flex_dig_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="flex_dig_l-P1">
@@ -5437,28 +5440,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>310</max_isometric_force>
           <optimal_fiber_length>0.034</optimal_fiber_length>
           <tendon_slack_length>0.4</tendon_slack_length>
           <pennation_angle_at_optimal>0.12217305</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="flex_hal_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="flex_hal_l-P1">
@@ -5496,28 +5499,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>322</max_isometric_force>
           <optimal_fiber_length>0.043</optimal_fiber_length>
           <tendon_slack_length>0.38</tendon_slack_length>
           <pennation_angle_at_optimal>0.17453293</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="tib_ant_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="tib_ant_l-P1">
@@ -5539,28 +5542,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>905</max_isometric_force>
           <optimal_fiber_length>0.098</optimal_fiber_length>
           <tendon_slack_length>0.223</tendon_slack_length>
           <pennation_angle_at_optimal>0.08726646</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="per_brev_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="per_brev_l-P1">
@@ -5590,28 +5593,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>435</max_isometric_force>
           <optimal_fiber_length>0.05</optimal_fiber_length>
           <tendon_slack_length>0.161</tendon_slack_length>
           <pennation_angle_at_optimal>0.08726646</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="per_long_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="per_long_l-P1">
@@ -5649,28 +5652,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>943</max_isometric_force>
           <optimal_fiber_length>0.049</optimal_fiber_length>
           <tendon_slack_length>0.345</tendon_slack_length>
           <pennation_angle_at_optimal>0.17453293</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="per_tert_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="per_tert_l-P1">
@@ -5692,28 +5695,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>180</max_isometric_force>
           <optimal_fiber_length>0.079</optimal_fiber_length>
           <tendon_slack_length>0.1</tendon_slack_length>
           <pennation_angle_at_optimal>0.2268928</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="ext_dig_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="ext_dig_l-P1">
@@ -5747,28 +5750,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>512</max_isometric_force>
           <optimal_fiber_length>0.102</optimal_fiber_length>
           <tendon_slack_length>0.345</tendon_slack_length>
           <pennation_angle_at_optimal>0.13962634</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="ext_hal_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="ext_hal_l-P1">
@@ -5806,28 +5809,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>162</max_isometric_force>
           <optimal_fiber_length>0.111</optimal_fiber_length>
           <tendon_slack_length>0.305</tendon_slack_length>
           <pennation_angle_at_optimal>0.10471976</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="ercspn_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="ercspn_r-P1">
@@ -5845,28 +5848,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>2500</max_isometric_force>
           <optimal_fiber_length>0.12</optimal_fiber_length>
           <tendon_slack_length>0.03</tendon_slack_length>
           <pennation_angle_at_optimal>0</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="ercspn_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="ercspn_l-P1">
@@ -5884,28 +5887,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>2500</max_isometric_force>
           <optimal_fiber_length>0.12</optimal_fiber_length>
           <tendon_slack_length>0.03</tendon_slack_length>
           <pennation_angle_at_optimal>0</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="intobl_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="intobl_r-P1">
@@ -5923,28 +5926,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>900</max_isometric_force>
           <optimal_fiber_length>0.1</optimal_fiber_length>
           <tendon_slack_length>0.1</tendon_slack_length>
           <pennation_angle_at_optimal>0</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="intobl_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="intobl_l-P1">
@@ -5962,28 +5965,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>900</max_isometric_force>
           <optimal_fiber_length>0.1</optimal_fiber_length>
           <tendon_slack_length>0.1</tendon_slack_length>
           <pennation_angle_at_optimal>0</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="extobl_r">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="extobl_r-P1">
@@ -6001,28 +6004,28 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>900</max_isometric_force>
           <optimal_fiber_length>0.12</optimal_fiber_length>
           <tendon_slack_length>0.14</tendon_slack_length>
           <pennation_angle_at_optimal>0</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
         <Thelen2003Muscle name="extobl_l">
           <appliesForce>true</appliesForce>
           <GeometryPath name="geometrypath">
+            <Appearance>
+              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
+            </Appearance>
             <PathPointSet>
               <objects>
                 <PathPoint name="extobl_l-P1">
@@ -6040,24 +6043,21 @@
               <objects/>
               <groups/>
             </PathWrapSet>
-            <Appearance>
-              <color>0.80000000000000004 0.10000000000000001 0.10000000000000001</color>
-            </Appearance>
           </GeometryPath>
           <optimal_force>1</optimal_force>
           <max_isometric_force>900</max_isometric_force>
           <optimal_fiber_length>0.12</optimal_fiber_length>
           <tendon_slack_length>0.14</tendon_slack_length>
           <pennation_angle_at_optimal>0</pennation_angle_at_optimal>
-          <activation_time_constant>0.01</activation_time_constant>
-          <deactivation_time_constant>0.04</deactivation_time_constant>
           <max_contraction_velocity>10</max_contraction_velocity>
-          <FmaxTendonStrain>0.033</FmaxTendonStrain>
-          <FmaxMuscleStrain>0.6</FmaxMuscleStrain>
+          <FmaxTendonStrain>0.033000000000000002</FmaxTendonStrain>
+          <FmaxMuscleStrain>0.59999999999999998</FmaxMuscleStrain>
           <KshapeActive>0.5</KshapeActive>
           <KshapePassive>4</KshapePassive>
-          <Af>0.3</Af>
+          <Af>0.29999999999999999</Af>
           <Flen>1.8</Flen>
+          <activation_time_constant>0.01</activation_time_constant>
+          <deactivation_time_constant>0.040000000000000001</deactivation_time_constant>
         </Thelen2003Muscle>
       </objects>
       <groups>

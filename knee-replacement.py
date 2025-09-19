@@ -1,35 +1,11 @@
 import os
-from dataclasses import fields
-from pathlib import Path
-from typing import List, Optional, TypeVar
 
-from xsdata.formats.dataclass.parsers import XmlParser
-from xsdata.formats.dataclass.serializers import XmlSerializer
-from xsdata.formats.dataclass.serializers.config import SerializerConfig
-
-from osim_schema import (
-    CustomJoint,
+from src.osim_schema import (
     Groups,
     Objects,
-    OpenSimDocument,
 )
-
-T = TypeVar("T")
-
-
-def find_by_name(items: List[T], name: str) -> Optional[T]:
-    return next((item for item in items if getattr(item, "name", None) == name), None)
-
-
-def extend_objects(dst: Objects, src: Objects):
-    for field_info in fields(Objects):
-        src_val = getattr(src, field_info.name)
-        dst_val = getattr(dst, field_info.name)
-
-        # Extend only if both are lists
-        if isinstance(src_val, list) and isinstance(dst_val, list):
-            dst_val.extend(src_val)
-
+from src.osim_splicer.io import read_opensim_doc, write_opensim_doc
+from src.osim_splicer.knife import extend_objects, remove_custom_joint_by_name
 
 models_dir = "models"
 output_dir = "output"
@@ -39,55 +15,59 @@ suffix = "Lerner_knee_left"
 ext_osim = "osim"
 base_model = os.path.join(models_dir, f"{base_model_name}.{ext_osim}")
 knee_model_path = os.path.join(models_dir, f"{knee_model_name}.{ext_osim}")
+
 # Parse XML
+base_doc = read_opensim_doc(base_model)
+knee_doc = read_opensim_doc(knee_model_path)
 
-parser = XmlParser()
-opensim_model: OpenSimDocument = parser.parse(base_model, OpenSimDocument)
-knee_model: OpenSimDocument = parser.parse(knee_model_path, OpenSimDocument)
+if (opensim_model := base_doc.model) is not None and (knee_model := knee_doc.model):
+    # Rename model
+    new_model_name = f"{base_model_name}_{suffix}"
+    opensim_model.name = new_model_name
 
-# Modify
-new_model_name = f"{base_model_name}_{suffix}"
-opensim_model.model.name = new_model_name
-# Clear Muscles and Forces
-opensim_model.model.force_set.objects = Objects()
-opensim_model.model.force_set.groups = Groups()
+    # Clear forces
+    if force_set := opensim_model.force_set:
+        force_set.objects = Objects()
+        force_set.groups = Groups()
 
-# Remove old knee
-joint_name = "knee_l"
+    # Remove old knee joint
+    joint_name = "knee_l"
+    remove_custom_joint_by_name(opensim_model, joint_name)
 
-found_joint: CustomJoint = find_by_name(
-    opensim_model.model.joint_set.objects.custom_joint, joint_name
-)
+    # Add new knee components
+    # Bodies
+    base_body_set = getattr(opensim_model, "body_set", None)
+    knee_body_set = getattr(knee_model, "body_set", None)
 
-if found_joint:
-    print(f"Found joint: {found_joint.name}")
-    opensim_model.model.joint_set.objects.custom_joint.remove(found_joint)
-    print("Removed old knee joint!")
+    if base_body_set and knee_body_set:
+        base_bodies = getattr(base_body_set.objects, "body", [])
+        knee_bodies = getattr(knee_body_set.objects, "body", [])
+        base_bodies.extend(knee_bodies)
+
+    # Joints
+    base_joint_set = getattr(opensim_model, "joint_set", None)
+    knee_joint_set = getattr(knee_model, "joint_set", None)
+
+    if base_joint_set and knee_joint_set:
+        base_joint_objects = getattr(base_joint_set, "objects", None)
+        knee_joint_objects = getattr(knee_joint_set, "objects", None)
+        if base_joint_objects and knee_joint_objects:
+            extend_objects(base_joint_objects, knee_joint_objects)
+
+    # Constraints
+    base_constraint_set = getattr(opensim_model, "constraint_set", None)
+    knee_constraint_set = getattr(knee_model, "constraint_set", None)
+
+    if base_constraint_set and knee_constraint_set:
+        base_constraints = getattr(base_constraint_set, "objects", None)
+        knee_constraints = getattr(knee_constraint_set, "objects", None)
+        if base_constraints and knee_constraints:
+            extend_objects(base_constraints, knee_constraints)
+
+    # Write new model to file
+    output_file = os.path.join(output_dir, f"{new_model_name}.{ext_osim}")
+    write_opensim_doc(base_doc, output_file)
+    print("Knee replacement finished!")
+
 else:
-    print(f"Joint '{joint_name}' not found.")
-
-
-# Insert new knee
-
-# Bodies
-knee_body_set = knee_model.model.body_set.objects.body
-opensim_model.model.body_set.objects.body.extend(knee_body_set)
-
-# Joints
-knee_joint_set = knee_model.model.joint_set.objects
-extend_objects(opensim_model.model.joint_set.objects, knee_joint_set)
-
-# Constraint Sets
-knee_constraint_set = knee_model.model.constraint_set.objects
-extend_objects(opensim_model.model.constraint_set.objects, knee_constraint_set)
-
-# Serialize back
-config = SerializerConfig(indent="  ")
-serializer = XmlSerializer(context=parser.context, config=config)
-new_xml = serializer.render(opensim_model)
-
-output_file = os.path.join(output_dir, f"{new_model_name}.{ext_osim}")
-path = Path(output_file)
-with path.open("w") as fp:
-    serializer.write(fp, opensim_model)
-print("Knee replacement finished!")
+    print("Could not load both base and knee models.")

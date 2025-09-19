@@ -1,36 +1,10 @@
 import os
-from pathlib import Path
 
-from xsdata.formats.dataclass.parsers import XmlParser
-from xsdata.formats.dataclass.serializers import XmlSerializer
-from xsdata.formats.dataclass.serializers.config import SerializerConfig
-
-from osim_schema import (
-    OpenSimDocument,
-)
-
-from .src.osim_splicer.rename import (
+from src.osim_splicer.io import read_opensim_doc, write_opensim_doc
+from src.osim_splicer.rename import (
     bulk_rename_joints_and_coordinates,
     rename_body_and_references,
 )
-
-models_dir = "models"
-output_dir = "output"
-arm_model_name = "das3_v40600"
-suffix = "right_rename"
-ext_osim = "osim"
-arm_model = os.path.join(models_dir, f"{arm_model_name}.{ext_osim}")
-# Parse XML
-
-parser = XmlParser()
-arm_model: OpenSimDocument = parser.parse(arm_model, OpenSimDocument)
-
-# Modify
-new_model_name = f"{arm_model_name}_{suffix}"
-arm_model.model.name = new_model_name
-
-# Clear defaults block
-arm_model.model.defaults = None
 
 # Mirror existing arm
 rename_body_pairs = [
@@ -63,32 +37,41 @@ rename_joint_pairs = [
     ("ur", "ur_r", "PS_y", "PS_r_y"),
 ]
 
-for old_name, new_name in rename_body_pairs:
-    rename_body_and_references(arm_model.model, old_name, new_name)
+models_dir = "models"
+output_dir = "output"
+arm_model_name = "das3_v40600"
+suffix = "right_rename"
+ext_osim = "osim"
+arm_model_path = os.path.join(models_dir, f"{arm_model_name}.{ext_osim}")
 
+# Parse XML
+arm_doc = read_opensim_doc(arm_model_path)
 
-for (
-    old_joint_name,
-    new_joint_name,
-    old_coord_name,
-    new_coord_name,
-) in rename_joint_pairs:
-    bulk_rename_joints_and_coordinates(
-        arm_model.model,
+# Modify
+new_model_name = f"{arm_model_name}_{suffix}"
+if (arm_model := arm_doc.model) is not None:
+    arm_model.name = new_model_name
+
+    # Clear defaults block
+    arm_model.defaults = None
+
+    for old_name, new_name in rename_body_pairs:
+        rename_body_and_references(arm_model, old_name, new_name)
+
+    for (
         old_joint_name,
         new_joint_name,
         old_coord_name,
         new_coord_name,
-    )
+    ) in rename_joint_pairs:
+        bulk_rename_joints_and_coordinates(
+            arm_model,
+            old_joint_name,
+            new_joint_name,
+            old_coord_name,
+            new_coord_name,
+        )
 
-
-# Serialize back
-config = SerializerConfig(indent="  ")
-serializer = XmlSerializer(context=parser.context, config=config)
-new_xml = serializer.render(arm_model)
-
-output_file = os.path.join(output_dir, f"{new_model_name}.{ext_osim}")
-path = Path(output_file)
-with path.open("w") as fp:
-    serializer.write(fp, arm_model)
-print(f"arm rename finished! wrote {output_file}")
+    # Serialize back
+    output_file = os.path.join(output_dir, f"{new_model_name}.{ext_osim}")
+    write_opensim_doc(arm_doc, output_file)
