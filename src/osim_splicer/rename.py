@@ -1,4 +1,10 @@
-def rename_body_and_references(model, old_body_name: str, new_body_name: str):
+from typing import Union, List
+from ..osim_schema import Model, CustomJoint, WeldJoint
+
+
+def rename_body_and_references(
+    model: Model, old_body_name: str, new_body_name: str
+) -> None:
     """
     Renames a Body and all related references in PhysicalOffsetFrames and JointSet.
 
@@ -9,7 +15,11 @@ def rename_body_and_references(model, old_body_name: str, new_body_name: str):
     """
 
     # STEP 1: Find and rename the body
-    body_list = model.body_set.objects.body
+    if (body_set := model.body_set) is None:
+        return
+    if (objects := body_set.objects) is None:
+        return
+    body_list = objects.body
     body = next((b for b in body_list if b.name == old_body_name), None)
 
     if not body:
@@ -23,7 +33,7 @@ def rename_body_and_references(model, old_body_name: str, new_body_name: str):
     if body.components and hasattr(body.components, "physical_offset_frame"):
         pofs = body.components.physical_offset_frame
         for pof in pofs:
-            if hasattr(pof, "name") and old_body_name in pof.name:
+            if pof.name is not None and old_body_name in pof.name:
                 old_name = pof.name
                 pof.name = old_name.replace(old_body_name, new_body_name, 1)
                 print(f"[INFO] Renamed PhysicalOffsetFrame: {old_name} → {pof.name}")
@@ -46,7 +56,9 @@ def rename_body_and_references(model, old_body_name: str, new_body_name: str):
     ]
 
     for joint_type in joint_types:
-        joints = getattr(model.joint_set.objects, joint_type, [])
+        if (joint_set := model.joint_set) is None:
+            return
+        joints = getattr(joint_set.objects, joint_type, [])
         for joint in joints:
             # print(joint.socket_parent_frame)
             # Rename socket_parent_frame
@@ -93,8 +105,12 @@ def rename_body_and_references(model, old_body_name: str, new_body_name: str):
 
 
 def bulk_rename_joints_and_coordinates(
-    model, old_joint_name, new_joint_name, old_coord_name, new_coord_name
-):
+    model: Model,
+    old_joint_name: str,
+    new_joint_name: str,
+    old_coord_name: str,
+    new_coord_name: str,
+) -> None:
     """
     Rename a single joint and coordinate pair.
 
@@ -105,40 +121,41 @@ def bulk_rename_joints_and_coordinates(
         old_coord_name: Original coordinate name.
         new_coord_name: New coordinate name.
     """
-    joint_lists = [
-        model.joint_set.objects.custom_joint,
-        model.joint_set.objects.weld_joint,
-    ]
+    if (joint_set := model.joint_set) is None:
+        return
+    if (objects := joint_set.objects) is None:
+        return
+    joint_list: List[Union[CustomJoint, WeldJoint]] = (
+        objects.custom_joint + objects.weld_joint
+    )
+    for joint in joint_list:
+        if joint.name == old_joint_name:
+            print(f"[INFO] Renaming joint: {old_joint_name} → {new_joint_name}")
+            joint.name = new_joint_name
 
-    for joint_list in joint_lists:
-        for joint in joint_list:
-            if joint.name == old_joint_name:
-                print(f"[INFO] Renaming joint: {old_joint_name} → {new_joint_name}")
-                joint.name = new_joint_name
-
-                if hasattr(joint, "coordinates") and joint.coordinates:
-                    for coord in joint.coordinates.coordinate:
-                        if coord.name == old_coord_name:
-                            print(
-                                f"  [INFO] Renaming coordinate: {old_coord_name} → {new_coord_name}"
-                            )
-                            coord.name = new_coord_name
-                # Rename TransformAxis coordinates references
-                if (
-                    hasattr(joint, "spatial_transform")
-                    and joint.spatial_transform
-                    and joint.spatial_transform.transform_axis
-                ):
-                    for axis in joint.spatial_transform.transform_axis:
-                        # Check if this TransformAxis has a coordinate reference
-                        if (
-                            hasattr(axis, "coordinates")
-                            and axis.coordinates == old_coord_name
-                        ):
-                            print(
-                                f"  [INFO] Renaming TransformAxis coordinate reference: {old_coord_name} → {new_coord_name}"
-                            )
-                            axis.coordinates = new_coord_name
-                return  # Stop after first match
+            if hasattr(joint, "coordinates") and joint.coordinates:
+                for coord in joint.coordinates.coordinate:
+                    if coord.name == old_coord_name:
+                        print(
+                            f"  [INFO] Renaming coordinate: {old_coord_name} → {new_coord_name}"
+                        )
+                        coord.name = new_coord_name
+            # Rename TransformAxis coordinates references
+            if (
+                hasattr(joint, "spatial_transform")
+                and joint.spatial_transform
+                and joint.spatial_transform.transform_axis
+            ):
+                for axis in joint.spatial_transform.transform_axis:
+                    # Check if this TransformAxis has a coordinate reference
+                    if (
+                        hasattr(axis, "coordinates")
+                        and axis.coordinates == old_coord_name
+                    ):
+                        print(
+                            f"  [INFO] Renaming TransformAxis coordinate reference: {old_coord_name} → {new_coord_name}"
+                        )
+                        axis.coordinates = new_coord_name
+            return  # Stop after first match
 
     print(f"[WARN] Joint '{old_joint_name}' not found.")

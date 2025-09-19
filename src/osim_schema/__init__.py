@@ -1,4 +1,4 @@
-from osim_schema.open_sim_document import (
+from .open_sim_document import (
     ActiveForceLengthCurve,
     Appearance,
     AttachedGeometry,
