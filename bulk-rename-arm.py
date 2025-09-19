@@ -1,16 +1,17 @@
 import os
 from pathlib import Path
 
-from osim_schema import (
-    OpenSimDocument,
-)
 from xsdata.formats.dataclass.parsers import XmlParser
 from xsdata.formats.dataclass.serializers import XmlSerializer
 from xsdata.formats.dataclass.serializers.config import SerializerConfig
 
+from osim_schema import (
+    OpenSimDocument,
+)
+
 from .src.osim_splicer.rename import (
-    rename_body_and_references,
     bulk_rename_joints_and_coordinates,
+    rename_body_and_references,
 )
 
 models_dir = "models"

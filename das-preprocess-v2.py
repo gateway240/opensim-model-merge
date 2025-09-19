@@ -1,15 +1,16 @@
 import os
-from pathlib import Path
 from dataclasses import fields
+from pathlib import Path
 
-from osim_schema import (
-    OpenSimDocument,
-    Objects,
-    Groups,
-)
 from xsdata.formats.dataclass.parsers import XmlParser
 from xsdata.formats.dataclass.serializers import XmlSerializer
 from xsdata.formats.dataclass.serializers.config import SerializerConfig
+
+from osim_schema import (
+    Groups,
+    Objects,
+    OpenSimDocument,
+)
 
 
 def extend_objects(dst: Objects, src: Objects):

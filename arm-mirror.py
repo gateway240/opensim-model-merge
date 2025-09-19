@@ -1,19 +1,20 @@
 import os
-from pathlib import Path
 from dataclasses import fields
-from typing import List, TypeVar, Optional
+from pathlib import Path
+from typing import List, Optional, TypeVar
 
-from osim_schema import (
-    OpenSimDocument,
-    Coordinate,
-    CustomJoint,
-    PhysicalOffsetFrame,
-    Objects,
-    Groups,
-)
 from xsdata.formats.dataclass.parsers import XmlParser
 from xsdata.formats.dataclass.serializers import XmlSerializer
 from xsdata.formats.dataclass.serializers.config import SerializerConfig
+
+from osim_schema import (
+    Coordinate,
+    CustomJoint,
+    Groups,
+    Objects,
+    OpenSimDocument,
+    PhysicalOffsetFrame,
+)
 
 # Making the left arm from the right arm
 

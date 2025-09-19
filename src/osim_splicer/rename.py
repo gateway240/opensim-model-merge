@@ -1,5 +1,6 @@
-from typing import Union, List
-from ..osim_schema import Model, CustomJoint, WeldJoint
+from typing import List, Union
+
+from ..osim_schema import CustomJoint, Model, WeldJoint
 
 
 def rename_body_and_references(

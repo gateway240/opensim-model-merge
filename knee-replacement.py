@@ -1,17 +1,18 @@
 import os
-from pathlib import Path
 from dataclasses import fields
-from typing import List, TypeVar, Optional
+from pathlib import Path
+from typing import List, Optional, TypeVar
 
-from osim_schema import (
-    OpenSimDocument,
-    CustomJoint,
-    Objects,
-    Groups,
-)
 from xsdata.formats.dataclass.parsers import XmlParser
 from xsdata.formats.dataclass.serializers import XmlSerializer
 from xsdata.formats.dataclass.serializers.config import SerializerConfig
+
+from osim_schema import (
+    CustomJoint,
+    Groups,
+    Objects,
+    OpenSimDocument,
+)
 
 T = TypeVar("T")
 

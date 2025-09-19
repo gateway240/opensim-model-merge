@@ -1,12 +1,13 @@
 import os
 from pathlib import Path
 
-from osim_schema import (
-    OpenSimDocument,
-)
 from xsdata.formats.dataclass.parsers import XmlParser
 from xsdata.formats.dataclass.serializers import XmlSerializer
 from xsdata.formats.dataclass.serializers.config import SerializerConfig
+
+from osim_schema import (
+    OpenSimDocument,
+)
 
 
 def rename_body_and_references(model, old_body_name: str, new_body_name: str):
