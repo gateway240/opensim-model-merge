@@ -100,3 +100,6 @@ docstring-code-line-length = "dynamic"
 
 [tool.ruff.lint.pydocstyle]
 convention = "pep257" # Accepts: "google", "numpy", or "pep257".
+
+[tool.mypy]
+files = ["src/"] # <-- only type-check files under src/

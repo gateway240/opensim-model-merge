@@ -37,12 +37,12 @@ knee_model_name = "Lerner_knee_left"
 suffix = "Lerner_knee_left"
 ext_osim = "osim"
 base_model = os.path.join(models_dir, f"{base_model_name}.{ext_osim}")
-knee_model = os.path.join(models_dir, f"{knee_model_name}.{ext_osim}")
+knee_model_path = os.path.join(models_dir, f"{knee_model_name}.{ext_osim}")
 # Parse XML
 
 parser = XmlParser()
 opensim_model: OpenSimDocument = parser.parse(base_model, OpenSimDocument)
-knee_model: OpenSimDocument = parser.parse(knee_model, OpenSimDocument)
+knee_model: OpenSimDocument = parser.parse(knee_model_path, OpenSimDocument)
 
 # Modify
 new_model_name = f"{base_model_name}_{suffix}"
