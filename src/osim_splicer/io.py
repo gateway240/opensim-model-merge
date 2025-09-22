@@ -1,7 +1,7 @@
 from pathlib import Path
+from typing import Dict, List
 
 from lxml import etree
-from lxml.etree import CommentBase, _Element
 from xsdata.formats.dataclass.parsers import XmlParser
 from xsdata.formats.dataclass.serializers import XmlSerializer
 from xsdata.formats.dataclass.serializers.config import SerializerConfig
@@ -9,38 +9,64 @@ from xsdata.formats.dataclass.serializers.config import SerializerConfig
 from ..osim_schema import OpenSimDocument
 
 
-def deep_update_element(src_elem: _Element, updated_elem: _Element) -> None:
+def deep_update_element(
+    orig_elem: etree._Element, updated_elem: etree._Element
+) -> None:
     """
-    Recursively updates the attributes and text content of `src_elem`
-    based on `updated_elem`, skipping comments and non-element nodes.
-
-    Args:
-        src_elem (_Element): The original lxml element to update.
-        updated_elem (_Element): The updated lxml element to copy from.
+    Recursively update orig_elem to match updated_elem,
+    preserving comments and removing elements missing in updated_elem.
     """
-    # Only proceed for actual Element nodes (skip comments, etc.)
-    if not (isinstance(src_elem, _Element) and isinstance(updated_elem, _Element)):
-        return
+    # Update attributes of the element
+    orig_elem.attrib.clear()
+    orig_elem.attrib.update(updated_elem.attrib)
 
-    # Extra guard: Skip lxml comment nodes (they are _Element, but special)
-    if isinstance(src_elem, CommentBase) or isinstance(updated_elem, CommentBase):
-        return
+    # Update text and tail
+    orig_elem.text = updated_elem.text
+    orig_elem.tail = updated_elem.tail
 
-    # Skip if tags don't match — avoids mismatched update issues
-    if src_elem.tag != updated_elem.tag:
-        return
+    # Build maps from tag + key (if any) to children for both elements
+    # Here, we assume tag name + possibly an identifying attribute as key
+    # You may adjust the key depending on your schema; here, no key is used
+    def children_key_map(elem: etree._Element) -> Dict[str, List[etree._Element]]:
+        d: Dict[str, List[etree._Element]] = {}
+        for child in elem:
+            if isinstance(child, etree._Comment):
+                # Comments won't be keyed for matching elements
+                continue
+            key: str = child.tag
+            # Example: If you have an ID attribute, use it:
+            # key = (child.tag, child.get('id'))
+            # but for now just tag + position for uniqueness
+            # to handle multiple same-tag children, we need a more complex approach
+            d.setdefault(key, []).append(child)
+        return d
 
-    # Update attributes — check if mutable first
-    if hasattr(src_elem.attrib, "update"):
-        src_elem.attrib.clear()
-        src_elem.attrib.update(updated_elem.attrib)
+    orig_map = children_key_map(orig_elem)
+    updated_map = children_key_map(updated_elem)
 
-    # Update text
-    src_elem.text = updated_elem.text
+    # Remove elements in orig that are not in updated
+    for tag, orig_children in orig_map.items():
+        updated_children = updated_map.get(tag, [])
+        # Remove extra orig children beyond updated
+        if len(orig_children) > len(updated_children):
+            for child_to_remove in orig_children[len(updated_children) :]:
+                orig_elem.remove(child_to_remove)
 
-    # Recurse over children
-    for src_child, updated_child in zip(src_elem, updated_elem):
-        deep_update_element(src_child, updated_child)
+    # Now update existing and add new
+    for tag, updated_children in updated_map.items():
+        orig_children = orig_map.get(tag, [])
+
+        # Update existing children
+        for i in range(min(len(orig_children), len(updated_children))):
+            deep_update_element(orig_children[i], updated_children[i])
+
+        # Append new children if any
+        for new_child in updated_children[len(orig_children) :]:
+            # Insert the new child preserving comments?
+            # Cloning new_child before inserting
+            orig_elem.append(new_child)
+
+    # Preserve comments: Comments are not updated above.
 
 
 def read_opensim_doc(model_path: str) -> OpenSimDocument:
@@ -63,7 +89,6 @@ def write_opensim_doc(opensim_doc: OpenSimDocument, output_path: str) -> None:
 def write_opensim_doc_full(
     opensim_doc: OpenSimDocument, output_path: str, input_path: str
 ) -> None:
-    # Step 1: Load original XML using lxml to preserve comments
     parser = etree.XMLParser(remove_comments=False)
     tree = etree.parse(input_path, parser)
     root = tree.getroot()
@@ -72,12 +97,8 @@ def write_opensim_doc_full(
     serializer = XmlSerializer(config=config)
 
     updated_xml_str = serializer.render(opensim_doc)
-    # Step 6: Parse updated XML string back into lxml
     updated_root = etree.fromstring(updated_xml_str.encode("utf-8"))
 
-    # Step 7: Replace only the relevant data in original tree
-    # You can choose to do this more surgically; here's a direct replacement
-    # Start from root
     deep_update_element(root, updated_root)
 
     path = Path(output_path)

@@ -1,6 +1,6 @@
 import os
 
-from src.osim_splicer.io import read_opensim_doc, write_opensim_doc
+from src.osim_splicer.io import read_opensim_doc, write_opensim_doc_full
 from src.osim_splicer.knife import delete_force_set
 
 models_dir = "models"
@@ -22,4 +22,4 @@ if (opensim_model := opensim_doc.model) is not None:
 
     # Serialize back
     output_file = os.path.join(output_dir, f"{new_model_name}.{ext_osim}")
-    write_opensim_doc(opensim_doc, output_file)
+    write_opensim_doc_full(opensim_doc, output_file, base_model)
