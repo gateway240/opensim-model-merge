@@ -104,4 +104,4 @@ convention = "pep257" # Accepts: "google", "numpy", or "pep257".
 
 [tool.mypy]
 strict = true
-files = ["src/"] # <-- only type-check files under this dir e.g. src/
+files = [""]  # <-- only type-check files under this dir e.g. src/
