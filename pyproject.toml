@@ -11,10 +11,10 @@ authors = [
   { name = "Alexander Beattie", email = "alex.beattie@gateway240.com" },
 ]
 
-dependencies = ['pyvista', 'numpy']
+dependencies = ['pyvista', 'numpy', 'lxml']
 
 [project.optional-dependencies]
-static-analysis = ['ruff==0.13.1', 'mypy', 'pre-commit']
+static-analysis = ['ruff==0.13.1', 'mypy', 'pre-commit', 'lxml-stubs']
 preprocess = [
   'xsdata[cli,lxml,soap] @ git+https://github.com/gateway240/xsdata.git@alex/extension-flag',
 ]

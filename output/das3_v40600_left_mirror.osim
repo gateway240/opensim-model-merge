@@ -796,7 +796,7 @@
                 <scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
               </FrameGeometry>
               <socket_parent>/bodyset/clavicle_r</socket_parent>
-              <translation>-0.2077 -0.0001 0.0282</translation>
+              <translation>0.2077 -0.0001 0.028199999999999999</translation>
               <orientation>0 0 0</orientation>
             </PhysicalOffsetFrame>
             <PhysicalOffsetFrame name="scapula_1_offset">
