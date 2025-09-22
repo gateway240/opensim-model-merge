@@ -1,11 +1,11 @@
 import os
 
-from src.osim_schema import (
-    Groups,
-    Objects,
-)
 from src.osim_splicer.io import read_opensim_doc, write_opensim_doc
-from src.osim_splicer.knife import extend_objects, remove_custom_joint_by_name
+from src.osim_splicer.knife import (
+    delete_force_set,
+    extend_objects,
+    remove_custom_joint_by_name,
+)
 
 models_dir = "models"
 output_dir = "output"
@@ -26,9 +26,7 @@ if (opensim_model := base_doc.model) is not None and (knee_model := knee_doc.mod
     opensim_model.name = new_model_name
 
     # Clear forces
-    if force_set := opensim_model.force_set:
-        force_set.objects = Objects()
-        force_set.groups = Groups()
+    delete_force_set(opensim_model)
 
     # Remove old knee joint
     joint_name = "knee_l"

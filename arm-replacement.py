@@ -1,11 +1,10 @@
 import os
 
 from src.osim_schema import (
-    Groups,
     Objects,
 )
 from src.osim_splicer.io import read_opensim_doc, write_opensim_doc
-from src.osim_splicer.knife import extend_objects, find_by_name
+from src.osim_splicer.knife import delete_force_set, extend_objects, find_by_name
 
 models_dir = "models"
 output_dir = "output"
@@ -26,9 +25,7 @@ if (opensim_model := opensim_doc.model) is not None and (arm_model := arm_doc.mo
     opensim_model.name = new_model_name
 
     # Clear Muscles and Forces
-    if force_set := opensim_model.force_set:
-        force_set.objects = Objects()
-        force_set.groups = Groups()
+    delete_force_set(opensim_model)
     if probe_set := opensim_model.probe_set:
         probe_set.objects = Objects()
     # Clear defaults block
