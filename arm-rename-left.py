@@ -1,6 +1,6 @@
 import os
 
-from src.osim_splicer.io import read_opensim_doc, write_opensim_doc
+from src.osim_splicer.io import read_opensim_doc, write_opensim_doc_full
 from src.osim_splicer.rename import (
     bulk_rename_joints_and_coordinates,
     rename_body_and_references,
@@ -40,8 +40,8 @@ rename_joint_pairs = [
 
 models_dir = "models"
 output_dir = "output"
-arm_model_name = "das3_v40600_right_rename"
-suffix = "left_rename"
+arm_model_name = "das3_v40600_left_mirror"
+suffix = "rename"
 ext_osim = "osim"
 arm_model_path = os.path.join(models_dir, f"{arm_model_name}.{ext_osim}")
 
@@ -75,4 +75,5 @@ if (arm_model := arm_doc.model) is not None:
 
     # Serialize back
     output_file = os.path.join(output_dir, f"{new_model_name}.{ext_osim}")
-    write_opensim_doc(arm_doc, output_file)
+    print(output_file)
+    write_opensim_doc_full(arm_doc, output_file, arm_model_path)

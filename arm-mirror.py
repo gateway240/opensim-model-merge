@@ -4,7 +4,7 @@ from src.osim_schema import (
     Groups,
     Objects,
 )
-from src.osim_splicer.io import read_opensim_doc, write_opensim_doc
+from src.osim_splicer.io import read_opensim_doc, write_opensim_doc_full
 from src.osim_splicer.knife import find_by_name
 from src.osim_splicer.mirror import (
     apply_signs,
@@ -195,15 +195,18 @@ if arm_model := arm_doc.model:
                             found_coordinate.range = flip_signs_in_string(
                                 found_coordinate.range
                             )
-                        if found_joint_frames:
+                        if found_joint_frames := found_joint.frames:
+                            print("Found joint frames!")
                             found_frame = find_by_name(
                                 found_joint_frames.physical_offset_frame, frame_name
                             )
+                            print(found_joint_frames.physical_offset_frame)
+                            print(found_frame)
                             if found_frame and found_frame.translation:
                                 found_frame.translation = apply_signs(
                                     "- - +", found_frame.translation
                                 )
-                            # print(found_frame.translation)
+                                print(found_frame.translation)
                 else:
                     print(f"Joint '{joint_name}' not found.")
 
@@ -282,5 +285,5 @@ if arm_model := arm_doc.model:
 
     # Serialize back
     output_file = os.path.join(output_dir, f"{new_model_name}.{ext_osim}")
-    write_opensim_doc(arm_doc, output_file)
+    write_opensim_doc_full(arm_doc, output_file, arm_model_path)
     print(f"arm mirror finished! wrote {output_file}")
