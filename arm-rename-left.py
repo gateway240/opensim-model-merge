@@ -40,8 +40,8 @@ rename_joint_pairs = [
 
 models_dir = "models"
 output_dir = "output"
-arm_model_name = "das3_v40600"
-suffix = "right_rename"
+arm_model_name = "das3_v40600_right_rename"
+suffix = "left_rename"
 ext_osim = "osim"
 arm_model_path = os.path.join(models_dir, f"{arm_model_name}.{ext_osim}")
 

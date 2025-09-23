@@ -45,6 +45,27 @@ def remove_custom_joint_by_name(model: Model, joint_name: str) -> bool:
         return False
 
 
+def remove_body_by_name(model: Model, body_name: str) -> bool:
+    body_set = getattr(model, "body_set", None)
+    if not body_set:
+        print("No body_set found.")
+        return False
+
+    body_objects = getattr(body_set, "objects", None)
+    if not body_objects or not hasattr(body_objects, "body"):
+        print("No body_objects.body found.")
+        return False
+
+    found_body = find_by_name(body_objects.body, body_name)
+    if found_body:
+        body_objects.body.remove(found_body)
+        print(f"Removed old joint: {found_body.name}")
+        return True
+    else:
+        print(f"Body '{body_name}' not found.")
+        return False
+
+
 def rotate_joint_frame_orientation(
     model: Model, joint_name: str, frame_name: str, orientation_str: str
 ) -> bool:

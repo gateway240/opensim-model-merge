@@ -29,9 +29,11 @@ if (opensim_model := base_doc.model) is not None and (knee_model := knee_doc.mod
     delete_force_set(opensim_model)
 
     # Remove old knee joint
-    joint_name = "knee_l"
-    remove_custom_joint_by_name(opensim_model, joint_name)
+    remove_custom_joint_by_name(opensim_model, "knee_l")
+    # remove_custom_joint_by_name(opensim_model, "hip_l")
 
+    # body_name = "tibia_l"
+    # remove_body_by_name(opensim_model,body_name)
     # Add new knee components
     # Bodies
     base_body_set = getattr(opensim_model, "body_set", None)
@@ -50,6 +52,7 @@ if (opensim_model := base_doc.model) is not None and (knee_model := knee_doc.mod
         base_joint_objects = getattr(base_joint_set, "objects", None)
         knee_joint_objects = getattr(knee_joint_set, "objects", None)
         if base_joint_objects and knee_joint_objects:
+            print(base_joint_objects)
             extend_objects(base_joint_objects, knee_joint_objects)
 
     # Constraints
