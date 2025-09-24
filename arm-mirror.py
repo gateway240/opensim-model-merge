@@ -12,6 +12,7 @@ from src.osim_splicer.mirror import (
     flip_signs_in_string,
     rename_mesh,
     rename_mesh_file,
+    reverse_num_string,
 )
 
 # Making the left arm from the right arm
@@ -156,7 +157,7 @@ if arm_model := arm_doc.model:
                                 -found_coordinate.default_value
                             )
                             found_coordinate.range = flip_signs_in_string(
-                                found_coordinate.range
+                                reverse_num_string(found_coordinate.range)
                             )
                         if found_joint_frames := found_joint.frames:
                             found_frame = find_by_name(
@@ -193,7 +194,7 @@ if arm_model := arm_doc.model:
                                 -found_coordinate.default_value
                             )
                             found_coordinate.range = flip_signs_in_string(
-                                found_coordinate.range
+                                reverse_num_string(found_coordinate.range)
                             )
                         if found_joint_frames := found_joint.frames:
                             print("Found joint frames!")
@@ -237,7 +238,7 @@ if arm_model := arm_doc.model:
                             ):
                                 # print(found_coordinate)
                                 found_coordinate.range = flip_signs_in_string(
-                                    found_coordinate.range
+                                    reverse_num_string(found_coordinate.range)
                                 )
                                 found_coordinate.default_value = (
                                     -found_coordinate.default_value

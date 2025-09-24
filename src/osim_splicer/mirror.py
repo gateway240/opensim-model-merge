@@ -27,38 +27,6 @@ def rename_mesh_file(name: str) -> str:
     return name
 
 
-def remove_negatives_from_string(s: str) -> str:
-    """
-    Takes a string of space-separated numbers and returns a string
-    with all negative signs removed (i.e., absolute values).
-    """
-    try:
-        # Split the string, convert to float, take absolute value
-        numbers = [abs(float(num)) for num in s.split()]
-        # Convert back to string with full precision
-        return " ".join(repr(num) for num in numbers)
-    except ValueError:
-        raise ValueError(
-            "Input string must contain only valid float numbers separated by spaces."
-        )
-
-
-def all_negatives_from_string(s: str) -> str:
-    """
-    Takes a string of space-separated numbers and returns a string
-    with all negative signs added.
-    """
-    try:
-        # Split the string, convert to float, take absolute value
-        numbers = [-abs(float(num)) for num in s.split()]
-        # Convert back to string with full precision
-        return " ".join(repr(num) for num in numbers)
-    except ValueError:
-        raise ValueError(
-            "Input string must contain only valid float numbers separated by spaces."
-        )
-
-
 def flip_signs_in_string(s: str) -> str:
     """
     Takes a string of space-separated numbers and returns a string
@@ -123,3 +91,9 @@ def flip_first_number_sign(s: str) -> str:
     result = [repr(first_flipped)] + numbers[1:]
 
     return " ".join(result)
+
+
+def reverse_num_string(input_str: str) -> str:
+    numbers = [float(x) for x in input_str.strip().split()]
+    reversed_numbers = [f"{num}" for num in reversed(numbers)]
+    return " ".join(reversed_numbers)
