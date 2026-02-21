@@ -11,13 +11,13 @@ authors = [
   { name = "Alexander Beattie", email = "alex.beattie@gateway240.com" },
 ]
 
-dependencies = ['pyvista', 'numpy', 'lxml']
+dependencies = ['lxml', 'numpy', 'pyvista', 'pydantic', 'pydantic-settings']
 
 [project.optional-dependencies]
 dev = [
-  'osim_splicer[static-analysis, preprocess]',
+  'osim_splicer',
   'xsdata[cli,lxml,soap]',
-  'ruff==0.13.1',
+  'ruff',
   'mypy',
   'pre-commit',
   'lxml-stubs',

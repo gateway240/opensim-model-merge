@@ -1,54 +1,50 @@
 import argparse
 import os
-from pathlib import Path
+import pathlib
 
+from src.osim_splicer.configuration import Configuration, FileRename
 from src.osim_splicer.mesh_mirror import convert_vtp_to_obj, mirror_vtp
 
 
-def mirror_geometry(files: list[str], output_dir: str) -> None:
-    for filename in files:
+def mirror_geometry(files: list[FileRename], output_dir: str) -> None:
+    for file in files:
         # Make the mirrored version
-        filepath = Path(filename)
+        input_path = os.path.join(output_dir, file.dest)
+        filepath = pathlib.Path(input_path)
         base_name = filepath.stem
         ext = filepath.suffix
-        print(base_name)
         if base_name.startswith("r"):
-            mirrored_name = f"l{base_name[1:]}.{ext}"
+            mirrored_name = f"l{base_name[1:]}{ext}"
         else:
-            mirrored_name = f"{base_name}_mirrored.{ext}"
+            mirrored_name = f"{base_name}_mirrored{ext}"
 
         mirrored_output_path = os.path.join(output_dir, mirrored_name)
-        mirror_vtp(filename, mirrored_output_path)
+        mirror_vtp(input_path, mirrored_output_path)
 
 
 def rename_original_geometry(
-    files: list[str], geometry_dir: str, output_dir: str, add_prefix: str
-) -> list[str]:
-    out_files = []
-    for vtp_file in files:
-        input_path = os.path.join(geometry_dir, vtp_file)
-        output_path = os.path.join(
-            output_dir, f"{add_prefix}{vtp_file}".replace(".vtp", ".obj")
-        )
-        out_files.append(output_path)
+    files: list[FileRename], geometry_dir: str, output_dir: str
+) -> None:
+    for file in files:
+        input_path = os.path.join(geometry_dir, file.source)
+        output_path = os.path.join(output_dir, file.dest)
         # Saves original as .obj
         convert_vtp_to_obj(input_path, output_path)
-    return out_files
 
 
 def main() -> None:
     parser = argparse.ArgumentParser(prog="MirrorGeometry")
-    parser.add_argument("--files", default="")
-    parser.add_argument("--geometry_dir", default="models/das3/Geometry")
-    parser.add_argument("--output_dir", default="output/Geometry")
-    parser.add_argument("--add_prefix", default="")
+    parser.add_argument("-c", "--config_file")
     args = parser.parse_args()
-    os.makedirs(args.output_dir, exist_ok=True)
-    files = [item for item in args.files.split(",")]
-    out_files = rename_original_geometry(
-        files, args.geometry_dir, args.output_dir, args.add_prefix
-    )
-    mirror_geometry(out_files, args.output_dir)
+    # Load Configuration
+    config_string = pathlib.Path(args.config_file).read_text()
+    config = Configuration.model_validate_json(config_string)
+    print(f"Loaded Config: {config}")
+    geo_conf = config.geometry_config
+    os.makedirs(geo_conf.output_dir, exist_ok=True)
+    # Rename and mirror
+    rename_original_geometry(geo_conf.files, geo_conf.input_dir, geo_conf.output_dir)
+    mirror_geometry(geo_conf.files, geo_conf.output_dir)
 
 
 if __name__ == "__main__":

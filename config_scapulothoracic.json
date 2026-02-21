@@ -1,0 +1,36 @@
+{
+  "geometry_config": {
+    "files": [
+      {
+        "dest": "groundspine.obj",
+        "source": "groundspine.vtp"
+      },
+      {
+        "dest": "r_clavicle.obj",
+        "source": "clavicle.vtp"
+      },
+      {
+        "dest": "r_humerus.obj",
+        "source": "humerus.vtp"
+      },
+      {
+        "dest": "r_radius.obj",
+        "source": "radius.vtp"
+      },
+      {
+        "dest": "r_scapula.obj",
+        "source": "scapula.vtp"
+      },
+      {
+        "dest": "thorax.obj",
+        "source": "thorax.vtp"
+      },
+      {
+        "dest": "r_ulna.obj",
+        "source": "ulna.vtp"
+      }
+    ],
+    "input_dir": "models/scapulothoracic/Geometry",
+    "output_dir": "output/scapulothoracic/Geometry"
+  }
+}

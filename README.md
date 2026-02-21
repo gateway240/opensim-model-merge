@@ -9,13 +9,15 @@ uv pip install -e .
 ## Mirror geometry
 DAS Arm:
 ```bash
-python mirror-geometry.py --files "rscapula.vtp,rclavicle.vtp,r_hand.vtp,rhumerus.vtp,rradius.vtp,rulna.vtp" --geometry_dir "models/das3/Geometry" --output_dir "output/Geometry"
+python mirror-geometry.py -c "config_das.json"
+```
 
 Scapulothoracic Arm:
 ```bash
-python mirror-geometry.py --files "clavicle.vtp,groundspine.vtp,humerus.vtp,radius.vtp,scapula.vtp,thorax.vtp,ulna.vtp" --geometry_dir "models/scapulothoracic/Geometry" --output_dir "output/scapulothoracic/Geometry" --add_prefix "r_"
+python mirror-geometry.py -c "config_scapulothoracic.json"
 ```
 
+## Schema generation
 Schema generation: https://www.freeformatter.com/xsd-generator.html#before-output
 Use `Venitian Blinds` approach
 
