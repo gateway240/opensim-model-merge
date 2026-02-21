@@ -32,5 +32,31 @@
     ],
     "input_dir": "models/scapulothoracic/Geometry",
     "output_dir": "output/scapulothoracic/Geometry"
+  },
+  "osim_model_config": {
+    "bodies": [
+      {
+        "dest": "",
+        "source": ""
+      }
+    ],
+    "input_dir": "",
+    "joints": [
+      {
+        "coordinates": [
+          {
+            "dest": "",
+            "source": ""
+          }
+        ],
+        "dest": "",
+        "source": ""
+      }
+    ],
+    "model": {
+      "dest": "",
+      "source": ""
+    },
+    "output_dir": ""
   }
 }

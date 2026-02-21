@@ -2,11 +2,11 @@ import argparse
 import os
 import pathlib
 
-from src.osim_splicer.configuration import Configuration, FileRename
+from src.osim_splicer.configuration import Configuration, RenameSimple
 from src.osim_splicer.mesh_mirror import convert_vtp_to_obj, mirror_vtp
 
 
-def mirror_geometry(files: list[FileRename], output_dir: str) -> None:
+def mirror_geometry(files: list[RenameSimple], output_dir: str) -> None:
     for file in files:
         # Make the mirrored version
         input_path = os.path.join(output_dir, file.dest)
@@ -23,7 +23,7 @@ def mirror_geometry(files: list[FileRename], output_dir: str) -> None:
 
 
 def rename_original_geometry(
-    files: list[FileRename], geometry_dir: str, output_dir: str
+    files: list[RenameSimple], geometry_dir: str, output_dir: str
 ) -> None:
     for file in files:
         input_path = os.path.join(geometry_dir, file.source)

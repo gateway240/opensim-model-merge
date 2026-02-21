@@ -6,17 +6,64 @@ source .venv/bin/activate
 uv pip install -e .
 ```
 
-## Mirror geometry
+## Mirror geometry and Model
 DAS Arm:
 ```bash
 python mirror-geometry.py -c "config_das.json"
+python mirror-model.py -c "config_das.json"
 ```
 
 Scapulothoracic Arm:
 ```bash
 python mirror-geometry.py -c "config_scapulothoracic.json"
+python mirror-model.py -c "config_scapulothoracic.json"
 ```
 
+Empty Config:
+```json
+{
+  "geometry_config": {
+    "files": [
+      {
+        "source": "",
+        "dest": ""
+      }
+    ],
+    "input_dir": "",
+    "output_dir": ""
+  },
+    "model": {
+      "source": "",
+      "dest": ""
+    },
+    "bodies": [
+      {
+        "source": "",
+        "dest": ""
+      }
+    ],
+    "joints": [
+      {
+        "source": "",
+        "dest": "",
+        "coordinates": [
+          {
+            "source": "",
+            "dest": ""
+          }
+        ]
+      }
+    ],
+    "input_dir": "",
+    "output_dir": ""
+  }
+}
+```
+### Flipping dest and source
+```
+Find: `"dest"\s*:\s*"([^"]+)"\s*,?\s*\r?\n\s*"source"\s*:\s*"([^"]+)"`
+Replace: `"dest": "$2",
+"source": "$1"`
 ## Schema generation
 Schema generation: https://www.freeformatter.com/xsd-generator.html#before-output
 Use `Venitian Blinds` approach
