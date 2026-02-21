@@ -1,5 +1,21 @@
 # opensim-model-merge
 
+```bash
+uv venv
+source .venv/bin/activate
+uv pip install -e .
+```
+
+## Mirror geometry
+DAS Arm:
+```bash
+python mirror-geometry.py --files "rscapula.vtp,rclavicle.vtp,r_hand.vtp,rhumerus.vtp,rradius.vtp,rulna.vtp" --geometry_dir "models/das3/Geometry" --output_dir "output/Geometry"
+
+Scapulothoracic Arm:
+```bash
+python mirror-geometry.py --files "clavicle.vtp,groundspine.vtp,humerus.vtp,radius.vtp,scapula.vtp,thorax.vtp,ulna.vtp" --geometry_dir "models/scapulothoracic/Geometry" --output_dir "output/scapulothoracic/Geometry" --add_prefix "r_"
+```
+
 Schema generation: https://www.freeformatter.com/xsd-generator.html#before-output
 Use `Venitian Blinds` approach
 
@@ -23,4 +39,5 @@ Use `Venitian Blinds` approach
     - FullBodyModel_Hamner2010_v2_0 (no core or upper body muscles, head attached to torso)
 - [Lerner Knee](https://simtk.org/frs/?group_id=980) (knee adduction/abduction)
 - [DAS3 Arm Model](https://simtk.org/projects/das) (proper arm modeling)
+- [Scapulothoracic Arm Model](https://simtk.org/projects/scapulothoracic) (second arm model)
 - [Full Body Model with Core Muscles](https://simtk.org/projects/spine_ribcage)
