@@ -19,46 +19,7 @@ python mirror-geometry.py -c "config_scapulothoracic.json"
 python mirror-model.py -c "config_scapulothoracic.json"
 ```
 
-Empty Config:
-```json
-{
-  "geometry_config": {
-    "files": [
-      {
-        "source": "",
-        "dest": ""
-      }
-    ],
-    "input_dir": "",
-    "output_dir": ""
-  },
-    "model": {
-      "source": "",
-      "dest": ""
-    },
-    "bodies": [
-      {
-        "source": "",
-        "dest": ""
-      }
-    ],
-    "joints": [
-      {
-        "source": "",
-        "dest": "",
-        "coordinates": [
-          {
-            "source": "",
-            "dest": ""
-          }
-        ]
-      }
-    ],
-    "input_dir": "",
-    "output_dir": ""
-  }
-}
-```
+
 ### Flipping dest and source
 ```
 Find: `"dest"\s*:\s*"([^"]+)"\s*,?\s*\r?\n\s*"source"\s*:\s*"([^"]+)"`
