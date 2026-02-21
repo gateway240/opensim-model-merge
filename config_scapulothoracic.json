@@ -36,8 +36,28 @@
   "osim_model_config": {
     "bodies": [
       {
-        "dest": "",
-        "source": ""
+        "dest": "clavicle_r",
+        "source": "clavicle"
+      },
+      {
+        "dest": "scapula_r",
+        "source": "scapula"
+      },
+      {
+        "dest": "humerus_r",
+        "source": "humerus"
+      },
+      {
+        "dest": "ulna_r",
+        "source": "ulna"
+      },
+      {
+        "dest": "radius_r",
+        "source": "radius"
+      },
+      {
+        "dest": "hand_r",
+        "source": "hand"
       }
     ],
     "input_dir": "models",
@@ -45,12 +65,81 @@
       {
         "coordinates": [
           {
-            "dest": "",
-            "source": ""
+            "dest": "clav_r_prot",
+            "source": "clav_prot"
+          },
+          {
+            "dest": "clav_r_elev",
+            "source": "clav_elev"
           }
         ],
-        "dest": "",
-        "source": ""
+        "dest": "sternoclavicular_r",
+        "source": "sternoclavicular"
+      },
+      {
+        "coordinates": [
+          {
+            "dest": "scapula_r_abduction",
+            "source": "scapula_abduction"
+          },
+          {
+            "dest": "scapula_r_elevation",
+            "source": "scapula_elevation"
+          },
+          {
+            "dest": "scapula_r_upward_rot",
+            "source": "scapula_upward_rot"
+          },
+          {
+            "dest": "scapula_r_winging",
+            "source": "scapula_winging"
+          }
+        ],
+        "dest": "scapulothoracic_r",
+        "source": "scapulothoracic"
+      },
+      {
+        "coordinates": [
+          {
+            "dest": "shoulder_r_elv",
+            "source": "shoulder_elv"
+          },
+          {
+            "dest": "plane_of_elev_r",
+            "source": "plane_of_elev"
+          },
+          {
+            "dest": "axial_rot_r",
+            "source": "axial_rot"
+          }
+        ],
+        "dest": "glenohumeral_r",
+        "source": "glenohumeral"
+      },
+      {
+        "coordinates": [
+          {
+            "dest": "elbow_r_flexion",
+            "source": "elbow_flexion"
+          }
+        ],
+        "dest": "elbow_r",
+        "source": "elbow"
+      },
+      {
+        "coordinates": [
+          {
+            "dest": "pro_sup_r",
+            "source": "pro_sup"
+          }
+        ],
+        "dest": "radioulnar_r",
+        "source": "radioulnar"
+      },
+      {
+        "coordinates": [],
+        "dest": "rc_r",
+        "source": "rc"
       }
     ],
     "model": {

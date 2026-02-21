@@ -1,6 +1,6 @@
 from typing import List, Union
 
-from ..osim_schema import CustomJoint, Model, WeldJoint
+from ..osim_schema import CustomJoint, Model, ScapulothoracicJoint, WeldJoint
 from .configuration import RenameSimple
 
 
@@ -54,6 +54,7 @@ def rename_body_and_references(
         "custom_joint",
         "weld_joint",
         "ball_joint",
+        "scapulothoracic_joint",
         # Add more joint types if needed
     ]
 
@@ -125,8 +126,8 @@ def bulk_rename_joints_and_coordinates(
         return
     if (objects := joint_set.objects) is None:
         return
-    joint_list: List[Union[CustomJoint, WeldJoint]] = (
-        objects.custom_joint + objects.weld_joint
+    joint_list: List[Union[CustomJoint, WeldJoint, ScapulothoracicJoint]] = (
+        objects.custom_joint + objects.weld_joint + objects.scapulothoracic_joint
     )
 
     for joint in joint_list:
