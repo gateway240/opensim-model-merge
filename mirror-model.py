@@ -10,7 +10,7 @@ from src.osim_splicer.rename import (
 )
 
 
-def rename_original_model(config: Configuration) -> str:
+def rename_model(config: Configuration) -> str:
     osim_config = config.osim_model_config
     geo_config = config.geometry_config
     input_path = os.path.join(osim_config.input_dir, osim_config.model.source)
@@ -38,6 +38,35 @@ def rename_original_model(config: Configuration) -> str:
         return output_file
 
 
+def flip_sides(dest: str) -> str:
+    result = dest
+    if "_r" in dest:
+        result = dest.replace("_r", "_l")
+    if "r_" in dest:
+        result = dest.replace("r_", "l_")
+    print(f"[INFO] Flipping {dest} => {result}")
+    return result
+
+
+def flip_config(config: Configuration, new_model: str) -> None:
+    osim_config = config.osim_model_config
+    geo_config = config.geometry_config
+    osim_config.model.dest = new_model
+    # Geometry
+    for file in geo_config.files:
+        file.dest = flip_sides(file.dest)
+
+    # Bodies
+    for body in osim_config.bodies:
+        body.dest = flip_sides(body.dest)
+
+    # Joints
+    for joint in osim_config.joints:
+        joint.dest = flip_sides(joint.dest)
+        for coord in joint.coordinates:
+            coord.dest = flip_sides(coord.dest)
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(prog="MirrorModel")
     parser.add_argument("-c", "--config_file")
@@ -45,9 +74,16 @@ def main() -> None:
     # Load Configuration
     config_string = pathlib.Path(args.config_file).read_text()
     config = Configuration.model_validate_json(config_string)
-    print("--- 1. Renaming original model: ---")
-    updated_model = rename_original_model(config)
-    print(updated_model)
+    print("--- 1. Renaming Original Model: ---")
+    rename_model(config)
+    print("--- 2. Mirroring Model: ---")
+    mirrored_model = "ScapulothorachicJoint_Shoulder_v40600_mirrored.osim"
+
+    print("--- 3. Flipping Config [Right => Left]: ---")
+    flip_config(config, mirrored_model)
+
+    print("--- 4. Renaming Mirrored Model: ---")
+    rename_model(config)
 
 
 if __name__ == "__main__":
