@@ -1,11 +1,14 @@
 from typing import List, Union
 
 from ..osim_schema import CustomJoint, Model, ScapulothoracicJoint, WeldJoint
-from .configuration import RenameSimple
+from .configuration import GeometryConfiguration, RenameSimple
 
 
 def rename_body_and_references(
-    model: Model, old_body_name: str, new_body_name: str
+    model: Model,
+    old_body_name: str,
+    new_body_name: str,
+    geo_config: GeometryConfiguration,
 ) -> None:
     """
     Renames a Body and all related references in PhysicalOffsetFrames and JointSet.
@@ -48,7 +51,9 @@ def rename_body_and_references(
                 print(
                     f"[INFO] Updated socket_parent: {old_socket} → {pof.socket_parent}"
                 )
-
+    # Rename
+    if body.components and hasattr(body.components, "physical_offset_frame"):
+        pofs = body.components.physical_offset_frame
     # STEP 3: Update joint references (parent_frame, child_frame)
     joint_types = [
         "custom_joint",

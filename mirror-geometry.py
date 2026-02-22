@@ -15,11 +15,10 @@ def mirror_geometry(files: list[RenameSimple], output_dir: str) -> None:
         ext = filepath.suffix
         if base_name.startswith("r"):
             mirrored_name = f"l{base_name[1:]}{ext}"
+            mirrored_output_path = os.path.join(output_dir, mirrored_name)
+            mirror_vtp(input_path, mirrored_output_path)
         else:
-            mirrored_name = f"{base_name}_mirrored{ext}"
-
-        mirrored_output_path = os.path.join(output_dir, mirrored_name)
-        mirror_vtp(input_path, mirrored_output_path)
+            print(f"Not mirroring: {base_name}")
 
 
 def rename_original_geometry(
