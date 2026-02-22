@@ -146,6 +146,6 @@
       "dest": "ScapulothorachicJoint_Shoulder_v40600_right_rename.osim",
       "source": "ScapulothorachicJoint_Shoulder_v40600.osim"
     },
-    "output_dir": "output"
+    "output_dir": "output/scapulothoracic"
   }
 }

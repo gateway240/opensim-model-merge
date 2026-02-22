@@ -9,14 +9,14 @@ uv pip install -e .
 ## Mirror geometry and Model
 DAS Arm:
 ```bash
-python mirror-geometry.py -c "config_das.json"
-python mirror-model.py -c "config_das.json"
+python mirror-geometry.py -c "config/das.json"
+python mirror-model.py -c "config/das.json"
 ```
 
 Scapulothoracic Arm:
 ```bash
-python mirror-geometry.py -c "config_scapulothoracic.json"
-python mirror-model.py -c "config_scapulothoracic.json"
+python mirror-geometry.py -c "config/scapulothoracic.json"
+python mirror-model.py -c "config/scapulothoracic.json"
 ```
 
 
