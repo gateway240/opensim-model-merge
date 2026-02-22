@@ -122,8 +122,8 @@
         ],
         "dest": "sc1_r",
         "frame_name": "thorax_offset",
-        "signs": "- - +",
-        "source": "sc1"
+        "source": "sc1",
+        "translation": "- - +"
       },
       {
         "coordinates": [
@@ -151,8 +151,8 @@
         "coordinates": [],
         "dest": "rc_r",
         "frame_name": "radius_r_offset",
-        "signs": "- - -",
-        "source": "rc"
+        "source": "rc",
+        "translation": "- - -"
       },
       {
         "coordinates": [
@@ -165,8 +165,8 @@
         ],
         "dest": "ac1_r",
         "frame_name": "clavicle_r_offset",
-        "signs": "- - +",
-        "source": "ac1"
+        "source": "ac1",
+        "translation": "- - +"
       },
       {
         "coordinates": [
@@ -199,8 +199,8 @@
         ],
         "dest": "gh1_r",
         "frame_name": "scapula_r_offset",
-        "signs": "- - -",
-        "source": "gh1"
+        "source": "gh1",
+        "translation": "- - -"
       },
       {
         "coordinates": [
@@ -233,8 +233,8 @@
         ],
         "dest": "hu_r",
         "frame_name": "humerus_r_offset",
-        "signs": "- - -",
-        "source": "hu"
+        "source": "hu",
+        "translation": "- - -"
       },
       {
         "coordinates": [
@@ -245,8 +245,8 @@
         ],
         "dest": "ur_r",
         "frame_name": "ulna_r_offset",
-        "signs": "- - -",
-        "source": "ur"
+        "source": "ur",
+        "translation": "- - -"
       }
     ],
     "model": {

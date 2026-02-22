@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <OpenSimDocument Version="40600">
-  <Model name="ScapulothorachicJoint_Shoulder_v40600_right_rename">
+  <Model name="ScapulothorachicJoint_Shoulder_v40600_l">
     <!--The model's ground reference frame.-->
 		<Ground name="ground">
       <!--The geometry used to display the axes of this Frame.-->
@@ -41,7 +41,7 @@
           </FrameGeometry>
           <!--List of geometry attached to this Frame. Note, the geometry are treated as fixed to the frame and they share the transform of the frame when visualized-->
 					<attached_geometry>
-            <Mesh name="thorax_geom_1">
+            <Mesh name="thorax_geom_1_l">
               <!--Path to a Component that satisfies the Socket 'frame' of type Frame.-->
 							<socket_frame>..</socket_frame>
               <!--Scale factors in X, Y, Z directions respectively.-->
@@ -54,9 +54,9 @@
 								<color>1 1 1</color>
               </Appearance>
               <!--Name of geometry file.-->
-							<mesh_file>thorax.vtp</mesh_file>
+							<mesh_file>thorax.obj</mesh_file>
             </Mesh>
-            <Mesh name="thorax_geom_2">
+            <Mesh name="thorax_geom_2_l">
               <!--Path to a Component that satisfies the Socket 'frame' of type Frame.-->
 							<socket_frame>..</socket_frame>
               <!--Scale factors in X, Y, Z directions respectively.-->
@@ -69,7 +69,7 @@
 								<color>1 1 1</color>
               </Appearance>
               <!--Name of geometry file.-->
-							<mesh_file>groundspine.vtp</mesh_file>
+							<mesh_file>groundspine.obj</mesh_file>
             </Mesh>
           </attached_geometry>
           <!--Set of wrap objects fixed to this body that GeometryPaths can wrap over.This property used to be a member of Body but was moved up with the introduction of Frames.-->
@@ -111,7 +111,7 @@
           <!--The elements of the inertia tensor (Vec6) as [Ixx Iyy Izz Ixy Ixz Iyz] measured about the mass_center and not the body origin.-->
 					<inertia>1.2984100000000001 0.55245 1.2984100000000001 0 0 0</inertia>
         </Body>
-        <Body name="clavicle_r">
+        <Body name="clavicle_l">
           <!--The geometry used to display the axes of this Frame.-->
 					<FrameGeometry name="frame_geometry">
             <!--Path to a Component that satisfies the Socket 'frame' of type Frame.-->
@@ -121,7 +121,7 @@
           </FrameGeometry>
           <!--List of geometry attached to this Frame. Note, the geometry are treated as fixed to the frame and they share the transform of the frame when visualized-->
 					<attached_geometry>
-            <Mesh name="clavicle_geom_1">
+            <Mesh name="clavicle_geom_1_l">
               <!--Path to a Component that satisfies the Socket 'frame' of type Frame.-->
 							<socket_frame>..</socket_frame>
               <!--Scale factors in X, Y, Z directions respectively.-->
@@ -134,7 +134,7 @@
 								<color>1 1 1</color>
               </Appearance>
               <!--Name of geometry file.-->
-							<mesh_file>clavicle.vtp</mesh_file>
+							<mesh_file>l_clavicle.obj</mesh_file>
             </Mesh>
           </attached_geometry>
           <!--Set of wrap objects fixed to this body that GeometryPaths can wrap over.This property used to be a member of Body but was moved up with the introduction of Frames.-->
@@ -145,11 +145,11 @@
           <!--The mass of the body (kg)-->
 					<mass>0.156</mass>
           <!--The location (Vec3) of the mass center in the body frame.-->
-					<mass_center>-0.02172 0.010070000000000001 0.067040000000000002</mass_center>
+					<mass_center>0.02172 0.010070000000000001 0.067040000000000002</mass_center>
           <!--The elements of the inertia tensor (Vec6) as [Ixx Iyy Izz Ixy Ixz Iyz] measured about the mass_center and not the body origin.-->
 					<inertia>6.3999999999999997e-06 2.6299999999999999e-05 2.4300000000000001e-05 -6.7000000000000002e-06 -9.5000000000000005e-06 2.9000000000000002e-06</inertia>
         </Body>
-        <Body name="scapula_r">
+        <Body name="scapula_l">
           <!--The geometry used to display the axes of this Frame.-->
 					<FrameGeometry name="frame_geometry">
             <!--Path to a Component that satisfies the Socket 'frame' of type Frame.-->
@@ -159,7 +159,7 @@
           </FrameGeometry>
           <!--List of geometry attached to this Frame. Note, the geometry are treated as fixed to the frame and they share the transform of the frame when visualized-->
 					<attached_geometry>
-            <Mesh name="scapula_geom_1">
+            <Mesh name="scapula_geom_1_l">
               <!--Path to a Component that satisfies the Socket 'frame' of type Frame.-->
 							<socket_frame>..</socket_frame>
               <!--Scale factors in X, Y, Z directions respectively.-->
@@ -172,7 +172,7 @@
 								<color>1 1 1</color>
               </Appearance>
               <!--Name of geometry file.-->
-							<mesh_file>scapula.vtp</mesh_file>
+							<mesh_file>l_scapula.obj</mesh_file>
             </Mesh>
           </attached_geometry>
           <!--Set of wrap objects fixed to this body that GeometryPaths can wrap over.This property used to be a member of Body but was moved up with the introduction of Frames.-->
@@ -183,11 +183,11 @@
           <!--The mass of the body (kg)-->
 					<mass>0.7054</mass>
           <!--The location (Vec3) of the mass center in the body frame.-->
-					<mass_center>-0.046120000000000001 -0.031899999999999998 -0.045650000000000003</mass_center>
+					<mass_center>0.04612 -0.031899999999999998 -0.045650000000000003</mass_center>
           <!--The elements of the inertia tensor (Vec6) as [Ixx Iyy Izz Ixy Ixz Iyz] measured about the mass_center and not the body origin.-->
 					<inertia>0.001 0.001 0.001 0 0 0</inertia>
         </Body>
-        <Body name="humerus_r">
+        <Body name="humerus_l">
           <!--The geometry used to display the axes of this Frame.-->
 					<FrameGeometry name="frame_geometry">
             <!--Path to a Component that satisfies the Socket 'frame' of type Frame.-->
@@ -197,7 +197,7 @@
           </FrameGeometry>
           <!--List of geometry attached to this Frame. Note, the geometry are treated as fixed to the frame and they share the transform of the frame when visualized-->
 					<attached_geometry>
-            <Mesh name="humerus_geom_1">
+            <Mesh name="humerus_geom_1_l">
               <!--Path to a Component that satisfies the Socket 'frame' of type Frame.-->
 							<socket_frame>..</socket_frame>
               <!--Scale factors in X, Y, Z directions respectively.-->
@@ -210,7 +210,7 @@
 								<color>1 1 1</color>
               </Appearance>
               <!--Name of geometry file.-->
-							<mesh_file>humerus.vtp</mesh_file>
+							<mesh_file>l_humerus.obj</mesh_file>
             </Mesh>
           </attached_geometry>
           <!--Set of wrap objects fixed to this body that GeometryPaths can wrap over.This property used to be a member of Body but was moved up with the introduction of Frames.-->
@@ -221,11 +221,11 @@
           <!--The mass of the body (kg)-->
 					<mass>2.0519</mass>
           <!--The location (Vec3) of the mass center in the body frame.-->
-					<mass_center>0.0053699999999999998 -0.11493 -0.0026099999999999999</mass_center>
+					<mass_center>-0.00537 -0.11493 -0.0026099999999999999</mass_center>
           <!--The elements of the inertia tensor (Vec6) as [Ixx Iyy Izz Ixy Ixz Iyz] measured about the mass_center and not the body origin.-->
 					<inertia>0.0132 0.0019880000000000002 0.0132 0 0 0</inertia>
         </Body>
-        <Body name="ulna_r">
+        <Body name="ulna_l">
           <!--The geometry used to display the axes of this Frame.-->
 					<FrameGeometry name="frame_geometry">
             <!--Path to a Component that satisfies the Socket 'frame' of type Frame.-->
@@ -235,7 +235,7 @@
           </FrameGeometry>
           <!--List of geometry attached to this Frame. Note, the geometry are treated as fixed to the frame and they share the transform of the frame when visualized-->
 					<attached_geometry>
-            <Mesh name="ulna_geom_1">
+            <Mesh name="ulna_geom_1_l">
               <!--Path to a Component that satisfies the Socket 'frame' of type Frame.-->
 							<socket_frame>..</socket_frame>
               <!--Scale factors in X, Y, Z directions respectively.-->
@@ -248,7 +248,7 @@
 								<color>1 1 1</color>
               </Appearance>
               <!--Name of geometry file.-->
-							<mesh_file>ulna.vtp</mesh_file>
+							<mesh_file>l_ulna.obj</mesh_file>
             </Mesh>
           </attached_geometry>
           <!--Set of wrap objects fixed to this body that GeometryPaths can wrap over.This property used to be a member of Body but was moved up with the introduction of Frames.-->
@@ -259,11 +259,11 @@
           <!--The mass of the body (kg)-->
 					<mass>0.5464</mass>
           <!--The location (Vec3) of the mass center in the body frame.-->
-					<mass_center>-0.0092758100000000007 -0.10510799999999999 0.026156499999999999</mass_center>
+					<mass_center>0.00927581 -0.10510799999999999 0.026156499999999999</mass_center>
           <!--The elements of the inertia tensor (Vec6) as [Ixx Iyy Izz Ixy Ixz Iyz] measured about the mass_center and not the body origin.-->
 					<inertia>0.0030585 0.00045324999999999999 0.0030585 0 0 0</inertia>
         </Body>
-        <Body name="radius_r">
+        <Body name="radius_l">
           <!--The geometry used to display the axes of this Frame.-->
 					<FrameGeometry name="frame_geometry">
             <!--Path to a Component that satisfies the Socket 'frame' of type Frame.-->
@@ -273,7 +273,7 @@
           </FrameGeometry>
           <!--List of geometry attached to this Frame. Note, the geometry are treated as fixed to the frame and they share the transform of the frame when visualized-->
 					<attached_geometry>
-            <Mesh name="radius_geom_1">
+            <Mesh name="radius_geom_1_l">
               <!--Path to a Component that satisfies the Socket 'frame' of type Frame.-->
 							<socket_frame>..</socket_frame>
               <!--Scale factors in X, Y, Z directions respectively.-->
@@ -286,7 +286,7 @@
 								<color>1 1 1</color>
               </Appearance>
               <!--Name of geometry file.-->
-							<mesh_file>radius.vtp</mesh_file>
+							<mesh_file>l_radius.obj</mesh_file>
             </Mesh>
           </attached_geometry>
           <!--Set of wrap objects fixed to this body that GeometryPaths can wrap over.This property used to be a member of Body but was moved up with the introduction of Frames.-->
@@ -297,11 +297,11 @@
           <!--The mass of the body (kg)-->
 					<mass>0.5464</mass>
           <!--The location (Vec3) of the mass center in the body frame.-->
-					<mass_center>0.0154894 -0.104396 0.0138558</mass_center>
+					<mass_center>-0.0154894 -0.104396 0.0138558</mass_center>
           <!--The elements of the inertia tensor (Vec6) as [Ixx Iyy Izz Ixy Ixz Iyz] measured about the mass_center and not the body origin.-->
 					<inertia>0.0030585 0.00045324999999999999 0.0030585 0 0 0</inertia>
         </Body>
-        <Body name="hand_r">
+        <Body name="hand_l">
           <!--The geometry used to display the axes of this Frame.-->
 					<FrameGeometry name="frame_geometry">
             <!--Path to a Component that satisfies the Socket 'frame' of type Frame.-->
@@ -779,7 +779,7 @@
           <!--The mass of the body (kg)-->
 					<mass>0.525</mass>
           <!--The location (Vec3) of the mass center in the body frame.-->
-					<mass_center>0.00059999999999999995 -0.090499999999999997 -0.036499999999999998</mass_center>
+					<mass_center>-0.0006 -0.090499999999999997 -0.036499999999999998</mass_center>
           <!--The elements of the inertia tensor (Vec6) as [Ixx Iyy Izz Ixy Ixz Iyz] measured about the mass_center and not the body origin.-->
 					<inertia>0.00063869999999999997 0.00019039999999999999 0.00063869999999999997 0 0 0</inertia>
         </Body>
@@ -992,20 +992,20 @@
             </TransformAxis>
           </SpatialTransform>
         </CustomJoint>
-        <CustomJoint name="sternoclavicular_r">
+        <CustomJoint name="sternoclavicular_l">
           <!--Path to a Component that satisfies the Socket 'parent_frame' of type PhysicalFrame (description: The parent frame for the joint.).-->
 					<socket_parent_frame>thorax_offset</socket_parent_frame>
           <!--Path to a Component that satisfies the Socket 'child_frame' of type PhysicalFrame (description: The child frame for the joint.).-->
-					<socket_child_frame>clavicle_r_offset</socket_child_frame>
+					<socket_child_frame>clavicle_l_offset</socket_child_frame>
           <!--List containing the generalized coordinates (q's) that parameterize this joint.-->
 					<coordinates>
-            <Coordinate name="clav_r_prot">
+            <Coordinate name="clav_l_prot">
               <!--The value of this coordinate before any value has been set. Rotational coordinate value is in radians and Translational in meters.-->
 							<default_value>0</default_value>
               <!--The speed value of this coordinate before any value has been set. Rotational coordinate value is in rad/s and Translational in m/s.-->
 							<default_speed_value>0</default_speed_value>
               <!--The minimum and maximum values that the coordinate can range between. Rotational coordinate range in radians and Translational in meters.-->
-							<range>-0.78539816339000001 0.78539816339000001</range>
+							<range>-0.78539816339 0.78539816339</range>
               <!--Flag indicating whether or not the values of the coordinates should be limited to the range, above.-->
 							<clamped>true</clamped>
               <!--Flag indicating whether or not the values of the coordinates should be constrained to the current (e.g. default) value, above.-->
@@ -1015,13 +1015,13 @@
               <!--Flag indicating whether or not the values of the coordinates should be prescribed according to the function above. It is ignored if the no prescribed function is specified.-->
 							<prescribed>false</prescribed>
             </Coordinate>
-            <Coordinate name="clav_r_elev">
+            <Coordinate name="clav_l_elev">
               <!--The value of this coordinate before any value has been set. Rotational coordinate value is in radians and Translational in meters.-->
 							<default_value>0</default_value>
               <!--The speed value of this coordinate before any value has been set. Rotational coordinate value is in rad/s and Translational in m/s.-->
 							<default_speed_value>0</default_speed_value>
               <!--The minimum and maximum values that the coordinate can range between. Rotational coordinate range in radians and Translational in meters.-->
-							<range>-0.78539816339000001 0.78539816339000001</range>
+							<range>-0.78539816339 0.78539816339</range>
               <!--Flag indicating whether or not the values of the coordinates should be limited to the range, above.-->
 							<clamped>true</clamped>
               <!--Flag indicating whether or not the values of the coordinates should be constrained to the current (e.g. default) value, above.-->
@@ -1045,11 +1045,11 @@
               <!--Path to a Component that satisfies the Socket 'parent' of type C (description: The parent frame to this frame.).-->
 							<socket_parent>/bodyset/thorax</socket_parent>
               <!--Translational offset (in meters) of this frame's origin from the parent frame's origin, expressed in the parent frame.-->
-							<translation>0.0063249999999999999 0.0069300000000000004 0.025465000000000002</translation>
+							<translation>0.006325 0.00693 -0.025465</translation>
               <!--Orientation offset (in radians) of this frame in its parent frame, expressed as a frame-fixed x-y-z rotation sequence.-->
-							<orientation>0 0 0</orientation>
+							<orientation>3.14159 0 3.14159</orientation>
             </PhysicalOffsetFrame>
-            <PhysicalOffsetFrame name="clavicle_r_offset">
+            <PhysicalOffsetFrame name="clavicle_l_offset">
               <!--The geometry used to display the axes of this Frame.-->
 							<FrameGeometry name="frame_geometry">
                 <!--Path to a Component that satisfies the Socket 'frame' of type Frame.-->
@@ -1058,7 +1058,7 @@
 								<scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
               </FrameGeometry>
               <!--Path to a Component that satisfies the Socket 'parent' of type C (description: The parent frame to this frame.).-->
-							<socket_parent>/bodyset/clavicle_r</socket_parent>
+							<socket_parent>/bodyset/clavicle_l</socket_parent>
               <!--Translational offset (in meters) of this frame's origin from the parent frame's origin, expressed in the parent frame.-->
 							<translation>0 0 0</translation>
               <!--Orientation offset (in radians) of this frame in its parent frame, expressed as a frame-fixed x-y-z rotation sequence.-->
@@ -1070,7 +1070,7 @@
             <!--3 Axes for rotations are listed first.-->
 						<TransformAxis name="rotation1">
               <!--Names of the coordinates that serve as the independent variables         of the transform function.-->
-							<coordinates>clav_r_prot</coordinates>
+							<coordinates>clav_l_prot</coordinates>
               <!--Rotation or translation axis for the transform.-->
 							<axis>0.015299999999999999 0.98929869999999998 -0.14509996</axis>
               <!--Transform function of the generalized coordinates used to        represent the amount of displacement along a specified axis.-->
@@ -1080,7 +1080,7 @@
             </TransformAxis>
             <TransformAxis name="rotation2">
               <!--Names of the coordinates that serve as the independent variables         of the transform function.-->
-							<coordinates>clav_r_elev</coordinates>
+							<coordinates>clav_l_elev</coordinates>
               <!--Rotation or translation axis for the transform.-->
 							<axis>-0.99447253999999996 0 -0.10499695000000001</axis>
               <!--Transform function of the generalized coordinates used to        represent the amount of displacement along a specified axis.-->
@@ -1131,14 +1131,14 @@
             </TransformAxis>
           </SpatialTransform>
         </CustomJoint>
-        <ScapulothoracicJoint name="scapulothoracic_r">
+        <ScapulothoracicJoint name="scapulothoracic_l">
           <!--Path to a Component that satisfies the Socket 'parent_frame' of type PhysicalFrame (description: The parent frame for the joint.).-->
 					<socket_parent_frame>thorax_offset</socket_parent_frame>
           <!--Path to a Component that satisfies the Socket 'child_frame' of type PhysicalFrame (description: The child frame for the joint.).-->
-					<socket_child_frame>scapula_offset</socket_child_frame>
+					<socket_child_frame>scapula_l_offset</socket_child_frame>
           <!--List containing the generalized coordinates (q's) that parameterize this joint.-->
 					<coordinates>
-            <Coordinate name="scapula_r_abduction">
+            <Coordinate name="scapula_l_abduction">
               <!--The value of this coordinate before any value has been set. Rotational coordinate value is in radians and Translational in meters.-->
 							<default_value>0</default_value>
               <!--The speed value of this coordinate before any value has been set. Rotational coordinate value is in rad/s and Translational in m/s.-->
@@ -1154,7 +1154,7 @@
               <!--Flag indicating whether or not the values of the coordinates should be prescribed according to the function above. It is ignored if the no prescribed function is specified.-->
 							<prescribed>false</prescribed>
             </Coordinate>
-            <Coordinate name="scapula_r_elevation">
+            <Coordinate name="scapula_l_elevation">
               <!--The value of this coordinate before any value has been set. Rotational coordinate value is in radians and Translational in meters.-->
 							<default_value>0</default_value>
               <!--The speed value of this coordinate before any value has been set. Rotational coordinate value is in rad/s and Translational in m/s.-->
@@ -1170,7 +1170,7 @@
               <!--Flag indicating whether or not the values of the coordinates should be prescribed according to the function above. It is ignored if the no prescribed function is specified.-->
 							<prescribed>false</prescribed>
             </Coordinate>
-            <Coordinate name="scapula_r_upward_rot">
+            <Coordinate name="scapula_l_upward_lot">
               <!--The value of this coordinate before any value has been set. Rotational coordinate value is in radians and Translational in meters.-->
 							<default_value>0</default_value>
               <!--The speed value of this coordinate before any value has been set. Rotational coordinate value is in rad/s and Translational in m/s.-->
@@ -1186,7 +1186,7 @@
               <!--Flag indicating whether or not the values of the coordinates should be prescribed according to the function above. It is ignored if the no prescribed function is specified.-->
 							<prescribed>false</prescribed>
             </Coordinate>
-            <Coordinate name="scapula_r_winging">
+            <Coordinate name="scapula_l_winging">
               <!--The value of this coordinate before any value has been set. Rotational coordinate value is in radians and Translational in meters.-->
 							<default_value>0</default_value>
               <!--The speed value of this coordinate before any value has been set. Rotational coordinate value is in rad/s and Translational in m/s.-->
@@ -1216,11 +1216,11 @@
               <!--Path to a Component that satisfies the Socket 'parent' of type C (description: The parent frame to this frame.).-->
 							<socket_parent>/bodyset/thorax</socket_parent>
               <!--Translational offset (in meters) of this frame's origin from the parent frame's origin, expressed in the parent frame.-->
-							<translation>-0.02 -0.017299999999999999 0.070000000000000007</translation>
+							<translation>-0.02 -0.0173 -0.07</translation>
               <!--Orientation offset (in radians) of this frame in its parent frame, expressed as a frame-fixed x-y-z rotation sequence.-->
-							<orientation>0 -0.87 0</orientation>
+							<orientation>3.14159 0.87 3.14159</orientation>
             </PhysicalOffsetFrame>
-            <PhysicalOffsetFrame name="scapula_offset">
+            <PhysicalOffsetFrame name="scapula_l_offset">
               <!--The geometry used to display the axes of this Frame.-->
 							<FrameGeometry name="frame_geometry">
                 <!--Path to a Component that satisfies the Socket 'frame' of type Frame.-->
@@ -1229,7 +1229,7 @@
 								<scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
               </FrameGeometry>
               <!--Path to a Component that satisfies the Socket 'parent' of type C (description: The parent frame to this frame.).-->
-							<socket_parent>/bodyset/scapula_r</socket_parent>
+							<socket_parent>/bodyset/scapula_l</socket_parent>
               <!--Translational offset (in meters) of this frame's origin from the parent frame's origin, expressed in the parent frame.-->
 							<translation>-0.059819999999999998 -0.039039999999999998 -0.056000000000000001</translation>
               <!--Orientation offset (in radians) of this frame in its parent frame, expressed as a frame-fixed x-y-z rotation sequence.-->
@@ -1243,14 +1243,14 @@
           <!--Winging axis orientation (in radians) in the scapula plane.-->
 					<scapula_winging_axis_direction>0</scapula_winging_axis_direction>
         </ScapulothoracicJoint>
-        <CustomJoint name="glenohumeral_r">
+        <CustomJoint name="glenohumeral_l">
           <!--Path to a Component that satisfies the Socket 'parent_frame' of type PhysicalFrame (description: The parent frame for the joint.).-->
-					<socket_parent_frame>scapula_r_offset</socket_parent_frame>
+					<socket_parent_frame>scapula_l_offset</socket_parent_frame>
           <!--Path to a Component that satisfies the Socket 'child_frame' of type PhysicalFrame (description: The child frame for the joint.).-->
-					<socket_child_frame>humerus_r_offset</socket_child_frame>
+					<socket_child_frame>humerus_l_offset</socket_child_frame>
           <!--List containing the generalized coordinates (q's) that parameterize this joint.-->
 					<coordinates>
-            <Coordinate name="shoulder_r_elv">
+            <Coordinate name="shoulder_l_elv">
               <!--The value of this coordinate before any value has been set. Rotational coordinate value is in radians and Translational in meters.-->
 							<default_value>0.17453292519</default_value>
               <!--The speed value of this coordinate before any value has been set. Rotational coordinate value is in rad/s and Translational in m/s.-->
@@ -1266,7 +1266,7 @@
               <!--Flag indicating whether or not the values of the coordinates should be prescribed according to the function above. It is ignored if the no prescribed function is specified.-->
 							<prescribed>false</prescribed>
             </Coordinate>
-            <Coordinate name="plane_of_elev_r">
+            <Coordinate name="plane_of_elev_l">
               <!--The value of this coordinate before any value has been set. Rotational coordinate value is in radians and Translational in meters.-->
 							<default_value>0</default_value>
               <!--The speed value of this coordinate before any value has been set. Rotational coordinate value is in rad/s and Translational in m/s.-->
@@ -1282,7 +1282,7 @@
               <!--Flag indicating whether or not the values of the coordinates should be prescribed according to the function above. It is ignored if the no prescribed function is specified.-->
 							<prescribed>false</prescribed>
             </Coordinate>
-            <Coordinate name="axial_rot_r">
+            <Coordinate name="axial_lot_l">
               <!--The value of this coordinate before any value has been set. Rotational coordinate value is in radians and Translational in meters.-->
 							<default_value>0</default_value>
               <!--The speed value of this coordinate before any value has been set. Rotational coordinate value is in rad/s and Translational in m/s.-->
@@ -1301,7 +1301,7 @@
           </coordinates>
           <!--Physical offset frames owned by the Joint that are typically used to satisfy the owning Joint's parent and child frame connections (sockets). PhysicalOffsetFrames are often used to describe the fixed transformation from a Body's origin to another location of interest on the Body (e.g., the joint center). When the joint is deleted, so are the PhysicalOffsetFrame components in this list.-->
 					<frames>
-            <PhysicalOffsetFrame name="scapula_r_offset">
+            <PhysicalOffsetFrame name="scapula_l_offset">
               <!--The geometry used to display the axes of this Frame.-->
 							<FrameGeometry name="frame_geometry">
                 <!--Path to a Component that satisfies the Socket 'frame' of type Frame.-->
@@ -1310,13 +1310,13 @@
 								<scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
               </FrameGeometry>
               <!--Path to a Component that satisfies the Socket 'parent' of type C (description: The parent frame to this frame.).-->
-							<socket_parent>/bodyset/scapula_r</socket_parent>
+							<socket_parent>/bodyset/scapula_l</socket_parent>
               <!--Translational offset (in meters) of this frame's origin from the parent frame's origin, expressed in the parent frame.-->
 							<translation>-0.0095499999999999995 -0.034000000000000002 0.0089999999999999993</translation>
               <!--Orientation offset (in radians) of this frame in its parent frame, expressed as a frame-fixed x-y-z rotation sequence.-->
 							<orientation>0 0 0</orientation>
             </PhysicalOffsetFrame>
-            <PhysicalOffsetFrame name="humerus_r_offset">
+            <PhysicalOffsetFrame name="humerus_l_offset">
               <!--The geometry used to display the axes of this Frame.-->
 							<FrameGeometry name="frame_geometry">
                 <!--Path to a Component that satisfies the Socket 'frame' of type Frame.-->
@@ -1325,7 +1325,7 @@
 								<scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
               </FrameGeometry>
               <!--Path to a Component that satisfies the Socket 'parent' of type C (description: The parent frame to this frame.).-->
-							<socket_parent>/bodyset/humerus_r</socket_parent>
+							<socket_parent>/bodyset/humerus_l</socket_parent>
               <!--Translational offset (in meters) of this frame's origin from the parent frame's origin, expressed in the parent frame.-->
 							<translation>0 0 0</translation>
               <!--Orientation offset (in radians) of this frame in its parent frame, expressed as a frame-fixed x-y-z rotation sequence.-->
@@ -1337,7 +1337,7 @@
             <!--3 Axes for rotations are listed first.-->
 						<TransformAxis name="rotation1">
               <!--Names of the coordinates that serve as the independent variables         of the transform function.-->
-							<coordinates>shoulder_r_elv</coordinates>
+							<coordinates>shoulder_l_elv</coordinates>
               <!--Rotation or translation axis for the transform.-->
 							<axis>-0.99299999999999999 -0.079299999999999995 0.087900000000000006</axis>
               <!--Transform function of the generalized coordinates used to        represent the amount of displacement along a specified axis.-->
@@ -1347,7 +1347,7 @@
             </TransformAxis>
             <TransformAxis name="rotation2">
               <!--Names of the coordinates that serve as the independent variables         of the transform function.-->
-							<coordinates>plane_of_elev_r</coordinates>
+							<coordinates>plane_of_elev_l</coordinates>
               <!--Rotation or translation axis for the transform.-->
 							<axis>0.082799999999999999 0.0654 0.99439999999999995</axis>
               <!--Transform function of the generalized coordinates used to        represent the amount of displacement along a specified axis.-->
@@ -1357,7 +1357,7 @@
             </TransformAxis>
             <TransformAxis name="rotation3">
               <!--Names of the coordinates that serve as the independent variables         of the transform function.-->
-							<coordinates>axial_rot_r</coordinates>
+							<coordinates>axial_lot_l</coordinates>
               <!--Rotation or translation axis for the transform.-->
 							<axis>-0.084599999999999995 0.99470000000000003 -0.058400000000000001</axis>
               <!--Transform function of the generalized coordinates used to        represent the amount of displacement along a specified axis.-->
@@ -1398,20 +1398,20 @@
             </TransformAxis>
           </SpatialTransform>
         </CustomJoint>
-        <CustomJoint name="elbow_r">
+        <CustomJoint name="elbow_l">
           <!--Path to a Component that satisfies the Socket 'parent_frame' of type PhysicalFrame (description: The parent frame for the joint.).-->
-					<socket_parent_frame>humerus_r_offset</socket_parent_frame>
+					<socket_parent_frame>humerus_l_offset</socket_parent_frame>
           <!--Path to a Component that satisfies the Socket 'child_frame' of type PhysicalFrame (description: The child frame for the joint.).-->
-					<socket_child_frame>ulna_r_offset</socket_child_frame>
+					<socket_child_frame>ulna_l_offset</socket_child_frame>
           <!--List containing the generalized coordinates (q's) that parameterize this joint.-->
 					<coordinates>
-            <Coordinate name="elbow_r_flexion">
+            <Coordinate name="elbow_l_flexion">
               <!--The value of this coordinate before any value has been set. Rotational coordinate value is in radians and Translational in meters.-->
 							<default_value>0</default_value>
               <!--The speed value of this coordinate before any value has been set. Rotational coordinate value is in rad/s and Translational in m/s.-->
 							<default_speed_value>0</default_speed_value>
               <!--The minimum and maximum values that the coordinate can range between. Rotational coordinate range in radians and Translational in meters.-->
-							<range>0 3.1415926500000002</range>
+							<range>-3.14159265 -0.0</range>
               <!--Flag indicating whether or not the values of the coordinates should be limited to the range, above.-->
 							<clamped>false</clamped>
               <!--Flag indicating whether or not the values of the coordinates should be constrained to the current (e.g. default) value, above.-->
@@ -1424,7 +1424,7 @@
           </coordinates>
           <!--Physical offset frames owned by the Joint that are typically used to satisfy the owning Joint's parent and child frame connections (sockets). PhysicalOffsetFrames are often used to describe the fixed transformation from a Body's origin to another location of interest on the Body (e.g., the joint center). When the joint is deleted, so are the PhysicalOffsetFrame components in this list.-->
 					<frames>
-            <PhysicalOffsetFrame name="humerus_r_offset">
+            <PhysicalOffsetFrame name="humerus_l_offset">
               <!--The geometry used to display the axes of this Frame.-->
 							<FrameGeometry name="frame_geometry">
                 <!--Path to a Component that satisfies the Socket 'frame' of type Frame.-->
@@ -1433,13 +1433,13 @@
 								<scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
               </FrameGeometry>
               <!--Path to a Component that satisfies the Socket 'parent' of type C (description: The parent frame to this frame.).-->
-							<socket_parent>/bodyset/humerus_r</socket_parent>
+							<socket_parent>/bodyset/humerus_l</socket_parent>
               <!--Translational offset (in meters) of this frame's origin from the parent frame's origin, expressed in the parent frame.-->
-							<translation>0.0061000000000000004 -0.29039999999999999 -0.0123</translation>
+							<translation>-0.0061 -0.2904 -0.0123</translation>
               <!--Orientation offset (in radians) of this frame in its parent frame, expressed as a frame-fixed x-y-z rotation sequence.-->
 							<orientation>0 0 0</orientation>
             </PhysicalOffsetFrame>
-            <PhysicalOffsetFrame name="ulna_r_offset">
+            <PhysicalOffsetFrame name="ulna_l_offset">
               <!--The geometry used to display the axes of this Frame.-->
 							<FrameGeometry name="frame_geometry">
                 <!--Path to a Component that satisfies the Socket 'frame' of type Frame.-->
@@ -1448,7 +1448,7 @@
 								<scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
               </FrameGeometry>
               <!--Path to a Component that satisfies the Socket 'parent' of type C (description: The parent frame to this frame.).-->
-							<socket_parent>/bodyset/ulna_r</socket_parent>
+							<socket_parent>/bodyset/ulna_l</socket_parent>
               <!--Translational offset (in meters) of this frame's origin from the parent frame's origin, expressed in the parent frame.-->
 							<translation>0 0 0</translation>
               <!--Orientation offset (in radians) of this frame in its parent frame, expressed as a frame-fixed x-y-z rotation sequence.-->
@@ -1480,7 +1480,7 @@
             </TransformAxis>
             <TransformAxis name="rotation3">
               <!--Names of the coordinates that serve as the independent variables         of the transform function.-->
-							<coordinates>elbow_r_flexion</coordinates>
+							<coordinates>elbow_l_flexion</coordinates>
               <!--Rotation or translation axis for the transform.-->
 							<axis>0.049400010000000001 0.036600010000000002 0.99810825000000003</axis>
               <!--Transform function of the generalized coordinates used to        represent the amount of displacement along a specified axis.-->
@@ -1521,16 +1521,16 @@
             </TransformAxis>
           </SpatialTransform>
         </CustomJoint>
-        <CustomJoint name="radioulnar_r">
+        <CustomJoint name="radioulnar_l">
           <!--Path to a Component that satisfies the Socket 'parent_frame' of type PhysicalFrame (description: The parent frame for the joint.).-->
-					<socket_parent_frame>ulna_r_offset</socket_parent_frame>
+					<socket_parent_frame>ulna_l_offset</socket_parent_frame>
           <!--Path to a Component that satisfies the Socket 'child_frame' of type PhysicalFrame (description: The child frame for the joint.).-->
-					<socket_child_frame>radius_r_offset</socket_child_frame>
+					<socket_child_frame>radius_l_offset</socket_child_frame>
           <!--List containing the generalized coordinates (q's) that parameterize this joint.-->
 					<coordinates>
-            <Coordinate name="pro_sup_r">
+            <Coordinate name="pro_sup_l">
               <!--The value of this coordinate before any value has been set. Rotational coordinate value is in radians and Translational in meters.-->
-							<default_value>-1.57079633</default_value>
+							<default_value>1.57079633</default_value>
               <!--The speed value of this coordinate before any value has been set. Rotational coordinate value is in rad/s and Translational in m/s.-->
 							<default_speed_value>0</default_speed_value>
               <!--The minimum and maximum values that the coordinate can range between. Rotational coordinate range in radians and Translational in meters.-->
@@ -1547,7 +1547,7 @@
           </coordinates>
           <!--Physical offset frames owned by the Joint that are typically used to satisfy the owning Joint's parent and child frame connections (sockets). PhysicalOffsetFrames are often used to describe the fixed transformation from a Body's origin to another location of interest on the Body (e.g., the joint center). When the joint is deleted, so are the PhysicalOffsetFrame components in this list.-->
 					<frames>
-            <PhysicalOffsetFrame name="ulna_r_offset">
+            <PhysicalOffsetFrame name="ulna_l_offset">
               <!--The geometry used to display the axes of this Frame.-->
 							<FrameGeometry name="frame_geometry">
                 <!--Path to a Component that satisfies the Socket 'frame' of type Frame.-->
@@ -1556,13 +1556,13 @@
 								<scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
               </FrameGeometry>
               <!--Path to a Component that satisfies the Socket 'parent' of type C (description: The parent frame to this frame.).-->
-							<socket_parent>/bodyset/ulna_r</socket_parent>
+							<socket_parent>/bodyset/ulna_l</socket_parent>
               <!--Translational offset (in meters) of this frame's origin from the parent frame's origin, expressed in the parent frame.-->
 							<translation>0.00040000000000000002 -0.011502999999999999 0.019998999999999999</translation>
               <!--Orientation offset (in radians) of this frame in its parent frame, expressed as a frame-fixed x-y-z rotation sequence.-->
 							<orientation>0 0 0</orientation>
             </PhysicalOffsetFrame>
-            <PhysicalOffsetFrame name="radius_r_offset">
+            <PhysicalOffsetFrame name="radius_l_offset">
               <!--The geometry used to display the axes of this Frame.-->
 							<FrameGeometry name="frame_geometry">
                 <!--Path to a Component that satisfies the Socket 'frame' of type Frame.-->
@@ -1571,7 +1571,7 @@
 								<scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
               </FrameGeometry>
               <!--Path to a Component that satisfies the Socket 'parent' of type C (description: The parent frame to this frame.).-->
-							<socket_parent>/bodyset/radius_r</socket_parent>
+							<socket_parent>/bodyset/radius_l</socket_parent>
               <!--Translational offset (in meters) of this frame's origin from the parent frame's origin, expressed in the parent frame.-->
 							<translation>0 0 0</translation>
               <!--Orientation offset (in radians) of this frame in its parent frame, expressed as a frame-fixed x-y-z rotation sequence.-->
@@ -1593,7 +1593,7 @@
             </TransformAxis>
             <TransformAxis name="rotation2">
               <!--Names of the coordinates that serve as the independent variables         of the transform function.-->
-							<coordinates>pro_sup_r</coordinates>
+							<coordinates>pro_sup_l</coordinates>
               <!--Rotation or translation axis for the transform.-->
 							<axis>-0.017160990000000001 0.99266564000000002 -0.11966796</axis>
               <!--Transform function of the generalized coordinates used to        represent the amount of displacement along a specified axis.-->
@@ -1644,14 +1644,14 @@
             </TransformAxis>
           </SpatialTransform>
         </CustomJoint>
-      <WeldJoint name="rc_r">
+      <WeldJoint name="rc_l">
           <!--Path to a Component that satisfies the Socket 'parent_frame' of type PhysicalFrame (description: The parent frame for the joint.).-->
-					<socket_parent_frame>radius_r_offset</socket_parent_frame>
+					<socket_parent_frame>radius_l_offset</socket_parent_frame>
           <!--Path to a Component that satisfies the Socket 'child_frame' of type PhysicalFrame (description: The child frame for the joint.).-->
-					<socket_child_frame>hand_r_offset</socket_child_frame>
+					<socket_child_frame>hand_l_offset</socket_child_frame>
           <!--Physical offset frames owned by the Joint that are typically used to satisfy the owning Joint's parent and child frame connections (sockets). PhysicalOffsetFrames are often used to describe the fixed transformation from a Body's origin to another location of interest on the Body (e.g., the joint center). When the joint is deleted, so are the PhysicalOffsetFrame components in this list.-->
 					<frames>
-            <PhysicalOffsetFrame name="radius_r_offset">
+            <PhysicalOffsetFrame name="radius_l_offset">
               <!--The geometry used to display the axes of this Frame.-->
 							<FrameGeometry name="frame_geometry">
                 <!--Path to a Component that satisfies the Socket 'frame' of type Frame.-->
@@ -1660,13 +1660,13 @@
 								<scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
               </FrameGeometry>
               <!--Path to a Component that satisfies the Socket 'parent' of type C (description: The parent frame to this frame.).-->
-							<socket_parent>/bodyset/radius_r</socket_parent>
+							<socket_parent>/bodyset/radius_l</socket_parent>
               <!--Translational offset (in meters) of this frame's origin from the parent frame's origin, expressed in the parent frame.-->
 							<translation>0.017999999999999999 -0.24199999999999999 0.025000000000000001</translation>
               <!--Orientation offset (in radians) of this frame in its parent frame, expressed as a frame-fixed x-y-z rotation sequence.-->
 							<orientation>0 0 0</orientation>
             </PhysicalOffsetFrame>
-            <PhysicalOffsetFrame name="hand_r_offset">
+            <PhysicalOffsetFrame name="hand_l_offset">
               <!--The geometry used to display the axes of this Frame.-->
 							<FrameGeometry name="frame_geometry">
                 <!--Path to a Component that satisfies the Socket 'frame' of type Frame.-->
@@ -1675,7 +1675,7 @@
 								<scale_factors>0.20000000000000001 0.20000000000000001 0.20000000000000001</scale_factors>
               </FrameGeometry>
               <!--Path to a Component that satisfies the Socket 'parent' of type C (description: The parent frame to this frame.).-->
-							<socket_parent>/bodyset/hand_r</socket_parent>
+							<socket_parent>/bodyset/hand_l</socket_parent>
               <!--Translational offset (in meters) of this frame's origin from the parent frame's origin, expressed in the parent frame.-->
 							<translation>0 0 0</translation>
               <!--Orientation offset (in radians) of this frame in its parent frame, expressed as a frame-fixed x-y-z rotation sequence.-->
@@ -1692,123 +1692,17 @@
     </ControllerSet>
     <!--Constraints in the model.-->
 		<ConstraintSet name="constraintset">
-      <objects>
-        <PointConstraint name="AC">
-          <!--Flag indicating whether the constraint is enforced or not.Enforced means that the constraint is active in subsequent dynamics realizations. NOTE: Prior to OpenSim 4.0, this behavior was controlled by the 'isDisabled' property, where 'true' meant the constraint was not being enforced. Thus, if 'isDisabled' is'true', then 'isEnforced' is false.-->
-					<isEnforced>true</isEnforced>
-          <!--Path to a Component that satisfies the Socket 'body_1' of type PhysicalFrame (description: A frame fixed to the first body participating in the constraint.).-->
-					<socket_body_1>/bodyset/clavicle_r</socket_body_1>
-          <!--Path to a Component that satisfies the Socket 'body_2' of type PhysicalFrame (description: A frame fixed to the second body participating in the constraint.).-->
-					<socket_body_2>/bodyset/scapula_r</socket_body_2>
-          <!--Location of the point in first body specified in body_1 reference frame.-->
-					<location_body_1>-0.029239999999999999 0.020240000000000001 0.12005</location_body_1>
-          <!--Location of the point in second body specified in body_2 reference frame.-->
-					<location_body_2>-0.01357 0.00011 -0.01523</location_body_2>
-        </PointConstraint>
-      </objects>
+      <objects/>
       <groups/>
     </ConstraintSet>
     <!--Forces in the model (includes Actuators).-->
 		<ForceSet name="forceset">
-      <objects>
-        <CoordinateLimitForce name="ClavicleElevationLimits">
-          <!--Flag indicating whether the force is applied or not. If true the forceis applied to the MultibodySystem otherwise the force is not applied.NOTE: Prior to OpenSim 4.0, this behavior was controlled by the 'isDisabled' property, where 'true' meant that force was not being applied. Thus, if 'isDisabled' is true, then 'appliesForce` is false.-->
-					<appliesForce>true</appliesForce>
-          <!--Coordinate (name) to be limited.-->
-					<coordinate>clav_r_elev</coordinate>
-          <!--Stiffness of the passive limit force when coordinate exceeds upper limit. Note, rotational stiffness expected in N*m/degree.-->
-					<upper_stiffness>20</upper_stiffness>
-          <!--The upper limit of the coordinate range of motion (rotations in degrees).-->
-					<upper_limit>25</upper_limit>
-          <!--Stiffness of the passive limit force when coordinate exceeds lower limit. Note, rotational stiffness expected in N*m/degree.-->
-					<lower_stiffness>20</lower_stiffness>
-          <!--The lower limit of the coordinate range of motion (rotations in degrees).-->
-					<lower_limit>-20</lower_limit>
-          <!--Damping factor on the coordinate's speed applied only when limit is exceeded. For translational has units N/(m/s) and rotational has Nm/(degree/s)-->
-					<damping>1</damping>
-          <!--Transition region width in the units of the coordinate (rotations in degrees). Dictates the transition from zero to constant stiffness as coordinate exceeds its limit.-->
-					<transition>10</transition>
-        </CoordinateLimitForce>
-        <CoordinateLimitForce name="ClavicleProtractionLimits">
-          <!--Flag indicating whether the force is applied or not. If true the forceis applied to the MultibodySystem otherwise the force is not applied.NOTE: Prior to OpenSim 4.0, this behavior was controlled by the 'isDisabled' property, where 'true' meant that force was not being applied. Thus, if 'isDisabled' is true, then 'appliesForce` is false.-->
-					<appliesForce>true</appliesForce>
-          <!--Coordinate (name) to be limited.-->
-					<coordinate>clav_r_prot</coordinate>
-          <!--Stiffness of the passive limit force when coordinate exceeds upper limit. Note, rotational stiffness expected in N*m/degree.-->
-					<upper_stiffness>20</upper_stiffness>
-          <!--The upper limit of the coordinate range of motion (rotations in degrees).-->
-					<upper_limit>25</upper_limit>
-          <!--Stiffness of the passive limit force when coordinate exceeds lower limit. Note, rotational stiffness expected in N*m/degree.-->
-					<lower_stiffness>20</lower_stiffness>
-          <!--The lower limit of the coordinate range of motion (rotations in degrees).-->
-					<lower_limit>-10</lower_limit>
-          <!--Damping factor on the coordinate's speed applied only when limit is exceeded. For translational has units N/(m/s) and rotational has Nm/(degree/s)-->
-					<damping>1</damping>
-          <!--Transition region width in the units of the coordinate (rotations in degrees). Dictates the transition from zero to constant stiffness as coordinate exceeds its limit.-->
-					<transition>10</transition>
-        </CoordinateLimitForce>
-        <CoordinateLimitForce name="ScapulaRotationLimits">
-          <!--Flag indicating whether the force is applied or not. If true the forceis applied to the MultibodySystem otherwise the force is not applied.NOTE: Prior to OpenSim 4.0, this behavior was controlled by the 'isDisabled' property, where 'true' meant that force was not being applied. Thus, if 'isDisabled' is true, then 'appliesForce` is false.-->
-					<appliesForce>true</appliesForce>
-          <!--Coordinate (name) to be limited.-->
-					<coordinate>scapula_r_upward_rot</coordinate>
-          <!--Stiffness of the passive limit force when coordinate exceeds upper limit. Note, rotational stiffness expected in N*m/degree.-->
-					<upper_stiffness>20</upper_stiffness>
-          <!--The upper limit of the coordinate range of motion (rotations in degrees).-->
-					<upper_limit>50</upper_limit>
-          <!--Stiffness of the passive limit force when coordinate exceeds lower limit. Note, rotational stiffness expected in N*m/degree.-->
-					<lower_stiffness>20</lower_stiffness>
-          <!--The lower limit of the coordinate range of motion (rotations in degrees).-->
-					<lower_limit>-20</lower_limit>
-          <!--Damping factor on the coordinate's speed applied only when limit is exceeded. For translational has units N/(m/s) and rotational has Nm/(degree/s)-->
-					<damping>1</damping>
-          <!--Transition region width in the units of the coordinate (rotations in degrees). Dictates the transition from zero to constant stiffness as coordinate exceeds its limit.-->
-					<transition>10</transition>
-        </CoordinateLimitForce>
-        <CoordinateLimitForce name="ShoulderRotationLimits">
-          <!--Flag indicating whether the force is applied or not. If true the forceis applied to the MultibodySystem otherwise the force is not applied.NOTE: Prior to OpenSim 4.0, this behavior was controlled by the 'isDisabled' property, where 'true' meant that force was not being applied. Thus, if 'isDisabled' is true, then 'appliesForce` is false.-->
-					<appliesForce>true</appliesForce>
-          <!--Coordinate (name) to be limited.-->
-					<coordinate>shoulder_r_elv</coordinate>
-          <!--Stiffness of the passive limit force when coordinate exceeds upper limit. Note, rotational stiffness expected in N*m/degree.-->
-					<upper_stiffness>20</upper_stiffness>
-          <!--The upper limit of the coordinate range of motion (rotations in degrees).-->
-					<upper_limit>180</upper_limit>
-          <!--Stiffness of the passive limit force when coordinate exceeds lower limit. Note, rotational stiffness expected in N*m/degree.-->
-					<lower_stiffness>20</lower_stiffness>
-          <!--The lower limit of the coordinate range of motion (rotations in degrees).-->
-					<lower_limit>-85</lower_limit>
-          <!--Damping factor on the coordinate's speed applied only when limit is exceeded. For translational has units N/(m/s) and rotational has Nm/(degree/s)-->
-					<damping>1</damping>
-          <!--Transition region width in the units of the coordinate (rotations in degrees). Dictates the transition from zero to constant stiffness as coordinate exceeds its limit.-->
-					<transition>10</transition>
-        </CoordinateLimitForce>
-        <CoordinateLimitForce name="ElbowFlexLimit">
-          <!--Flag indicating whether the force is applied or not. If true the forceis applied to the MultibodySystem otherwise the force is not applied.NOTE: Prior to OpenSim 4.0, this behavior was controlled by the 'isDisabled' property, where 'true' meant that force was not being applied. Thus, if 'isDisabled' is true, then 'appliesForce` is false.-->
-					<appliesForce>true</appliesForce>
-          <!--Coordinate (name) to be limited.-->
-					<coordinate>elbow_r_flexion</coordinate>
-          <!--Stiffness of the passive limit force when coordinate exceeds upper limit. Note, rotational stiffness expected in N*m/degree.-->
-					<upper_stiffness>20</upper_stiffness>
-          <!--The upper limit of the coordinate range of motion (rotations in degrees).-->
-					<upper_limit>140</upper_limit>
-          <!--Stiffness of the passive limit force when coordinate exceeds lower limit. Note, rotational stiffness expected in N*m/degree.-->
-					<lower_stiffness>20</lower_stiffness>
-          <!--The lower limit of the coordinate range of motion (rotations in degrees).-->
-					<lower_limit>0</lower_limit>
-          <!--Damping factor on the coordinate's speed applied only when limit is exceeded. For translational has units N/(m/s) and rotational has Nm/(degree/s)-->
-					<damping>1</damping>
-          <!--Transition region width in the units of the coordinate (rotations in degrees). Dictates the transition from zero to constant stiffness as coordinate exceeds its limit.-->
-					<transition>10</transition>
-        </CoordinateLimitForce>
-      </objects>
+      <objects/>
       <groups/>
     </ForceSet>
     <!--Markers in the model.-->
 		<MarkerSet name="markerset">
-      <objects>
-
-      </objects>
+      <objects/>
       <groups/>
     </MarkerSet>
     <!--Geometry to be used in contact forces.-->

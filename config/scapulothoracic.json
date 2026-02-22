@@ -3,6 +3,7 @@
     "files": [
       {
         "dest": "groundspine.obj",
+        "sided": "false",
         "source": "groundspine.vtp"
       },
       {
@@ -23,6 +24,7 @@
       },
       {
         "dest": "thorax.obj",
+        "sided": "false",
         "source": "thorax.vtp"
       },
       {
@@ -37,66 +39,91 @@
     "bodies": [
       {
         "dest": "clavicle_r",
+        "fix_com": "true",
         "source": "clavicle"
       },
       {
         "dest": "scapula_r",
+        "fix_com": "true",
         "source": "scapula"
       },
       {
         "dest": "humerus_r",
+        "fix_com": "true",
         "source": "humerus"
       },
       {
         "dest": "ulna_r",
+        "fix_com": "true",
         "source": "ulna"
       },
       {
         "dest": "radius_r",
+        "fix_com": "true",
         "source": "radius"
       },
       {
         "dest": "hand_r",
+        "fix_com": "true",
         "source": "hand"
       }
     ],
+    "clear_forces": "true",
     "input_dir": "models",
     "joints": [
       {
         "coordinates": [
           {
+            "default_value": "-",
             "dest": "clav_r_prot",
+            "range": "flip_reverse",
             "source": "clav_prot"
           },
           {
+            "default_value": "-",
             "dest": "clav_r_elev",
+            "range": "flip_reverse",
             "source": "clav_elev"
           }
         ],
         "dest": "sternoclavicular_r",
-        "source": "sternoclavicular"
+        "frame_name": "thorax_offset",
+        "orientation": "3.14159 0 3.14159",
+        "source": "sternoclavicular",
+        "translation": "+ + -"
       },
       {
         "coordinates": [
           {
+            "default_value": "-",
             "dest": "scapula_r_abduction",
+            "range": "flip_reverse",
             "source": "scapula_abduction"
           },
           {
+            "default_value": "-",
             "dest": "scapula_r_elevation",
+            "range": "flip_reverse",
             "source": "scapula_elevation"
           },
           {
+            "default_value": "-",
             "dest": "scapula_r_upward_rot",
+            "range": "flip_reverse",
             "source": "scapula_upward_rot"
           },
           {
+            "default_value": "-",
             "dest": "scapula_r_winging",
+            "range": "flip_reverse",
             "source": "scapula_winging"
           }
         ],
         "dest": "scapulothoracic_r",
-        "source": "scapulothoracic"
+        "frame_name": "thorax_offset",
+        "orientation": "3.14159 0.87 3.14159",
+        "source": "scapulothoracic",
+        "translation": "- - -"
       },
       {
         "coordinates": [
@@ -120,15 +147,19 @@
         "coordinates": [
           {
             "dest": "elbow_r_flexion",
+            "range": "flip_reverse",
             "source": "elbow_flexion"
           }
         ],
         "dest": "elbow_r",
-        "source": "elbow"
+        "frame_name": "humerus_offset",
+        "source": "elbow",
+        "translation": "- - -"
       },
       {
         "coordinates": [
           {
+            "default_value": "-",
             "dest": "pro_sup_r",
             "source": "pro_sup"
           }
@@ -143,7 +174,7 @@
       }
     ],
     "model": {
-      "dest": "ScapulothorachicJoint_Shoulder_v40600_right_rename.osim",
+      "dest": "ScapulothorachicJoint_Shoulder_v40600_r.osim",
       "source": "ScapulothorachicJoint_Shoulder_v40600.osim"
     },
     "output_dir": "output/scapulothoracic"

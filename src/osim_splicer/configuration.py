@@ -17,7 +17,8 @@ class RenameJoint(BaseModel):
     dest: str
     coordinates: list[RenameSimple]
     frame_name: str | None = None
-    signs: str | None = None
+    translation: str | None = None
+    orientation: str | None = None
 
 
 class GeometryConfiguration(BaseModel):

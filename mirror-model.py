@@ -1,6 +1,7 @@
 import argparse
 import os
 import pathlib
+from decimal import Decimal
 
 from src.osim_schema import CustomJoint, Groups, Objects
 from src.osim_splicer.configuration import Configuration
@@ -52,10 +53,10 @@ def rename_model(config: Configuration) -> str:
 
 def flip_sides(dest: str) -> str:
     result = dest
-    if "_r" in dest:
-        result = dest.replace("_r", "_l")
-    elif "r_" in dest:
+    if dest.startswith("r_"):
         result = dest.replace("r_", "l_")
+    elif "_r" in dest:
+        result = dest.replace("_r", "_l")
     print(f"[INFO] Flipping {dest} => {result}")
     return result
 
@@ -104,6 +105,9 @@ def mirror_model(config: Configuration) -> str | None:
             print(f"[INFO] Clearing force set for {new_model_name}")
             force_set.objects = Objects()
             force_set.groups = Groups()
+    if constraint_set := osim_model.constraint_set:
+        print(f"[INFO] Clearing constraint set for {new_model_name}")
+        constraint_set.objects = Objects()
     if probe_set := osim_model.probe_set:
         if osim_config.clear_probes:
             print(f"[INFO] Clearing probe set for {new_model_name}")
@@ -149,27 +153,41 @@ def mirror_model(config: Configuration) -> str | None:
     for config_joint in osim_config.joints:
         print(f"[INFO] Checking joint {config_joint.source}")
         found_joint = find_by_name(
-            joint_objects.custom_joint + joint_objects.weld_joint, config_joint.source
+            joint_objects.custom_joint
+            + joint_objects.weld_joint
+            + joint_objects.scapulothoracic_joint,
+            config_joint.source,
         )
         if found_joint:
-            if config_joint.frame_name and config_joint.signs:
-                print(f"    [INFO] Updating joint frame {config_joint.frame_name}")
-                if found_joint_frames := found_joint.frames:
-                    found_frame = find_by_name(
-                        found_joint_frames.physical_offset_frame,
-                        config_joint.frame_name,
-                    )
-                    if found_frame and found_frame.translation:
-                        signs = config_joint.signs
-                        print(
-                            f"    [INFO] Updating {found_frame.name} translation {found_frame.translation}"
+            if config_joint.frame_name:
+                if config_joint.translation or config_joint.orientation:
+                    print(f"    [INFO] Updating joint frame {config_joint.frame_name}")
+                    if found_joint_frames := found_joint.frames:
+                        found_frame = find_by_name(
+                            found_joint_frames.physical_offset_frame,
+                            config_joint.frame_name,
                         )
-                        found_frame.translation = apply_signs(
-                            signs, found_frame.translation
-                        )
-                        print(
-                            f"    [INFO] Updated {found_frame.name} translation with signs: {signs} => {found_frame.translation}"
-                        )
+                        if found_frame:
+                            if config_joint.translation and found_frame.translation:
+                                signs = config_joint.translation
+                                print(
+                                    f"    [INFO] Updating {found_frame.name} translation {found_frame.translation}"
+                                )
+                                found_frame.translation = apply_signs(
+                                    signs, found_frame.translation
+                                )
+                                print(
+                                    f"    [INFO] Updated {found_frame.name} translation with signs: {signs} => {found_frame.translation}"
+                                )
+                            if config_joint.orientation and found_frame.orientation:
+                                orientation = config_joint.orientation
+                                print(
+                                    f"    [INFO] Updating {found_frame.name} orientation {found_frame.orientation}"
+                                )
+                                found_frame.orientation = orientation
+                            print(
+                                f"    [INFO] Updated {found_frame.name} orientation => {found_frame.orientation}"
+                            )
             for coord in config_joint.coordinates:
                 print(f"[INFO] Checking coordinate {coord.source}")
                 if not isinstance(found_joint, CustomJoint):
@@ -178,28 +196,38 @@ def mirror_model(config: Configuration) -> str | None:
                     found_coordinate = find_by_name(
                         found_joint_coordinates.coordinate, coord.source
                     )
-                    if (
-                        found_coordinate
-                        and found_coordinate.default_value
-                        and found_coordinate.range
-                    ):
-                        if coord.default_value == "-":
+                    if found_coordinate:
+                        if (
+                            found_coordinate.default_value is not None
+                            and coord.default_value
+                        ):
                             print(
                                 f"    [INFO] Updating default_value {found_coordinate.name} default_value: {found_coordinate.default_value}"
                             )
-                            found_coordinate.default_value = (
-                                -found_coordinate.default_value
-                            )
+                            if coord.default_value == "-":
+                                found_coordinate.default_value = (
+                                    -found_coordinate.default_value
+                                )
+                            else:
+                                found_coordinate.default_value = Decimal(
+                                    coord.default_value
+                                )
                             print(
                                 f"    [INFO] Updated default_value {found_coordinate.name} default_value: {found_coordinate.default_value}"
                             )
-                        if coord.range == "flip_reverse":
+                        if found_coordinate.range and coord.range:
                             print(
                                 f"    [INFO] Updating coordinate {found_coordinate.name} range: {found_coordinate.range}"
                             )
-                            found_coordinate.range = flip_signs_in_string(
-                                reverse_num_string(found_coordinate.range)
-                            )
+                            if coord.range == "flip_reverse":
+                                found_coordinate.range = flip_signs_in_string(
+                                    reverse_num_string(found_coordinate.range)
+                                )
+                            elif coord.range == "reverse":
+                                found_coordinate.range = reverse_num_string(
+                                    found_coordinate.range
+                                )
+
                             print(
                                 f"    [INFO] Updated coordinate {found_coordinate.name} range: {found_coordinate.range}"
                             )
