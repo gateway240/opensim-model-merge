@@ -1,7 +1,15 @@
 from typing import List, Union
 
-from ..osim_schema import CustomJoint, Mesh, Model, ScapulothoracicJoint, WeldJoint
-from .configuration import GeometryConfiguration, RenameSimple
+from ..osim_schema import (
+    CoordinateLimitForce,
+    CustomJoint,
+    Mesh,
+    Model,
+    PointConstraint,
+    ScapulothoracicJoint,
+    WeldJoint,
+)
+from .configuration import GeometryConfiguration, RenameJoint, RenameSimple
 
 
 def first_or_none(lst: list[RenameSimple], search: str) -> RenameSimple | None:
@@ -25,10 +33,35 @@ def rename_attached_geometry(
         mesh.mesh_file = new_mesh_file_name
 
 
+def rename_constraint(constraint: Union[PointConstraint], rename: RenameSimple) -> None:
+    if rename.source in constraint.socket_body_1:
+        constraint.socket_body_1 = constraint.socket_body_1.replace(
+            rename.source, rename.dest
+        )
+        print(
+            f"    [INFO] Renamed socket_body_1 from {rename.source} => {constraint.socket_body_1}"
+        )
+    if rename.source in constraint.socket_body_2:
+        constraint.socket_body_2 = constraint.socket_body_2.replace(
+            rename.source, rename.dest
+        )
+        print(
+            f"    [INFO] Renamed socket_body_2 from: {rename.source} => {constraint.socket_body_2}"
+        )
+
+
+def rename_force(
+    force: Union[CoordinateLimitForce], coordinates: List[RenameSimple]
+) -> None:
+    match = first_or_none(coordinates, force.coordinate)
+    if match:
+        print(f"  [INFO] Renaming force {force.coordinate} => {match.dest}")
+        force.coordinate = match.dest
+
+
 def rename_body_and_references(
     model: Model,
-    old_body_name: str,
-    new_body_name: str,
+    rename: RenameSimple,
     geo_config: GeometryConfiguration,
 ) -> None:
     """
@@ -45,12 +78,24 @@ def rename_body_and_references(
         return
     if (objects := body_set.objects) is None:
         return
+    constraint_set = model.constraint_set
+    old_body_name = rename.source
+    new_body_name = rename.dest
     suffix = new_body_name[-2:]
     # Iterate all bodies
     for body in objects.body:
         if body.name == old_body_name:
             print(f"[INFO] Renaming body: {old_body_name} => {new_body_name}")
             body.name = new_body_name
+            # Rename constraint sets
+            if (
+                constraint_set
+                and constraint_set.objects
+                and hasattr(constraint_set.objects, "point_constraint")
+            ):
+                constraints = constraint_set.objects.point_constraint
+                for constraint in constraints:
+                    rename_constraint(constraint, rename)
         # STEP 2: Rename PhysicalOffsetFrames inside components
         if body.components and hasattr(body.components, "physical_offset_frame"):
             pofs = body.components.physical_offset_frame
@@ -142,11 +187,9 @@ def rename_body_and_references(
                         )
 
 
-def bulk_rename_joints_and_coordinates(
+def rename_joint_and_coordinates(
     model: Model,
-    old_joint_name: str,
-    new_joint_name: str,
-    coordinates: list[RenameSimple],
+    rename: RenameJoint,
 ) -> None:
     """
     Rename a single joint and coordinate pair.
@@ -161,14 +204,33 @@ def bulk_rename_joints_and_coordinates(
         return
     if (objects := joint_set.objects) is None:
         return
+    force_set = model.force_set
     joint_list: List[Union[CustomJoint, WeldJoint, ScapulothoracicJoint]] = (
         objects.custom_joint + objects.weld_joint + objects.scapulothoracic_joint
     )
 
+    old_joint_name = rename.source
+    new_joint_name = rename.dest
+    coordinates = rename.coordinates
+    # for cj in objects.custom_joint:
+    #     print(f"CJ: {cj.name}")
+    # for wj in objects.weld_joint:
+    #     print(f"WJ: {wj.name}")
+    # for sj in objects.scapulothoracic_joint:
+    #     print(f"SJ: {sj.name}")
     for joint in joint_list:
         if joint.name == old_joint_name:
-            print(f"[INFO] Renaming joint: {old_joint_name} → {new_joint_name}")
+            print(f"[INFO] Renaming joint {joint.name} => {new_joint_name}")
             joint.name = new_joint_name
+            # Rename force set
+            if (
+                force_set
+                and force_set.objects
+                and hasattr(force_set.objects, "coordinate_limit_force")
+            ):
+                forces = force_set.objects.coordinate_limit_force
+                for force in forces:
+                    rename_force(force, coordinates)
 
             if hasattr(joint, "coordinates") and joint.coordinates:
                 for coord in joint.coordinates.coordinate:

@@ -1425,8 +1425,8 @@ class Objects:
             "type": "Element",
         },
     )
-    point_constraint: None | PointConstraint = field(
-        default=None,
+    point_constraint: list[PointConstraint] = field(
+        default_factory=list,
         metadata={
             "name": "PointConstraint",
             "type": "Element",
