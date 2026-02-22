@@ -138,9 +138,10 @@ def rename_body_and_references(
         # Add more joint types if needed
     ]
 
+    if not (joint_set := model.joint_set):
+        print("[ERROR] joint_set is None")
+        return
     for joint_type in joint_types:
-        if (joint_set := model.joint_set) is None:
-            return
         joints = getattr(joint_set.objects, joint_type, [])
         for joint in joints:
             # print(joint.socket_parent_frame)

@@ -3,18 +3,22 @@
     "files": [
       {
         "dest": "ground_jaw.obj",
+        "sided": "false",
         "source": "ground_jaw.vtp"
       },
       {
         "dest": "ground_ribs.obj",
+        "sided": "false",
         "source": "ground_ribs.vtp"
       },
       {
         "dest": "ground_skull.obj",
+        "sided": "false",
         "source": "ground_skull.vtp"
       },
       {
         "dest": "ground_spine.obj",
+        "sided": "false",
         "source": "ground_spine.vtp"
       },
       {
@@ -56,6 +60,11 @@
         "source": "clavicle_2"
       },
       {
+        "dest": "clavicle_r",
+        "fix_com": "true",
+        "source": "clavicle_r"
+      },
+      {
         "dest": "humerus_1_r",
         "source": "humerus_1"
       },
@@ -64,30 +73,64 @@
         "source": "humerus_2"
       },
       {
+        "dest": "humerus_r",
+        "fix_com": "true",
+        "source": "humerus_r"
+      },
+      {
         "dest": "scapula_1_r",
         "source": "scapula_1"
       },
       {
         "dest": "scapula_2_r",
         "source": "scapula_2"
+      },
+      {
+        "dest": "scapula_r",
+        "fix_com": "true",
+        "source": "scapula_r"
+      },
+      {
+        "dest": "ulna_r",
+        "fix_com": "true",
+        "source": "ulna_r"
+      },
+      {
+        "dest": "radius_r",
+        "fix_com": "true",
+        "source": "radius_r"
+      },
+      {
+        "dest": "hand_r",
+        "frame_name": "hand_r_geom_frame_1",
+        "source": "hand_r",
+        "translation": "+ + +"
       }
     ],
+    "clear_forces": "true",
+    "clear_probes": "true",
     "input_dir": "models",
     "joints": [
       {
         "coordinates": [
           {
+            "default_value": "-",
             "dest": "SC_r_y",
+            "range": "flip_reverse",
             "source": "SC_y"
           }
         ],
         "dest": "sc1_r",
+        "frame_name": "thorax_offset",
+        "signs": "- - +",
         "source": "sc1"
       },
       {
         "coordinates": [
           {
+            "default_value": "-",
             "dest": "SC_r_z",
+            "range": "flip_reverse",
             "source": "SC_z"
           }
         ],
@@ -107,22 +150,30 @@
       {
         "coordinates": [],
         "dest": "rc_r",
+        "frame_name": "radius_r_offset",
+        "signs": "- - -",
         "source": "rc"
       },
       {
         "coordinates": [
           {
+            "default_value": "-",
             "dest": "AC_r_y",
+            "range": "flip_reverse",
             "source": "AC_y"
           }
         ],
         "dest": "ac1_r",
+        "frame_name": "clavicle_r_offset",
+        "signs": "- - +",
         "source": "ac1"
       },
       {
         "coordinates": [
           {
+            "default_value": "-",
             "dest": "AC_r_z",
+            "range": "flip_reverse",
             "source": "AC_z"
           }
         ],
@@ -147,12 +198,16 @@
           }
         ],
         "dest": "gh1_r",
+        "frame_name": "scapula_r_offset",
+        "signs": "- - -",
         "source": "gh1"
       },
       {
         "coordinates": [
           {
+            "default_value": "-",
             "dest": "GH_r_z",
+            "range": "flip_reverse",
             "source": "GH_z"
           }
         ],
@@ -177,6 +232,8 @@
           }
         ],
         "dest": "hu_r",
+        "frame_name": "humerus_r_offset",
+        "signs": "- - -",
         "source": "hu"
       },
       {
@@ -187,11 +244,13 @@
           }
         ],
         "dest": "ur_r",
+        "frame_name": "ulna_r_offset",
+        "signs": "- - -",
         "source": "ur"
       }
     ],
     "model": {
-      "dest": "das3_v40600_right_rename.osim",
+      "dest": "das3_v40600_r.osim",
       "source": "das3_v40600.osim"
     },
     "output_dir": "output/das3"

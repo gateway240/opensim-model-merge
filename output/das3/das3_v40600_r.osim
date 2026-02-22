@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <OpenSimDocument Version="40600">
-  <Model name="das3_v40600_right_rename">
+  <Model name="das3_v40600_r">
     <!--The model's ground reference frame.-->
 		<Ground name="ground">
       <!--The geometry used to display the axes of this Frame.-->

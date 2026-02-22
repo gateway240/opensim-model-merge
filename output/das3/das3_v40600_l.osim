@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <OpenSimDocument Version="40600">
-  <Model name="das3_v40600_left_mirror_rename">
+  <Model name="das3_v40600_l">
     <!--The model's ground reference frame.-->
 		<Ground name="ground">
       <!--The geometry used to display the axes of this Frame.-->
@@ -29,7 +29,7 @@
               </FrameGeometry>
               <!--List of geometry attached to this Frame. Note, the geometry are treated as fixed to the frame and they share the transform of the frame when visualized-->
 							<attached_geometry>
-                <Mesh name="thorax_geom_1">
+                <Mesh name="thorax_geom_1_l">
                   <!--Path to a Component that satisfies the Socket 'frame' of type Frame.-->
 									<socket_frame>..</socket_frame>
                   <!--Scale factors in X, Y, Z directions respectively.-->
@@ -42,7 +42,7 @@
 										<color>1 1 1</color>
                   </Appearance>
                   <!--Name of geometry file.-->
-									<mesh_file>ground_ribs.vtp</mesh_file>
+									<mesh_file>ground_ribs.obj</mesh_file>
                 </Mesh>
               </attached_geometry>
               <!--Path to a Component that satisfies the Socket 'parent' of type C (description: The parent frame to this frame.).-->
@@ -62,7 +62,7 @@
               </FrameGeometry>
               <!--List of geometry attached to this Frame. Note, the geometry are treated as fixed to the frame and they share the transform of the frame when visualized-->
 							<attached_geometry>
-                <Mesh name="thorax_geom_2">
+                <Mesh name="thorax_geom_2_l">
                   <!--Path to a Component that satisfies the Socket 'frame' of type Frame.-->
 									<socket_frame>..</socket_frame>
                   <!--Scale factors in X, Y, Z directions respectively.-->
@@ -75,7 +75,7 @@
 										<color>1 1 1</color>
                   </Appearance>
                   <!--Name of geometry file.-->
-									<mesh_file>ground_spine.vtp</mesh_file>
+									<mesh_file>ground_spine.obj</mesh_file>
                 </Mesh>
               </attached_geometry>
               <!--Path to a Component that satisfies the Socket 'parent' of type C (description: The parent frame to this frame.).-->
@@ -95,7 +95,7 @@
               </FrameGeometry>
               <!--List of geometry attached to this Frame. Note, the geometry are treated as fixed to the frame and they share the transform of the frame when visualized-->
 							<attached_geometry>
-                <Mesh name="thorax_geom_3">
+                <Mesh name="thorax_geom_3_l">
                   <!--Path to a Component that satisfies the Socket 'frame' of type Frame.-->
 									<socket_frame>..</socket_frame>
                   <!--Scale factors in X, Y, Z directions respectively.-->
@@ -108,7 +108,7 @@
 										<color>1 1 1</color>
                   </Appearance>
                   <!--Name of geometry file.-->
-									<mesh_file>ground_skull.vtp</mesh_file>
+									<mesh_file>ground_skull.obj</mesh_file>
                 </Mesh>
               </attached_geometry>
               <!--Path to a Component that satisfies the Socket 'parent' of type C (description: The parent frame to this frame.).-->
@@ -128,7 +128,7 @@
               </FrameGeometry>
               <!--List of geometry attached to this Frame. Note, the geometry are treated as fixed to the frame and they share the transform of the frame when visualized-->
 							<attached_geometry>
-                <Mesh name="thorax_geom_4">
+                <Mesh name="thorax_geom_4_l">
                   <!--Path to a Component that satisfies the Socket 'frame' of type Frame.-->
 									<socket_frame>..</socket_frame>
                   <!--Scale factors in X, Y, Z directions respectively.-->
@@ -141,7 +141,7 @@
 										<color>1 1 1</color>
                   </Appearance>
                   <!--Name of geometry file.-->
-									<mesh_file>ground_jaw.vtp</mesh_file>
+									<mesh_file>ground_jaw.obj</mesh_file>
                 </Mesh>
               </attached_geometry>
               <!--Path to a Component that satisfies the Socket 'parent' of type C (description: The parent frame to this frame.).-->
@@ -225,7 +225,7 @@
           </FrameGeometry>
           <!--List of geometry attached to this Frame. Note, the geometry are treated as fixed to the frame and they share the transform of the frame when visualized-->
 					<attached_geometry>
-            <Mesh name="clavicle_l_geom_1">
+            <Mesh name="clavicle_r_geom_1_l">
               <!--Path to a Component that satisfies the Socket 'frame' of type Frame.-->
 							<socket_frame>..</socket_frame>
               <!--Scale factors in X, Y, Z directions respectively.-->
@@ -238,7 +238,7 @@
 								<color>1 1 1</color>
               </Appearance>
               <!--Name of geometry file.-->
-							<mesh_file>lclavicle.obj</mesh_file>
+							<mesh_file>l_clavicle.obj</mesh_file>
             </Mesh>
           </attached_geometry>
           <!--The mass of the body (kg)-->
@@ -288,7 +288,7 @@
           </FrameGeometry>
           <!--List of geometry attached to this Frame. Note, the geometry are treated as fixed to the frame and they share the transform of the frame when visualized-->
 					<attached_geometry>
-            <Mesh name="scapula_l_geom_1">
+            <Mesh name="scapula_r_geom_1_l">
               <!--Path to a Component that satisfies the Socket 'frame' of type Frame.-->
 							<socket_frame>..</socket_frame>
               <!--Scale factors in X, Y, Z directions respectively.-->
@@ -301,7 +301,7 @@
 								<color>1 1 1</color>
               </Appearance>
               <!--Name of geometry file.-->
-							<mesh_file>lscapula.obj</mesh_file>
+							<mesh_file>l_scapula.obj</mesh_file>
             </Mesh>
           </attached_geometry>
           <!--The mass of the body (kg)-->
@@ -351,7 +351,7 @@
           </FrameGeometry>
           <!--List of geometry attached to this Frame. Note, the geometry are treated as fixed to the frame and they share the transform of the frame when visualized-->
 					<attached_geometry>
-            <Mesh name="humerus_l_geom_1">
+            <Mesh name="humerus_r_geom_1_l">
               <!--Path to a Component that satisfies the Socket 'frame' of type Frame.-->
 							<socket_frame>..</socket_frame>
               <!--Scale factors in X, Y, Z directions respectively.-->
@@ -364,7 +364,7 @@
 								<color>1 1 1</color>
               </Appearance>
               <!--Name of geometry file.-->
-							<mesh_file>lhumerus.obj</mesh_file>
+							<mesh_file>l_humerus.obj</mesh_file>
             </Mesh>
           </attached_geometry>
           <!--Set of wrap objects fixed to this body that GeometryPaths can wrap over.This property used to be a member of Body but was moved up with the introduction of Frames.-->
@@ -528,7 +528,7 @@
               </FrameGeometry>
               <!--List of geometry attached to this Frame. Note, the geometry are treated as fixed to the frame and they share the transform of the frame when visualized-->
 							<attached_geometry>
-                <Mesh name="ulna_l_geom_1">
+                <Mesh name="ulna_r_geom_1_l">
                   <!--Path to a Component that satisfies the Socket 'frame' of type Frame.-->
 									<socket_frame>..</socket_frame>
                   <!--Scale factors in X, Y, Z directions respectively.-->
@@ -541,7 +541,7 @@
 										<color>1 1 1</color>
                   </Appearance>
                   <!--Name of geometry file.-->
-									<mesh_file>lulna.obj</mesh_file>
+									<mesh_file>l_ulna.obj</mesh_file>
                 </Mesh>
               </attached_geometry>
               <!--Path to a Component that satisfies the Socket 'parent' of type C (description: The parent frame to this frame.).-->
@@ -670,7 +670,7 @@
               </FrameGeometry>
               <!--List of geometry attached to this Frame. Note, the geometry are treated as fixed to the frame and they share the transform of the frame when visualized-->
 							<attached_geometry>
-                <Mesh name="radius_l_geom_1">
+                <Mesh name="radius_r_geom_1_l">
                   <!--Path to a Component that satisfies the Socket 'frame' of type Frame.-->
 									<socket_frame>..</socket_frame>
                   <!--Scale factors in X, Y, Z directions respectively.-->
@@ -683,7 +683,7 @@
 										<color>1 1 1</color>
                   </Appearance>
                   <!--Name of geometry file.-->
-									<mesh_file>lradius.obj</mesh_file>
+									<mesh_file>r_ladius.obj</mesh_file>
                 </Mesh>
               </attached_geometry>
               <!--Path to a Component that satisfies the Socket 'parent' of type C (description: The parent frame to this frame.).-->
@@ -812,7 +812,7 @@
               </FrameGeometry>
               <!--List of geometry attached to this Frame. Note, the geometry are treated as fixed to the frame and they share the transform of the frame when visualized-->
 							<attached_geometry>
-                <Mesh name="hand_l_geom_1">
+                <Mesh name="hand_r_geom_1_l">
                   <!--Path to a Component that satisfies the Socket 'frame' of type Frame.-->
 									<socket_frame>..</socket_frame>
                   <!--Scale factors in X, Y, Z directions respectively.-->
