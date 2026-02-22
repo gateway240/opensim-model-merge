@@ -105,9 +105,6 @@ def mirror_model(config: Configuration) -> str | None:
             print(f"[INFO] Clearing force set for {new_model_name}")
             force_set.objects = Objects()
             force_set.groups = Groups()
-    if constraint_set := osim_model.constraint_set:
-        print(f"[INFO] Clearing constraint set for {new_model_name}")
-        constraint_set.objects = Objects()
     if probe_set := osim_model.probe_set:
         if osim_config.clear_probes:
             print(f"[INFO] Clearing probe set for {new_model_name}")

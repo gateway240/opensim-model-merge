@@ -68,7 +68,6 @@
         "source": "hand"
       }
     ],
-    "clear_forces": "true",
     "input_dir": "models",
     "joints": [
       {
@@ -153,8 +152,7 @@
         ],
         "dest": "elbow_r",
         "frame_name": "humerus_offset",
-        "source": "elbow",
-        "translation": "- - -"
+        "source": "elbow"
       },
       {
         "coordinates": [
