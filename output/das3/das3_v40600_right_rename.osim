@@ -29,7 +29,7 @@
               </FrameGeometry>
               <!--List of geometry attached to this Frame. Note, the geometry are treated as fixed to the frame and they share the transform of the frame when visualized-->
 							<attached_geometry>
-                <Mesh name="thorax_geom_1">
+                <Mesh name="thorax_geom_1_r">
                   <!--Path to a Component that satisfies the Socket 'frame' of type Frame.-->
 									<socket_frame>..</socket_frame>
                   <!--Scale factors in X, Y, Z directions respectively.-->
@@ -42,7 +42,7 @@
 										<color>1 1 1</color>
                   </Appearance>
                   <!--Name of geometry file.-->
-									<mesh_file>ground_ribs.vtp</mesh_file>
+									<mesh_file>ground_ribs.obj</mesh_file>
                 </Mesh>
               </attached_geometry>
               <!--Path to a Component that satisfies the Socket 'parent' of type C (description: The parent frame to this frame.).-->
@@ -62,7 +62,7 @@
               </FrameGeometry>
               <!--List of geometry attached to this Frame. Note, the geometry are treated as fixed to the frame and they share the transform of the frame when visualized-->
 							<attached_geometry>
-                <Mesh name="thorax_geom_2">
+                <Mesh name="thorax_geom_2_r">
                   <!--Path to a Component that satisfies the Socket 'frame' of type Frame.-->
 									<socket_frame>..</socket_frame>
                   <!--Scale factors in X, Y, Z directions respectively.-->
@@ -75,7 +75,7 @@
 										<color>1 1 1</color>
                   </Appearance>
                   <!--Name of geometry file.-->
-									<mesh_file>ground_spine.vtp</mesh_file>
+									<mesh_file>ground_spine.obj</mesh_file>
                 </Mesh>
               </attached_geometry>
               <!--Path to a Component that satisfies the Socket 'parent' of type C (description: The parent frame to this frame.).-->
@@ -95,7 +95,7 @@
               </FrameGeometry>
               <!--List of geometry attached to this Frame. Note, the geometry are treated as fixed to the frame and they share the transform of the frame when visualized-->
 							<attached_geometry>
-                <Mesh name="thorax_geom_3">
+                <Mesh name="thorax_geom_3_r">
                   <!--Path to a Component that satisfies the Socket 'frame' of type Frame.-->
 									<socket_frame>..</socket_frame>
                   <!--Scale factors in X, Y, Z directions respectively.-->
@@ -108,7 +108,7 @@
 										<color>1 1 1</color>
                   </Appearance>
                   <!--Name of geometry file.-->
-									<mesh_file>ground_skull.vtp</mesh_file>
+									<mesh_file>ground_skull.obj</mesh_file>
                 </Mesh>
               </attached_geometry>
               <!--Path to a Component that satisfies the Socket 'parent' of type C (description: The parent frame to this frame.).-->
@@ -128,7 +128,7 @@
               </FrameGeometry>
               <!--List of geometry attached to this Frame. Note, the geometry are treated as fixed to the frame and they share the transform of the frame when visualized-->
 							<attached_geometry>
-                <Mesh name="thorax_geom_4">
+                <Mesh name="thorax_geom_4_r">
                   <!--Path to a Component that satisfies the Socket 'frame' of type Frame.-->
 									<socket_frame>..</socket_frame>
                   <!--Scale factors in X, Y, Z directions respectively.-->
@@ -141,7 +141,7 @@
 										<color>1 1 1</color>
                   </Appearance>
                   <!--Name of geometry file.-->
-									<mesh_file>ground_jaw.vtp</mesh_file>
+									<mesh_file>ground_jaw.obj</mesh_file>
                 </Mesh>
               </attached_geometry>
               <!--Path to a Component that satisfies the Socket 'parent' of type C (description: The parent frame to this frame.).-->
@@ -238,7 +238,7 @@
 								<color>1 1 1</color>
               </Appearance>
               <!--Name of geometry file.-->
-							<mesh_file>rclavicle.vtp</mesh_file>
+							<mesh_file>r_clavicle.obj</mesh_file>
             </Mesh>
           </attached_geometry>
           <!--The mass of the body (kg)-->
@@ -301,7 +301,7 @@
 								<color>1 1 1</color>
               </Appearance>
               <!--Name of geometry file.-->
-							<mesh_file>rscapula.vtp</mesh_file>
+							<mesh_file>r_scapula.obj</mesh_file>
             </Mesh>
           </attached_geometry>
           <!--The mass of the body (kg)-->
@@ -364,7 +364,7 @@
 								<color>1 1 1</color>
               </Appearance>
               <!--Name of geometry file.-->
-							<mesh_file>rhumerus.vtp</mesh_file>
+							<mesh_file>r_humerus.obj</mesh_file>
             </Mesh>
           </attached_geometry>
           <!--Set of wrap objects fixed to this body that GeometryPaths can wrap over.This property used to be a member of Body but was moved up with the introduction of Frames.-->
@@ -541,7 +541,7 @@
 										<color>1 1 1</color>
                   </Appearance>
                   <!--Name of geometry file.-->
-									<mesh_file>rulna.vtp</mesh_file>
+									<mesh_file>r_ulna.obj</mesh_file>
                 </Mesh>
               </attached_geometry>
               <!--Path to a Component that satisfies the Socket 'parent' of type C (description: The parent frame to this frame.).-->
@@ -683,7 +683,7 @@
 										<color>1 1 1</color>
                   </Appearance>
                   <!--Name of geometry file.-->
-									<mesh_file>rradius.vtp</mesh_file>
+									<mesh_file>r_radius.obj</mesh_file>
                 </Mesh>
               </attached_geometry>
               <!--Path to a Component that satisfies the Socket 'parent' of type C (description: The parent frame to this frame.).-->
@@ -825,7 +825,7 @@
 										<color>1 1 1</color>
                   </Appearance>
                   <!--Name of geometry file.-->
-									<mesh_file>r_hand.vtp</mesh_file>
+									<mesh_file>r_hand.obj</mesh_file>
                 </Mesh>
               </attached_geometry>
               <!--Path to a Component that satisfies the Socket 'parent' of type C (description: The parent frame to this frame.).-->
